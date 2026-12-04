@@ -1,90 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:15:39.358Z",
-    "count": 5,
-    "successCount": 5,
+    "updated": "2026-12-04T14:10:16.662Z",
+    "count": 1,
+    "successCount": 1,
     "unmappedCount": 0,
     "gemeinde": "bassersdorf",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.62098503112793,
-          47.44704818725586
-        ]
-      },
-      "properties": {
-        "nummer": "3349540",
-        "adresse": "Grundhaldenstrasse 28 8303 Bassersdorf",
-        "gemeinde": "Bassersdorf",
-        "bautyp": "Erstellung unbeheizter Wintergarten",
-        "datum": "2026-11-05",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3349540",
-        "displayName": "Grundhaldenstrasse 28 8303 Bassersdorf"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.641456604003906,
-          47.43402099609375
-        ]
-      },
-      "properties": {
-        "nummer": "3349778",
-        "adresse": "Schinenwisenweg 10.1 8303 Bassersdorf",
-        "gemeinde": "Bassersdorf",
-        "bautyp": "Ersatzbau Güllentrog (nicht ausgesteckt)",
-        "datum": "2026-11-05",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3349778",
-        "displayName": "Schinenwisenweg 10.1 8303 Bassersdorf"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.62110710144043,
-          47.44811248779297
-        ]
-      },
-      "properties": {
-        "nummer": "3349908",
-        "adresse": "Rebenweg 37 8303 Bassersdorf",
-        "gemeinde": "Bassersdorf",
-        "bautyp": "Sichtschutz (nicht ausgesteckt)",
-        "datum": "2026-11-05",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3349908",
-        "displayName": "Rebenweg 37 8303 Bassersdorf"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.631943702697754,
-          47.44151306152344
-        ]
-      },
-      "properties": {
-        "nummer": "3349952",
-        "adresse": "Im Lindenacher 23 8303 Bassersdorf",
-        "gemeinde": "Bassersdorf",
-        "bautyp": "Sichtschutz (nicht ausgesteckt)",
-        "datum": "2026-11-05",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3349952",
-        "displayName": "Im Lindenacher 23 8303 Bassersdorf"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {

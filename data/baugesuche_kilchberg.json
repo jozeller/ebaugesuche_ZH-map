@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:15:49.370Z",
-    "count": 2,
-    "successCount": 2,
+    "updated": "2026-12-04T14:10:34.655Z",
+    "count": 1,
+    "successCount": 1,
     "unmappedCount": 0,
     "gemeinde": "kilchberg",
     "source": "https://portal.ebaugesuche.zh.ch/",
@@ -14,37 +14,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.544854164123535,
-          47.32106399536133
+          8.542243003845215,
+          47.330780029296875
         ]
       },
       "properties": {
-        "nummer": "3348474",
-        "adresse": "Schützenmattstrasse 3 8802 Kilchberg",
+        "nummer": "3477786",
+        "adresse": "Alte Landstrasse 40 8802 Kilchberg",
         "gemeinde": "Kilchberg (ZH)",
-        "bautyp": "Liftanbau Mehrfamilienhaus",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3348474",
-        "displayName": "Schützenmattstrasse 3 8802 Kilchberg ZH"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.53821849822998,
-          47.33107376098633
-        ]
-      },
-      "properties": {
-        "nummer": "3376558",
-        "adresse": "Bächlerstrasse 4 8802 Kilchberg",
-        "gemeinde": "Kilchberg (ZH)",
-        "bautyp": "Mobilfunkanlage auf Flachdach",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3376558",
-        "displayName": "Bächlerstrasse 4 8802 Kilchberg ZH"
+        "bautyp": "Zweckänderung Flachdach in Dachterrasse, Anbau Aussentreppe, Erstellung Aussenkamin, Klimaanlage und Solarmodule",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3477786",
+        "displayName": "Alte Landstrasse 40 8802 Kilchberg ZH"
       }
     }
   ]

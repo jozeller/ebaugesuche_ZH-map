@@ -1,52 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:15:48.973Z",
+    "updated": "2026-12-04T14:10:34.130Z",
     "count": 3,
-    "successCount": 3,
-    "unmappedCount": 0,
+    "successCount": 2,
+    "unmappedCount": 1,
     "gemeinde": "horgen",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.593511581420898,
-          47.23014831542969
-        ]
-      },
-      "properties": {
-        "nummer": "3376354",
-        "adresse": "Chaseren 4 8816 Hirzel",
-        "gemeinde": "Horgen",
-        "bautyp": "Photovoltaikanlage auf Dach und an Fassade 50 m² (ohne Aussteckung)",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3376354",
-        "displayName": "Chaseren 4 8816 Hirzel"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.602625846862793,
-          47.25244140625
-        ]
-      },
-      "properties": {
-        "nummer": "3378351",
-        "adresse": "Gehrenstrasse 29 8810 Horgen",
-        "gemeinde": "Horgen",
-        "bautyp": "Neubau Schulhaus Gehren, 2. Standort",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3378351",
-        "displayName": "Gehrenstrasse 29 8810 Horgen"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -64,6 +26,38 @@
         "datum": "2026-11-20",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3407299",
         "displayName": "Oberdorfstrasse 50 8810 Horgen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "nummer": "3493303",
+        "adresse": "Seestrasse . 8810 Horgen",
+        "gemeinde": "Horgen",
+        "bautyp": "Neubau Mehrfamilienhaus mit 6 Wohnungen und 2 Studios",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3493303",
+        "displayName": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.597251892089844,
+          47.259498596191406
+        ]
+      },
+      "properties": {
+        "nummer": "3493958",
+        "adresse": "Alte Landstrasse 11 8810 Horgen",
+        "gemeinde": "Horgen",
+        "bautyp": "Orgelrevision Reformierte Kirche Horgen (kantonales Inventarobjekt)",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3493958",
+        "displayName": "Alte Landstrasse 11 8810 Horgen"
       }
     }
   ]

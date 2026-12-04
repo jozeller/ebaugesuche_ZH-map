@@ -1,51 +1,12 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:16:00.112Z",
-    "count": 2,
-    "successCount": 2,
+    "updated": "2026-12-04T14:10:56.513Z",
+    "count": 0,
+    "successCount": 0,
     "unmappedCount": 0,
     "gemeinde": "schlatt",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
-  "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.827146530151367,
-          47.468929290771484
-        ]
-      },
-      "properties": {
-        "nummer": "3378423",
-        "adresse": "Schmiedgasse 2 8418 Schlatt ZH",
-        "gemeinde": "Schlatt (ZH)",
-        "bautyp": "Aufdach Photovoltaikanlage auf Gebäude Vers.Nr. 87",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3378423",
-        "displayName": "Schmiedgasse 2 8418 Schlatt ZH"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.828529357910156,
-          47.471092224121094
-        ]
-      },
-      "properties": {
-        "nummer": "3379216",
-        "adresse": "Schiristrasse 2 8418 Schlatt ZH",
-        "gemeinde": "Schlatt (ZH)",
-        "bautyp": "Um- & Einbau Kuhstall Ökonomiegebäude in Gebäude Vers.Nr. 57",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3379216",
-        "displayName": "Schiristrasse 2 8418 Schlatt ZH"
-      }
-    }
-  ]
+  "features": []
 }

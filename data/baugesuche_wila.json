@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:16:08.635Z",
+    "updated": "2026-12-04T14:11:11.711Z",
     "count": 1,
     "successCount": 1,
     "unmappedCount": 0,
@@ -14,18 +14,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.846399307250977,
-          47.42037582397461
+          8.846907615661621,
+          47.41633224487305
         ]
       },
       "properties": {
-        "nummer": "3389626",
-        "adresse": "Huswisstrasse 1 8492 Wila",
+        "nummer": "3435201",
+        "adresse": "Huebwiesstrasse 6 8492 Wila",
         "gemeinde": "Wila",
-        "bautyp": "Erstellung Pergola/Sitzplatzüberdachung (bereits erstellt) /  Shehu Violeta und Jeton",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3389626",
-        "displayName": "Huswisstrasse 1 8492 Wila"
+        "bautyp": "Neubau Remise für Wertstoffsammelstelle / Politische Gemeinde Wila",
+        "datum": "2026-11-24",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3435201",
+        "displayName": "Huebwiesstrasse 6 8492 Wila"
       }
     }
   ]

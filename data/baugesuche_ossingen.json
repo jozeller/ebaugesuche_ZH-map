@@ -1,12 +1,32 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:15:55.453Z",
-    "count": 0,
-    "successCount": 0,
+    "updated": "2026-12-04T14:10:47.860Z",
+    "count": 1,
+    "successCount": 1,
     "unmappedCount": 0,
     "gemeinde": "ossingen",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.705852508544922,
+          47.614986419677734
+        ]
+      },
+      "properties": {
+        "nummer": "3449591",
+        "adresse": "Schützenhausstrasse 30.1 8475 Ossingen",
+        "gemeinde": "Ossingen",
+        "bautyp": "Sanierung 300 m-Schiessanlage \"Gmeindfeld\" Ossingen inkl. Rodungsgesuch",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3449591",
+        "displayName": "Schützenhausstrasse 30.1 8475 Ossingen"
+      }
+    }
+  ]
 }

@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:15:45.586Z",
+    "updated": "2026-12-04T14:10:28.508Z",
     "count": 3,
-    "successCount": 3,
-    "unmappedCount": 0,
+    "successCount": 2,
+    "unmappedCount": 1,
     "gemeinde": "elsau",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
@@ -11,21 +11,15 @@
   "features": [
     {
       "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.80302619934082,
-          47.507408142089844
-        ]
-      },
+      "geometry": null,
       "properties": {
-        "nummer": "3374288",
-        "adresse": "Dorfstrasse 22 8352 Elsau",
+        "nummer": "3484513",
+        "adresse": "Im Halbiacker 15a 8352 Elsau",
         "gemeinde": "Elsau",
-        "bautyp": "48/2026 Ilg, PV-Anlage",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3374288",
-        "displayName": "Dorfstrasse 22 8352 Elsau"
+        "bautyp": "10/2026 BENWA AG, Lagerhalle (Projektkänderung)",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3484513",
+        "displayName": null
       }
     },
     {
@@ -33,18 +27,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.796778678894043,
-          47.49956130981445
+          8.798294067382812,
+          47.4998893737793
         ]
       },
       "properties": {
-        "nummer": "3383389",
-        "adresse": "Im Rain 2a 8352 Elsau",
+        "nummer": "3485205",
+        "adresse": "Untere Schärerstrasse 22 8352 Elsau",
         "gemeinde": "Elsau",
-        "bautyp": "45/2026 Aytac, Sichtschutzwand und Maschendrahtzaun",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3383389",
-        "displayName": "Im Rain 2a 8352 Elsau"
+        "bautyp": "51/2026 Lüthi, Sitzplatzüberdachungen bei beiden Wohnungen im 1. OG bei Gebäude Vers.Nr. 1318",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3485205",
+        "displayName": "Untere Schärerstrasse 22 8352 Elsau"
       }
     },
     {
@@ -52,18 +46,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.800697326660156,
-          47.50511169433594
+          8.79906177520752,
+          47.49788284301758
         ]
       },
       "properties": {
-        "nummer": "3383503",
-        "adresse": "Dorfstrasse 1c 8352 Elsau",
+        "nummer": "3488115",
+        "adresse": "St. Gallerstrasse 70 8352 Elsau",
         "gemeinde": "Elsau",
-        "bautyp": "47/2026 Hofer, Anbau Carport bei Gebäude Vers.Nr. 1213",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3383503",
-        "displayName": "Dorfstrasse 1c 8352 Elsau"
+        "bautyp": "50/2026 Trägerverein Christliche Gemeinde Winterthur Ost (CGWO), Erweiterung Gottesdienstraum / Anbau",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3488115",
+        "displayName": "St. Gallerstrasse 70 8352 Elsau"
       }
     }
   ]

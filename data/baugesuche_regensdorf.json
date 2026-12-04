@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:15:57.786Z",
+    "updated": "2026-12-04T14:10:52.282Z",
     "count": 2,
     "successCount": 2,
     "unmappedCount": 0,
@@ -9,25 +9,6 @@
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.470515251159668,
-          47.436561584472656
-        ]
-      },
-      "properties": {
-        "nummer": "3332729",
-        "adresse": "Ringstrasse 21 8105 Regensdorf",
-        "gemeinde": "Regensdorf",
-        "bautyp": "Dachsanierung und Vergrösserung der Dachflächenfenster, Gebäude Vers.-Nr. 735",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3332729",
-        "displayName": "Ringstrasse 21 8105 Regensdorf"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -45,6 +26,25 @@
         "datum": "2026-11-20",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3353190",
         "displayName": "Kapellstrasse 7 8105 Regensdorf"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.464947700500488,
+          47.431365966796875
+        ]
+      },
+      "properties": {
+        "nummer": "3441584",
+        "adresse": "Schulstrasse 9, 11 8105 Regensdorf",
+        "gemeinde": "Regensdorf",
+        "bautyp": "Interne Umbauten, Einbau Dachflächenfenster und Rückbau Kamin, Gebäude Vers. Nr. 333",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3441584",
+        "displayName": "Schulstrasse 9 8105 Regensdorf"
       }
     }
   ]

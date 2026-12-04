@@ -1,33 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:16:07.518Z",
-    "count": 2,
-    "successCount": 2,
+    "updated": "2026-12-04T14:11:06.807Z",
+    "count": 1,
+    "successCount": 1,
     "unmappedCount": 0,
     "gemeinde": "wettswilamalbis",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.4751615524292,
-          47.340972900390625
-        ]
-      },
-      "properties": {
-        "nummer": "3334268",
-        "adresse": "Bühlerstrasse 16 8907 Wettswil a.A.",
-        "gemeinde": "Wettswil am Albis",
-        "bautyp": "BG 2026-95, Huber Rolf, Bühlerstrasse 16, Umbau und Sanierung EFH",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3334268",
-        "displayName": "Bühlerstrasse 16 8907 Wettswil"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {

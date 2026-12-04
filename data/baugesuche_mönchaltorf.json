@@ -1,32 +1,12 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:15:50.547Z",
-    "count": 1,
-    "successCount": 1,
+    "updated": "2026-12-04T14:10:40.294Z",
+    "count": 0,
+    "successCount": 0,
     "unmappedCount": 0,
     "gemeinde": "mönchaltorf",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
-  "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.717806816101074,
-          47.30992889404297
-        ]
-      },
-      "properties": {
-        "nummer": "3390379",
-        "adresse": "Rällikerstrasse 24 8617 Mönchaltorf",
-        "gemeinde": "Mönchaltorf",
-        "bautyp": "Abbruch, Neubau MOE Tiefgarage, Neubau MOE Mehrfamilienhaus, Neubau MOE Gemeindehaus",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3390379",
-        "displayName": "Rällikerstrasse 24 8617 Mönchaltorf"
-      }
-    }
-  ]
+  "features": []
 }

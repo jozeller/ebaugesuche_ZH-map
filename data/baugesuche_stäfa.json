@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:16:02.093Z",
-    "count": 4,
-    "successCount": 4,
+    "updated": "2026-12-04T14:11:00.119Z",
+    "count": 2,
+    "successCount": 2,
     "unmappedCount": 0,
     "gemeinde": "stäfa",
     "source": "https://portal.ebaugesuche.zh.ch/",
@@ -14,18 +14,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.720964431762695,
-          47.2393798828125
+          8.720224380493164,
+          47.24229049682617
         ]
       },
       "properties": {
-        "nummer": "3322621",
-        "adresse": "Spittelstrasse 16 8712 Stäfa",
+        "nummer": "3458931",
+        "adresse": "Rütliweg 10 8712 Stäfa",
         "gemeinde": "Stäfa",
-        "bautyp": "Luft-Wasser-Wärmepumpe, Vers.-Nr. 823, Spittelstrasse 16, Kat.-Nr. 139, 8712 Stäfa",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3322621",
-        "displayName": "Spittelstrasse 16 8712 Stäfa"
+        "bautyp": "Dachsanierung mit PV-Indachanlage, Vers.-Nr. 1022, Rütliweg 10, Kat.-Nr. 3977, 8712 Stäfa",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3458931",
+        "displayName": "Rütliweg 10 8712 Stäfa"
       }
     },
     {
@@ -33,56 +33,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.726666450500488,
-          47.24640655517578
+          8.744803428649902,
+          47.24003982543945
         ]
       },
       "properties": {
-        "nummer": "3336593",
-        "adresse": "Bergstrasse 89 8712 Stäfa",
+        "nummer": "3469953",
+        "adresse": "Rütihofstrasse 40 8713 Uerikon",
         "gemeinde": "Stäfa",
-        "bautyp": "Luft-Wasser-Wärmepumpe, Vers.-Nr. 1881, Bergstrasse 89, Kat.-Nr. 5451, 8712 Stäfa",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3336593",
-        "displayName": "Bergstrasse 89 8712 Stäfa"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.731061935424805,
-          47.23805236816406
-        ]
-      },
-      "properties": {
-        "nummer": "3338497",
-        "adresse": "Kreuzstrasse 45 8712 Stäfa",
-        "gemeinde": "Stäfa",
-        "bautyp": "Luft-Wasser-Wärmepumpe, Vers.-Nr. 1504 (Inventarobjekt), Kreuzstrasse 45, Kat.-Nr. 746, 8712 Stäfa",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3338497",
-        "displayName": "Kreuzstrasse 45 8712 Stäfa"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.75385856628418,
-          47.23799133300781
-        ]
-      },
-      "properties": {
-        "nummer": "3346602",
-        "adresse": "Moritzbergstrasse 45 8713 Uerikon",
-        "gemeinde": "Stäfa",
-        "bautyp": "Schulraumprovisorium, Vers.-Nr. NEUBAU, Moritzbergstrasse, Kat.-Nr. 10118, 8713 Uerikon",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3346602",
-        "displayName": "Moritzbergstrasse 45 8713 Uerikon"
+        "bautyp": "Luft-Wasser-Wärmepumpe (aussen aufgestellt), Vers.-Nr. 763, Rütihofstrasse 40, Kat.-Nr. 12652, 8713 Ürikon",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3469953",
+        "displayName": "Rütihofstrasse 40 8713 Uerikon"
       }
     }
   ]

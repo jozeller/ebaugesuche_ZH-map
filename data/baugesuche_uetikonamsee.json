@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:16:04.084Z",
-    "count": 2,
+    "updated": "2026-12-04T14:11:02.758Z",
+    "count": 3,
     "successCount": 2,
-    "unmappedCount": 0,
+    "unmappedCount": 1,
     "gemeinde": "uetikonamsee",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
@@ -11,21 +11,15 @@
   "features": [
     {
       "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.677645683288574,
-          47.272499084472656
-        ]
-      },
+      "geometry": null,
       "properties": {
-        "nummer": "3347821",
-        "adresse": "Aelpli 2 8707 Uetikon am See",
+        "nummer": "3423036",
+        "adresse": "Chnollistrasse - Hochbrunnenweg 8707 Uetikon am See",
         "gemeinde": "Uetikon am See",
-        "bautyp": "Im Aelpli 2 Uetikon",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3347821",
-        "displayName": "Aelpli 2 8707 Uetikon am See"
+        "bautyp": "Ersatz Wasserleitungen Chnollistrasse - Hochbrunnenweg",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3423036",
+        "displayName": null
       }
     },
     {
@@ -33,18 +27,37 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.6748046875,
-          47.2598762512207
+          8.679044723510742,
+          47.268009185791016
         ]
       },
       "properties": {
-        "nummer": "3347876",
-        "adresse": "Seestrasse 97 8707 Uetikon am See",
+        "nummer": "3450376",
+        "adresse": "Oeltrottenstrasse 48 8707 Uetikon am See",
         "gemeinde": "Uetikon am See",
-        "bautyp": "Umnutzung Stammhaus",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3347876",
-        "displayName": "Seestrasse 97 8707 Uetikon am See"
+        "bautyp": "Abbruch und Neubau MFH",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3450376",
+        "displayName": "Oeltrottenstrasse 48 8707 Uetikon am See"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.692742347717285,
+          47.267974853515625
+        ]
+      },
+      "properties": {
+        "nummer": "3450446",
+        "adresse": "Brähenstrasse 20 8707 Uetikon am See",
+        "gemeinde": "Uetikon am See",
+        "bautyp": "Abbruch EFH, Neubau MFH",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3450446",
+        "displayName": "Brähenstrasse 20 8707 Uetikon am See"
       }
     }
   ]

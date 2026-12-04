@@ -1,52 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:16:19.986Z",
-    "count": 3,
-    "successCount": 3,
-    "unmappedCount": 0,
+    "updated": "2026-12-04T14:11:28.689Z",
+    "count": 2,
+    "successCount": 1,
+    "unmappedCount": 1,
     "gemeinde": "zell",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.784420013427734,
-          47.45559310913086
-        ]
-      },
-      "properties": {
-        "nummer": "3368292",
-        "adresse": "Weidenweg 1 8483 Kollbrunn",
-        "gemeinde": "Zell (ZH)",
-        "bautyp": "Poolersatz",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3368292",
-        "displayName": "Weidenweg 1 8483 Kollbrunn"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.830288887023926,
-          47.457908630371094
-        ]
-      },
-      "properties": {
-        "nummer": "3369118",
-        "adresse": "Garten 4 8487 Zell ZH",
-        "gemeinde": "Zell (ZH)",
-        "bautyp": "Umbau Wohnhaus und Neubau Produktionsbereich",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3369118",
-        "displayName": "Garten 4 8487 Zell ZH"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -64,6 +26,19 @@
         "datum": "2026-11-20",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3411792",
         "displayName": "Bruggwiesenstrasse 2 8483 Kollbrunn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "nummer": "3478481",
+        "adresse": "Mühlestrasse 8487 Rämismühle",
+        "gemeinde": "Zell (ZH)",
+        "bautyp": "Neubau Pumpschacht",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3478481",
+        "displayName": null
       }
     }
   ]

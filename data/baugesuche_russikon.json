@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:15:59.094Z",
-    "count": 1,
-    "successCount": 1,
+    "updated": "2026-12-04T14:10:55.137Z",
+    "count": 4,
+    "successCount": 4,
     "unmappedCount": 0,
     "gemeinde": "russikon",
     "source": "https://portal.ebaugesuche.zh.ch/",
@@ -14,18 +14,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.762746810913086,
-          47.40614700317383
+          8.778240203857422,
+          47.39750671386719
         ]
       },
       "properties": {
-        "nummer": "3373828",
-        "adresse": "Stuketenstrasse 11 8332 Rumlikon",
+        "nummer": "3427911",
+        "adresse": "Wettsteinstrasse 25b 8332 Russikon",
         "gemeinde": "Russikon",
-        "bautyp": "Erstellung von Parkplätzen sowie Stützmauer beim Gebäude Vers.-Nr. 750",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3373828",
-        "displayName": "Stuketenstrasse 11 8332 Rumlikon"
+        "bautyp": "Gartenumgestaltung beim Pool Gebäude Vers.-Nr. 2124",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3427911",
+        "displayName": "Wettsteinstrasse 25b 8332 Russikon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.771648406982422,
+          47.38789367675781
+        ]
+      },
+      "properties": {
+        "nummer": "3450173",
+        "adresse": "Gugguhof 1 8332 Russikon",
+        "gemeinde": "Russikon",
+        "bautyp": "Anbau Ziegenstall an bestehendes Ökonomiegebäude",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3450173",
+        "displayName": "Gugguhof 1 8332 Russikon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.78753662109375,
+          47.39811325073242
+        ]
+      },
+      "properties": {
+        "nummer": "3485190",
+        "adresse": "Schützenhof 3.4 8332 Russikon",
+        "gemeinde": "Russikon",
+        "bautyp": "Umnutzung und Erweiterungsbau",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3485190",
+        "displayName": "Schützenhof 3.4 8332 Russikon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.792891502380371,
+          47.413909912109375
+        ]
+      },
+      "properties": {
+        "nummer": "3487990",
+        "adresse": "Reitistrasse 52 8322 Madetswil",
+        "gemeinde": "Russikon",
+        "bautyp": "Sanierung EFH und Gartenumgestaltung",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3487990",
+        "displayName": "Reitistrasse 52 8322 Madetswil"
       }
     }
   ]

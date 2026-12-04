@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:16:08.569Z",
-    "count": 3,
-    "successCount": 3,
+    "updated": "2026-12-04T14:11:11.356Z",
+    "count": 7,
+    "successCount": 7,
     "unmappedCount": 0,
     "gemeinde": "wetzikon",
     "source": "https://portal.ebaugesuche.zh.ch/",
@@ -14,18 +14,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.77198314666748,
-          47.32851028442383
+          8.79277515411377,
+          47.3242073059082
         ]
       },
       "properties": {
-        "nummer": "2209375",
-        "adresse": "Schönenwerdstrasse 60 a-d, 62 a-c, 64 a-b, 66 a-e, 70 a-c 8620 Wetzikon ZH",
+        "nummer": "3402966",
+        "adresse": "Guldenweg 2 Guldisloo",
         "gemeinde": "Wetzikon (ZH)",
-        "bautyp": "Abbruch Gebäude Vers.-Nrn. 2823, 4886, 3595, 1145 Schönenwerdstrasse 60, 60.1, 70.1 und 70.2 und Neubau von 5 Reiheneinfamilienhäusern mit 14 Wohneinheiten (b. Natur- und Landschaftsschutzobjekt 7.19)",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/2209375",
-        "displayName": "Schönenwerdstrasse 60 8620 Wetzikon ZH"
+        "bautyp": "Erstellung einer Einliegerwohnung im EG des Wohnhauses und Anbau, Vers. Nr. 788, Kat. Nr. 3815, Guldenweg 2",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3402966",
+        "displayName": "Guldenweg 2 8620 Wetzikon ZH"
       }
     },
     {
@@ -33,27 +33,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.794098854064941,
-          47.31477355957031
-        ]
-      },
-      "properties": {
-        "nummer": "3356137",
-        "adresse": "Guyer-Zeller-Strasse 2 Unterwetzikon",
-        "gemeinde": "Wetzikon (ZH)",
-        "bautyp": "Neubau Wohn- und Geschäftshaus mit Tiefgarage sowie Umbau und Aufstockung Fabrikgebäude Vers. Nr. 1626, Seidenhof Wetzikon, Kat. Nr. 10750, Guyer-Zeller-Strasse 2/4/6/8 (Denkmalschutzobjekt u. b. Natur- u. Landschaftsinventar)",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3356137",
-        "displayName": "Guyer-Zeller-Strasse 2 8620 Wetzikon ZH"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.804402351379395,
-          47.322811126708984
+          8.804378509521484,
+          47.322818756103516
         ]
       },
       "properties": {
@@ -64,6 +45,101 @@
         "datum": "2026-11-20",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3413782",
         "displayName": "Spitalstrasse 92 8620 Wetzikon ZH"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.796693801879883,
+          47.323219299316406
+        ]
+      },
+      "properties": {
+        "nummer": "3424669",
+        "adresse": "Hans-Georg-Nägeli-Strasse 3 Oberwetzikon",
+        "gemeinde": "Wetzikon (ZH)",
+        "bautyp": "Erstellung von drei Aussenparkplätzen an der Asylstrasse beim Wohnhaus, Vers. Nr. 1812, Kat. Nr. 1184, Hans-Georg-Nägeli-Strasse 3",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3424669",
+        "displayName": "Hans-Georg-Nägeli-Strasse 3 8620 Wetzikon ZH"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.833133697509766,
+          47.32758331298828
+        ]
+      },
+      "properties": {
+        "nummer": "3442491",
+        "adresse": "Im Rigiblick 36 Emmetschloo",
+        "gemeinde": "Wetzikon (ZH)",
+        "bautyp": "Neubau eines Carpots beim Gebäude, Vers. Nr. 3195, Kat. Nr. 5916, Im Rigiblick 36",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3442491",
+        "displayName": "Im Rigiblick 36 8623 Wetzikon ZH"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.787487983703613,
+          47.33258056640625
+        ]
+      },
+      "properties": {
+        "nummer": "3444906",
+        "adresse": "Motorenstrasse 124.1 Kempten",
+        "gemeinde": "Wetzikon (ZH)",
+        "bautyp": "Abbruch Vers. Nr. 1112 und Neubau Gartenhaus, Kat. 6161, Motorenstrasse 124.1",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3444906",
+        "displayName": "Motorenstrasse 124.1 8620 Wetzikon ZH"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.800251007080078,
+          47.32685089111328
+        ]
+      },
+      "properties": {
+        "nummer": "3448419",
+        "adresse": "Bahnhofstrasse 157 Oberwetzikon",
+        "gemeinde": "Wetzikon (ZH)",
+        "bautyp": "Abbruch Gebäude Vers. Nrn. 703, 704, Kat. Nrn. 1498,1499, Bahnhofstrasse 157 und 159",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3448419",
+        "displayName": "Bahnhofstrasse 157 8620 Wetzikon ZH"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.826993942260742,
+          47.32367706298828
+        ]
+      },
+      "properties": {
+        "nummer": "3477999",
+        "adresse": "Ringwilerstrasse 51.1 Ettenhausen",
+        "gemeinde": "Wetzikon (ZH)",
+        "bautyp": "Pferdeauslauf und Longierkreis beim Gebäude Vers. Nr. 73, Kat. Nrn. 9867 und 10649, bei Ringwilerstrasse 51.1 (bereits ausgeführt)",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3477999",
+        "displayName": "Ringwilerstrasse 51.1 8620 Wetzikon ZH"
       }
     }
   ]

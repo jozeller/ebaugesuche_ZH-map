@@ -1,32 +1,12 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:16:21.002Z",
-    "count": 1,
-    "successCount": 1,
+    "updated": "2026-12-04T14:11:30.521Z",
+    "count": 0,
+    "successCount": 0,
     "unmappedCount": 0,
     "gemeinde": "zumikon",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
-  "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.61124038696289,
-          47.33174133300781
-        ]
-      },
-      "properties": {
-        "nummer": "3346873",
-        "adresse": "Breitenacher 21 8126 Zumikon",
-        "gemeinde": "Zumikon",
-        "bautyp": "Erstellung einer Luft/Wasser-Wärmepumpe im Baulinienbereich",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3346873",
-        "displayName": "Breitenacher 21 8126 Zumikon"
-      }
-    }
-  ]
+  "features": []
 }

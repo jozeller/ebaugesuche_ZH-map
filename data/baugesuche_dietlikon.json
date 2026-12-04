@@ -1,12 +1,51 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:15:41.076Z",
-    "count": 0,
-    "successCount": 0,
+    "updated": "2026-12-04T14:10:20.840Z",
+    "count": 2,
+    "successCount": 2,
     "unmappedCount": 0,
     "gemeinde": "dietlikon",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.618338584899902,
+          47.42619705200195
+        ]
+      },
+      "properties": {
+        "nummer": "3473093",
+        "adresse": "Hinterbundstrasse 2 8305 Dietlikon",
+        "gemeinde": "Dietlikon",
+        "bautyp": "Erstellung einer PV-Anlage in der Kernzone",
+        "datum": "2026-12-03",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3473093",
+        "displayName": "Hinterbundstrasse 2 8305 Dietlikon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.617140769958496,
+          47.417083740234375
+        ]
+      },
+      "properties": {
+        "nummer": "3477979",
+        "adresse": "Tretteliweg 5a 8305 Dietlikon",
+        "gemeinde": "Dietlikon",
+        "bautyp": "Erstellung einer Klimaanlage (Splitgerät), Aussenaufstellung",
+        "datum": "2026-12-03",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3477979",
+        "displayName": "Tretteliweg 5a 8305 Dietlikon"
+      }
+    }
+  ]
 }

@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:16:02.752Z",
-    "count": 3,
-    "successCount": 3,
+    "updated": "2026-12-04T14:11:00.899Z",
+    "count": 2,
+    "successCount": 2,
     "unmappedCount": 0,
     "gemeinde": "thalwil",
     "source": "https://portal.ebaugesuche.zh.ch/",
@@ -14,18 +14,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.553861618041992,
-          47.292144775390625
+          8.575939178466797,
+          47.283103942871094
         ]
       },
       "properties": {
-        "nummer": "3346075",
-        "adresse": "Säumerstrasse 35 8800 Thalwil",
+        "nummer": "3447003",
+        "adresse": "Im Fink 16 8800 Thalwil",
         "gemeinde": "Thalwil",
-        "bautyp": "BE 2026.177 Umbau auf UFC und Erweiterung Sammelstelle",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3346075",
-        "displayName": "Säumerstrasse 35 8800 Thalwil"
+        "bautyp": "BE 2026.165 Umbau bestehende  Mobilfunkanlage ZH_1806A",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3447003",
+        "displayName": "Im Fink 16 8800 Thalwil"
       }
     },
     {
@@ -33,37 +33,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.560306549072266,
-          47.301143646240234
+          8.561540603637695,
+          47.30009078979492
         ]
       },
       "properties": {
-        "nummer": "3378311",
-        "adresse": "Im Marbach 24 8800 Thalwil",
+        "nummer": "3447143",
+        "adresse": "Weberstrasse 6 8800 Thalwil",
         "gemeinde": "Thalwil",
-        "bautyp": "BE 2026.184 Erstellung Photovoltaikanlage (GP Marbach)",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3378311",
-        "displayName": "Im Marbach 24 8800 Thalwil"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.555282592773438,
-          47.30078125
-        ]
-      },
-      "properties": {
-        "nummer": "3379487",
-        "adresse": "Alpenstrasse 43 8800 Thalwil",
-        "gemeinde": "Thalwil",
-        "bautyp": "BE 2025.136-02 Innere Umbauten EFH, Erstellung Aussengeländer, Dachflächenfenster, Chromstahlkamin über Dach und PV-Anlage (Projektänderung Wintergarten)",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3379487",
-        "displayName": "Alpenstrasse 43 8800 Thalwil"
+        "bautyp": "BE 2026.190 Anpassung Parkplätze, Neubau Sitzplatz, Gartengestaltung",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3447143",
+        "displayName": "Weberstrasse 6 8800 Thalwil"
       }
     }
   ]

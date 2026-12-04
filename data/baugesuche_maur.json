@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:15:49.883Z",
-    "count": 1,
-    "successCount": 1,
+    "updated": "2026-12-04T14:10:37.897Z",
+    "count": 4,
+    "successCount": 4,
     "unmappedCount": 0,
     "gemeinde": "maur",
     "source": "https://portal.ebaugesuche.zh.ch/",
@@ -26,6 +26,63 @@
         "datum": "2026-11-20",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3388085",
         "displayName": "Gmeindacherweg 4a.1 8124 Maur"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.64243221282959,
+          47.354469299316406
+        ]
+      },
+      "properties": {
+        "nummer": "3414266",
+        "adresse": "Rainholzstrasse 11 8123 Ebmatingen",
+        "gemeinde": "Maur",
+        "bautyp": "Huber, Swimmingpool, WP, Carport",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3414266",
+        "displayName": "Rainholzstrasse 11 8123 Ebmatingen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.667645454406738,
+          47.340511322021484
+        ]
+      },
+      "properties": {
+        "nummer": "3438438",
+        "adresse": "Zürichstrasse 8 8124 Maur",
+        "gemeinde": "Maur",
+        "bautyp": "Gemeinde Maur, PV-Anlage Gemeindehaus Maur",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3438438",
+        "displayName": "Zürichstrasse 8 8124 Maur"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.659268379211426,
+          47.34364700317383
+        ]
+      },
+      "properties": {
+        "nummer": "3446568",
+        "adresse": "Schützenhausstrasse 1 8124 Maur",
+        "gemeinde": "Maur",
+        "bautyp": "Kündig, Dachsanierung, Einbau Dachflächenfenster und PV-Anlage",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3446568",
+        "displayName": "Schützenhausstrasse 1 8124 Maur"
       }
     }
   ]

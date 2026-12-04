@@ -1,71 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:16:06.918Z",
-    "count": 5,
-    "successCount": 5,
+    "updated": "2026-12-04T14:11:06.338Z",
+    "count": 2,
+    "successCount": 2,
     "unmappedCount": 0,
     "gemeinde": "weisslingen",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.787678718566895,
-          47.42886734008789
-        ]
-      },
-      "properties": {
-        "nummer": "3353333",
-        "adresse": "Ludetswilerstrasse 16 8484 Neschwil",
-        "gemeinde": "Weisslingen",
-        "bautyp": "Photovoltaikanlage auf Dach (mit Speicher), Ludetswilerstr. 16, GVZ-Nr. 1138, Kat.-Nr. 1958, Kernzone Weiler",
-        "datum": "2026-11-09",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3353333",
-        "displayName": "Ludetswilerstrasse 16 8484 Neschwil"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.76938247680664,
-          47.433773040771484
-        ]
-      },
-      "properties": {
-        "nummer": "3378532",
-        "adresse": "Tollenstrasse 23 8484 Weisslingen",
-        "gemeinde": "Weisslingen",
-        "bautyp": "Wetterschutzverglasung, Tollenstr. 23, GVZ-Nr. 615, Kat.-Nr. 2692, Zone W 1.4",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3378532",
-        "displayName": "Tollenstrasse 23 8484 Weisslingen"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.769523620605469,
-          47.42045211791992
-        ]
-      },
-      "properties": {
-        "nummer": "3379172",
-        "adresse": "Rennweg 30a.1 8484 Theilingen",
-        "gemeinde": "Weisslingen",
-        "bautyp": "Photovoltaikanlage auf Dach, Rennweg 30a.1, GVZ-Nr. 303, Kat.-Nr. 765, Lk und Kernzone Weiler",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3379172",
-        "displayName": "Rennweg 30a.1 8484 Theilingen"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {

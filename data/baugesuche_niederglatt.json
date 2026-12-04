@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:15:52.503Z",
-    "count": 1,
-    "successCount": 1,
+    "updated": "2026-12-04T14:10:42.747Z",
+    "count": 3,
+    "successCount": 3,
     "unmappedCount": 0,
     "gemeinde": "niederglatt",
     "source": "https://portal.ebaugesuche.zh.ch/",
@@ -26,6 +26,44 @@
         "datum": "2026-11-20",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3408905",
         "displayName": "Kirchrainstrasse 1 8172 Niederglatt ZH"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.494406700134277,
+          47.500667572021484
+        ]
+      },
+      "properties": {
+        "nummer": "3480028",
+        "adresse": "Brunnenwiesenstrasse 40 8172 Niederglatt",
+        "gemeinde": "Niederglatt",
+        "bautyp": "Faltbares Solarkraftwerk über den Beckenblöcken 1+2",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3480028",
+        "displayName": "Brunnenwiesenstrasse 40 8172 Niederglatt ZH"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.496711730957031,
+          47.48709487915039
+        ]
+      },
+      "properties": {
+        "nummer": "3487664",
+        "adresse": "Eschenbergstrasse 10 8172 Niederglatt",
+        "gemeinde": "Niederglatt",
+        "bautyp": "Erstellung Luft-Wasser-Wärmepumpe",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3487664",
+        "displayName": "Eschenbergstrasse 10 8172 Niederglatt ZH"
       }
     }
   ]

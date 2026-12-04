@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:15:49.811Z",
+    "updated": "2026-12-04T14:10:36.237Z",
     "count": 2,
     "successCount": 2,
     "unmappedCount": 0,
@@ -9,25 +9,6 @@
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.534567832946777,
-          47.28514099121094
-        ]
-      },
-      "properties": {
-        "nummer": "3379766",
-        "adresse": "Eggwiesweg 2 8135 Langnau am Albis",
-        "gemeinde": "Langnau am Albis",
-        "bautyp": "Neubau Kindergarten Eggwies",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3379766",
-        "displayName": "Eggwiesweg 2 8135 Langnau am Albis"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -45,6 +26,25 @@
         "datum": "2026-11-20",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3405796",
         "displayName": "Sihltalstrasse 79 8135 Langnau am Albis"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.53549861907959,
+          47.288124084472656
+        ]
+      },
+      "properties": {
+        "nummer": "3440558",
+        "adresse": "Kirchweg 5 8135 Langnau am Albis",
+        "gemeinde": "Langnau am Albis",
+        "bautyp": "Umbau EFH",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3440558",
+        "displayName": "Kirchweg 5 8135 Langnau am Albis"
       }
     }
   ]

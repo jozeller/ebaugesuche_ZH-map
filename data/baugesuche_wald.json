@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:16:05.668Z",
-    "count": 2,
-    "successCount": 1,
-    "unmappedCount": 1,
+    "updated": "2026-12-04T14:11:05.379Z",
+    "count": 3,
+    "successCount": 3,
+    "unmappedCount": 0,
     "gemeinde": "wald",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
@@ -11,15 +11,21 @@
   "features": [
     {
       "type": "Feature",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.917485237121582,
+          47.27822494506836
+        ]
+      },
       "properties": {
-        "nummer": "3369369",
-        "adresse": "Feisterbachweg - 8636 Wald ZH",
+        "nummer": "3443970",
+        "adresse": "Sagenrainstrasse 8-12, Waldeggstrasse  14 & 15 8636 Wald ZH",
         "gemeinde": "Wald (ZH)",
-        "bautyp": "Sanierung Feisterbachweg mit Ersatz Wasserleitung",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3369369",
-        "displayName": null
+        "bautyp": "Sagenrain Areal AG, Areal Sagenrain - Abbruch Gebäude Vers.-Nrn. 1592, 2340, 3480 - Neubauten / Umbau (Wohn-, Gewerbe- und Büronutzungen)",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3443970",
+        "displayName": "Sagenrainstrasse 8 8636 Wald ZH"
       }
     },
     {
@@ -27,18 +33,37 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.9271879196167,
-          47.26496887207031
+          8.932191848754883,
+          47.2619514465332
         ]
       },
       "properties": {
-        "nummer": "3369403",
-        "adresse": "Hauptstrasse 30b 8637 Laupen ZH",
+        "nummer": "3475929",
+        "adresse": "Winkelwiese 6 8637 Laupen ZH",
         "gemeinde": "Wald (ZH)",
-        "bautyp": "Aufstockung Mehrfamilienhaus",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3369403",
-        "displayName": "Hauptstrasse 30b 8637 Laupen ZH"
+        "bautyp": "Anbau Wintergarten",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3475929",
+        "displayName": "Winkelwiese 6 8637 Laupen ZH"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.947668075561523,
+          47.2928581237793
+        ]
+      },
+      "properties": {
+        "nummer": "3475963",
+        "adresse": "Gheist 1.2 8636 Wald ZH",
+        "gemeinde": "Wald (ZH)",
+        "bautyp": "Abbruch Schopf, Neubau Remise",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3475963",
+        "displayName": "Gheist 1.2 8636 Wald ZH"
       }
     }
   ]

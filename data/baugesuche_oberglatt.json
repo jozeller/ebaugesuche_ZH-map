@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:15:52.813Z",
-    "count": 1,
-    "successCount": 0,
-    "unmappedCount": 1,
+    "updated": "2026-12-04T14:10:43.976Z",
+    "count": 3,
+    "successCount": 3,
+    "unmappedCount": 0,
     "gemeinde": "oberglatt",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
@@ -11,15 +11,59 @@
   "features": [
     {
       "type": "Feature",
-      "geometry": null,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.507436752319336,
+          47.47425079345703
+        ]
+      },
       "properties": {
-        "nummer": "3375638",
-        "adresse": "Hofacherstrasse 8154 Oberglatt",
+        "nummer": "3457473",
+        "adresse": "Eichweg 4 8154 Oberglatt ZH",
         "gemeinde": "Oberglatt",
-        "bautyp": "Erstellung einer PV-Anlage, neben Gebäude Vers.-Nr. 499, Kat.-Nr. 728, Hofacherstrasse 4.2, 8154 Oberglatt",
-        "datum": "2026-11-12",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3375638",
-        "displayName": null
+        "bautyp": "Erstellung neue Parkplätze mit Velounterstand",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3457473",
+        "displayName": "Eichweg 4 8154 Oberglatt ZH"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.501937866210938,
+          47.47991943359375
+        ]
+      },
+      "properties": {
+        "nummer": "3459234",
+        "adresse": "Wehntalerstrasse 7 8154 Oberglatt ZH",
+        "gemeinde": "Oberglatt",
+        "bautyp": "Umnutzung und Innenumbau eines Lagers zu einem Fitnessstudio",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3459234",
+        "displayName": "Wehntalerstrasse 7 8154 Oberglatt ZH"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.509029388427734,
+          47.47023010253906
+        ]
+      },
+      "properties": {
+        "nummer": "3491856",
+        "adresse": "Höhenstrasse 17 8154 Oberglatt ZH",
+        "gemeinde": "Oberglatt",
+        "bautyp": "Abbruch Einfamilienhaus und Neubau Mehrfamilienhaus mit Einstellhalle",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3491856",
+        "displayName": "Höhenstrasse 17 8154 Oberglatt ZH"
       }
     }
   ]

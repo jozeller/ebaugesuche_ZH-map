@@ -1,274 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:16:15.557Z",
-    "count": 21,
-    "successCount": 20,
-    "unmappedCount": 1,
+    "updated": "2026-12-04T14:11:22.916Z",
+    "count": 22,
+    "successCount": 22,
+    "unmappedCount": 0,
     "gemeinde": "winterthur",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.725500106811523,
-          47.5080451965332
-        ]
-      },
-      "properties": {
-        "nummer": "3344588",
-        "adresse": "Blatterstrasse 5 8400 Winterthur",
-        "gemeinde": "Winterthur",
-        "bautyp": "Heizungssanierung: Ersatz der Gasheizung durch eine Luft/Wasser-Wärmepumpe (aussen aufgestellt) und Velounterstand",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3344588",
-        "displayName": "Blatterstrasse 5 8400 Winterthur"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.764918327331543,
-          47.485713958740234
-        ]
-      },
-      "properties": {
-        "nummer": "3344609",
-        "adresse": "Kanzleistrasse 36 8405 Winterthur",
-        "gemeinde": "Winterthur",
-        "bautyp": "Einbau Klimagerät",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3344609",
-        "displayName": "Kanzleistrasse 36 8405 Winterthur"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.737550735473633,
-          47.49912643432617
-        ]
-      },
-      "properties": {
-        "nummer": "3344627",
-        "adresse": "Palmstrasse 21 8400 Winterthur",
-        "gemeinde": "Winterthur",
-        "bautyp": "Velounterstand",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3344627",
-        "displayName": "Palmstrasse 21 8400 Winterthur"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.76681900024414,
-          47.50552749633789
-        ]
-      },
-      "properties": {
-        "nummer": "3344744",
-        "adresse": "Rümikerstrasse 12 8404 Winterthur",
-        "gemeinde": "Winterthur",
-        "bautyp": "Heizungssanierung: Ersatz der durch eine Luft/Wasser-Wärmepumpe (aussen aufgestellt)",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3344744",
-        "displayName": "Rümikerstrasse 12 8409 Winterthur"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.784668922424316,
-          47.484554290771484
-        ]
-      },
-      "properties": {
-        "nummer": "3361513",
-        "adresse": "Köhlbergstrasse 76 8405 Winterthur",
-        "gemeinde": "Winterthur",
-        "bautyp": "Südseitiges Nebengebäude: Geräteschuppen, Holzlager und Velounterstand",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3361513",
-        "displayName": "Köhlbergstrasse 76 8405 Winterthur"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.743124961853027,
-          47.5003547668457
-        ]
-      },
-      "properties": {
-        "nummer": "3361532",
-        "adresse": "Geiselweidstrasse 13.1 8404 Winterthur",
-        "gemeinde": "Winterthur",
-        "bautyp": "Ersatzbau der bestehenden Garage",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3361532",
-        "displayName": "Geiselweidstrasse 13.1 8400 Winterthur"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.723407745361328,
-          47.499412536621094
-        ]
-      },
-      "properties": {
-        "nummer": "3361554",
-        "adresse": "Bahnhofplatz 5 8400 Winterthur",
-        "gemeinde": "Winterthur",
-        "bautyp": "Fassadenänderung mit neuer Fenstereinteilung für Ausgabenfenster, neuer Sonnenschutz",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3361554",
-        "displayName": "Bahnhofplatz 5 8400 Winterthur"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "nummer": "3361567",
-        "adresse": "Guggenbühlstrasse (nördlich Nr. 1) 8404 Winterthur",
-        "gemeinde": "Winterthur",
-        "bautyp": "EKZ Römertor: 2-geschossiges Container-Provisorium für Drogerie für ca. 15 Monate auf bestehendem Parkplatz",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3361567",
-        "displayName": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.692877769470215,
-          47.511070251464844
-        ]
-      },
-      "properties": {
-        "nummer": "3361586",
-        "adresse": "Riedhofstrasse 11 8408 Winterthur",
-        "gemeinde": "Winterthur",
-        "bautyp": "Klimagerät (Splittgerät) - bereits erstellt",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3361586",
-        "displayName": "Riedhofstrasse 11 8408 Winterthur"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.68289852142334,
-          47.504642486572266
-        ]
-      },
-      "properties": {
-        "nummer": "3361599",
-        "adresse": "Wieshofstrasse 115 8408 Winterthur",
-        "gemeinde": "Winterthur",
-        "bautyp": "Erstellung einer ca. 360 m² grossen Ausstellungsfläche mit zwei Pergola-Ausstellungsmodellen, Bürocontainer sowie den dazugehörigen Parkierungs- und Erschliessungsflächen (bereits erstellt)",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3361599",
-        "displayName": "Wieshofstrasse 115 8408 Winterthur"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.689594268798828,
-          47.511539459228516
-        ]
-      },
-      "properties": {
-        "nummer": "3361612",
-        "adresse": "Wülflingerstrasse 285 8408 Winterthur",
-        "gemeinde": "Winterthur",
-        "bautyp": "Anbau Werk 2",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3361612",
-        "displayName": "Wülflingerstrasse 285 8408 Winterthur"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.711471557617188,
-          47.4911994934082
-        ]
-      },
-      "properties": {
-        "nummer": "3361639",
-        "adresse": "Ankerstrasse 22 8400 Winterthur",
-        "gemeinde": "Winterthur",
-        "bautyp": "3 neue Dachaufbauten (1 x Ersatz), 4 Dachflächenfenster (2 x Ersatz), 2 Oberlichter (Treppenhaus), Dämmung best. Dachaufbaute, Haus Nr. 22: Fensterersatz, 1 x Fenstertüre statt Fenster mit 2 Stufen zu Garten, Velounterstand, offener Parkplatz",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3361639",
-        "displayName": "Ankerstrasse 22 8406 Winterthur"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.758926391601562,
-          47.510807037353516
-        ]
-      },
-      "properties": {
-        "nummer": "3361655",
-        "adresse": "Guggenbühlstrasse 1 8404 Winterthur",
-        "gemeinde": "Winterthur",
-        "bautyp": "Sanierung Einkaufszentrum Römertor: Reversible Kältemaschinen zum Kühlen und Heizen",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3361655",
-        "displayName": "Guggenbühlstrasse 1 8404 Winterthur"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.696320533752441,
-          47.48352813720703
-        ]
-      },
-      "properties": {
-        "nummer": "3361669",
-        "adresse": "Hedy-Hahnloser-Strasse 94 8406 Winterthur",
-        "gemeinde": "Winterthur",
-        "bautyp": "Anbau gedeckter Sitzplatz",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3361669",
-        "displayName": "Hedy-Hahnloser-Strasse 94 8406 Winterthur"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -400,6 +140,291 @@
         "datum": "2026-11-20",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3402398",
         "displayName": "Adlerstrasse 2 8400 Winterthur"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.720834732055664,
+          47.50168991088867
+        ]
+      },
+      "properties": {
+        "nummer": "3455366",
+        "adresse": "Neuwiesenstrasse 14.1, 14 - 18, 18.1, 18.2 8400 Winterthur",
+        "gemeinde": "Winterthur",
+        "bautyp": "Abbruch Assek.Nr. 1137, 1138 und 1140, Sanierung des bestehenden, dreiteiligen Mehrfamilienhauses: Aufstockung des Bestandes mit zwei Geschossen, Anbau eines neuen Mehrfamilienhauses an der Konradstrasse",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3455366",
+        "displayName": "Neuwiesenstrasse 14.1 8400 Winterthur"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.701604843139648,
+          47.487064361572266
+        ]
+      },
+      "properties": {
+        "nummer": "3455395",
+        "adresse": "Auenrainstrasse 10 8406 Winterthur",
+        "gemeinde": "Winterthur",
+        "bautyp": "Energetische Gebäudesanierung, Ersatz SW-Kanalisation, Ersatz Balkone",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3455395",
+        "displayName": "Auenrainstrasse 10 8406 Winterthur"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.776066780090332,
+          47.46542739868164
+        ]
+      },
+      "properties": {
+        "nummer": "3455406",
+        "adresse": "Mulchlingerstrasse 83 8405 Winterthur",
+        "gemeinde": "Winterthur",
+        "bautyp": "Split-Klimaanlage",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3455406",
+        "displayName": "Mulchlingerstrasse 83 8405 Winterthur"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.755456924438477,
+          47.50746536254883
+        ]
+      },
+      "properties": {
+        "nummer": "3455429",
+        "adresse": "Römerstrasse 176 (Schutzobjekt) 8404 Winterthur",
+        "gemeinde": "Winterthur",
+        "bautyp": "Umnutzung Erdgeschoss von Büro zu Gesundheitspraxis und 1. Obergeschoss 2 Wohnungen zu Gesundheitspraxis",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3455429",
+        "displayName": "Römerstrasse 176 8404 Winterthur"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.752180099487305,
+          47.510650634765625
+        ]
+      },
+      "properties": {
+        "nummer": "3455445",
+        "adresse": "Zinzikerbergstrasse 5 8404 Winterthur",
+        "gemeinde": "Winterthur",
+        "bautyp": "Photovoltaikanlage",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3455445",
+        "displayName": "Zinzikerbergstrasse 5 8404 Winterthur"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.727851867675781,
+          47.503517150878906
+        ]
+      },
+      "properties": {
+        "nummer": "3455458",
+        "adresse": "Theaterstrasse 17 8400 Winterthur",
+        "gemeinde": "Winterthur",
+        "bautyp": "Flachdachausbau zur Dachterrasse für eine Bar im Roten Turm",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3455458",
+        "displayName": "Theaterstrasse 17 8400 Winterthur"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.71540355682373,
+          47.51580047607422
+        ]
+      },
+      "properties": {
+        "nummer": "3455471",
+        "adresse": "Buchrütiweg 6 8400 Winterthur",
+        "gemeinde": "Winterthur",
+        "bautyp": "Neubau Parkplatz und Velohäuschen",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3455471",
+        "displayName": "Buchrütiweg 6 8400 Winterthur"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.717985153198242,
+          47.512508392333984
+        ]
+      },
+      "properties": {
+        "nummer": "3455480",
+        "adresse": "Wolfensbergstrasse 40 8400 Winterthur",
+        "gemeinde": "Winterthur",
+        "bautyp": "Sanierung mit Anbau Dachgauben",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3455480",
+        "displayName": "Wolfensbergstrasse 40 8400 Winterthur"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.694631576538086,
+          47.485233306884766
+        ]
+      },
+      "properties": {
+        "nummer": "3455490",
+        "adresse": "Julie-Bikle-Strasse 110 8406 Winterthur",
+        "gemeinde": "Winterthur",
+        "bautyp": "Montage des Klima-Aussengeräts",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3455490",
+        "displayName": "Julie-Bikle-Strasse 110 8406 Winterthur"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7677583694458,
+          47.48734664916992
+        ]
+      },
+      "properties": {
+        "nummer": "3455519",
+        "adresse": "Brunnerstrasse 10 8405 Winterthur",
+        "gemeinde": "Winterthur",
+        "bautyp": "Abbruch Assek.-Nr. 436; Neubau Mehrfamilienhaus 7 Wohnungen, PV-Anlage, 7 Parkplätze (davon 6 in der Tiefgarage und 1 im Freien), Autolift, Velounterstand",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3455519",
+        "displayName": "Brunnerstrasse 10 8405 Winterthur"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.708456039428711,
+          47.50999069213867
+        ]
+      },
+      "properties": {
+        "nummer": "3455530",
+        "adresse": "Winzerstrasse 52 (im Inventar Denkmalpflege) 8400 Winterthur",
+        "gemeinde": "Winterthur",
+        "bautyp": "Photovoltaikanlage Aufdach (ISOS-A)",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3455530",
+        "displayName": "Winzerstrasse 52 8400 Winterthur"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.752017974853516,
+          47.50105667114258
+        ]
+      },
+      "properties": {
+        "nummer": "3455548",
+        "adresse": "Talackerstrasse 89a 8404 Winterthur",
+        "gemeinde": "Winterthur",
+        "bautyp": "Umnutzung Bürogebäude für Schulbetrieb und Einbau einer hindernisfreien WC-Anlage nach SIA 500",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3455548",
+        "displayName": "Talackerstrasse 89a 8404 Winterthur"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.724811553955078,
+          47.50355911254883
+        ]
+      },
+      "properties": {
+        "nummer": "3455562",
+        "adresse": "Schaffhauserstrasse 11 8400 Winterthur",
+        "gemeinde": "Winterthur",
+        "bautyp": "Nachträgliche Bewilligung eines bestehenden Tunnels und einer Erweiterung der Zisterne",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3455562",
+        "displayName": "Schaffhauserstrasse 11 8400 Winterthur"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.751782417297363,
+          47.48844909667969
+        ]
+      },
+      "properties": {
+        "nummer": "3455594",
+        "adresse": "Tösstalstrasse 180 8400 Winterthur",
+        "gemeinde": "Winterthur",
+        "bautyp": "Abbruch (Assek-Nr. 7041), Neubau Mehrfamilienhaus mit 8 Wohnungen",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3455594",
+        "displayName": "Tösstalstrasse 180 8400 Winterthur"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.749436378479004,
+          47.4974365234375
+        ]
+      },
+      "properties": {
+        "nummer": "3455632",
+        "adresse": "Kronaustrasse 17.1, 19.1 8404 Winterthur",
+        "gemeinde": "Winterthur",
+        "bautyp": "Abbruch Assek.-Nr. 680 und 763, Neubau Recyclinghof (kommunale Hauptsammelstelle) mit Recyclinghalle und Betriebsgebäude",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3455632",
+        "displayName": "Kronaustrasse 17.1 8404 Winterthur"
       }
     }
   ]

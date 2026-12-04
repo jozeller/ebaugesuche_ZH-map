@@ -1,32 +1,12 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:15:46.867Z",
-    "count": 1,
-    "successCount": 1,
+    "updated": "2026-12-04T14:10:29.022Z",
+    "count": 0,
+    "successCount": 0,
     "unmappedCount": 0,
     "gemeinde": "gossau",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
-  "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.765310287475586,
-          47.29791259765625
-        ]
-      },
-      "properties": {
-        "nummer": "3386180",
-        "adresse": "Austrasse 55 8625 Gossau ZH",
-        "gemeinde": "Gossau (ZH)",
-        "bautyp": "Erschliessung Lagerraum im UG durch Rampe",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3386180",
-        "displayName": "Austrasse 55 8625 Gossau ZH"
-      }
-    }
-  ]
+  "features": []
 }

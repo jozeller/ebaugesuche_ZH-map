@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:15:44.009Z",
+    "updated": "2026-12-04T14:10:25.230Z",
     "count": 2,
     "successCount": 2,
     "unmappedCount": 0,
@@ -9,25 +9,6 @@
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.71217155456543,
-          47.288761138916016
-        ]
-      },
-      "properties": {
-        "nummer": "3339378",
-        "adresse": "Löwenstrasse 1 8133 Esslingen",
-        "gemeinde": "Egg",
-        "bautyp": "Umnutzung Wohngebäude zu Gewerbe / Sanierung und Erstellung Aufbauten auf Terasse (alles bereits erstellt)",
-        "datum": "2026-11-04",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3339378",
-        "displayName": "Löwenstrasse 1 8133 Esslingen"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -45,6 +26,25 @@
         "datum": "2026-11-18",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3404829",
         "displayName": "Ober Halden 11 8132 Hinteregg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.696228981018066,
+          47.2843132019043
+        ]
+      },
+      "properties": {
+        "nummer": "3439476",
+        "adresse": "Usser-Vollikon 9 8132 Egg b. Zürich",
+        "gemeinde": "Egg",
+        "bautyp": "Wasseranschlussgesuch (ohne Aussteckung)",
+        "datum": "2026-11-25",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3439476",
+        "displayName": "Usser-Vollikon 9 8132 Egg b. Zürich"
       }
     }
   ]

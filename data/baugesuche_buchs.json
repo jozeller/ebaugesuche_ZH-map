@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:15:39.577Z",
+    "updated": "2026-12-04T14:10:18.170Z",
     "count": 1,
     "successCount": 1,
     "unmappedCount": 0,
@@ -14,18 +14,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.436878204345703,
-          47.45726013183594
+          8.440447807312012,
+          47.46028518676758
         ]
       },
       "properties": {
-        "nummer": "1838920",
-        "adresse": "Unterdorfstrasse 2 8107 Buchs ZH",
+        "nummer": "3454829",
+        "adresse": "Weinbergstrasse 34 8107 Buchs ZH",
         "gemeinde": "Buchs (ZH)",
-        "bautyp": "Prjektänderung: Innere Umbauten, Fensterersatz sowie Anpassung einer Fassadenöffnung an der Südfassade",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/1838920",
-        "displayName": "Unterdorfstrasse 2 8107 Buchs ZH"
+        "bautyp": "Erstellung Freizeitanlage",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3454829",
+        "displayName": "Weinbergstrasse 34 8107 Buchs ZH"
       }
     }
   ]

@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:15:59.019Z",
-    "count": 4,
-    "successCount": 4,
+    "updated": "2026-12-04T14:10:53.490Z",
+    "count": 3,
+    "successCount": 3,
     "unmappedCount": 0,
     "gemeinde": "richterswil",
     "source": "https://portal.ebaugesuche.zh.ch/",
@@ -14,18 +14,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.700223922729492,
-          47.2120361328125
+          8.693102836608887,
+          47.211517333984375
         ]
       },
       "properties": {
-        "nummer": "3335029",
-        "adresse": "Erlenstrasse 35, 37 und 41 8805 Richterswil",
+        "nummer": "3441961",
+        "adresse": "Reidholzstrasse 26c 8805 Richterswil",
         "gemeinde": "Richterswil",
-        "bautyp": "Installation 3 Luft/Wasser-Wärmepumpen (aussenaufgestellt)",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3335029",
-        "displayName": "Erlenstrasse 35 8805 Richterswil"
+        "bautyp": "Sanierung und Erweiterung Einfamilienhaus",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3441961",
+        "displayName": "Reidholzstrasse 26c 8805 Richterswil"
       }
     },
     {
@@ -33,18 +33,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.699125289916992,
-          47.2111930847168
+          8.685839653015137,
+          47.20139694213867
         ]
       },
       "properties": {
-        "nummer": "3349102",
-        "adresse": "Glärnischstrasse 100 8805 Richterswil",
+        "nummer": "3457435",
+        "adresse": "Obere Schwandenstrasse 2 8833 Samstagern",
         "gemeinde": "Richterswil",
-        "bautyp": "Neugestaltung Garten",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3349102",
-        "displayName": "Glärnischstrasse 100 8805 Richterswil"
+        "bautyp": "Installation Reklameleuchtschrift",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3457435",
+        "displayName": "Obere Schwandenstrasse 2 8833 Samstagern"
       }
     },
     {
@@ -52,37 +52,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.696038246154785,
-          47.20907211303711
+          8.700211524963379,
+          47.21307373046875
         ]
       },
       "properties": {
-        "nummer": "3349137",
-        "adresse": "Bodenstrasse 42 8805 Richterswil",
+        "nummer": "3471777",
+        "adresse": "Erlenstrasse 54b 8805 Richterswil",
         "gemeinde": "Richterswil",
-        "bautyp": "Umbau und Aufstockung Reiheneinfamilienhaus",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3349137",
-        "displayName": "Bodenstrasse 42 8805 Richterswil"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.701048851013184,
-          47.21363830566406
-        ]
-      },
-      "properties": {
-        "nummer": "3349425",
-        "adresse": "Seestrasse 67 8805 Richterswil",
-        "gemeinde": "Richterswil",
-        "bautyp": "Neubau Terrassenüberdachung mit Terrassensanierung (bereits erstellt)",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3349425",
-        "displayName": "Seestrasse 67 8805 Richterswil"
+        "bautyp": "Installation Split-Klimagerät",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3471777",
+        "displayName": "Erlenstrasse 54b 8805 Richterswil"
       }
     }
   ]

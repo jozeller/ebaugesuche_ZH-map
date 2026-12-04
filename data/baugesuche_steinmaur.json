@@ -1,33 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:16:01.174Z",
-    "count": 2,
-    "successCount": 2,
+    "updated": "2026-12-04T14:10:59.336Z",
+    "count": 3,
+    "successCount": 3,
     "unmappedCount": 0,
     "gemeinde": "steinmaur",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.445658683776855,
-          47.485870361328125
-        ]
-      },
-      "properties": {
-        "nummer": "3372709",
-        "adresse": "Steinbruchstrasse 4.2 8162 Steinmaur",
-        "gemeinde": "Steinmaur",
-        "bautyp": "Ersatz Schutzdach und Neubau Werkunterstand",
-        "datum": "2026-11-11",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3372709",
-        "displayName": "Steinbruchstrasse 4.2 8162 Steinmaur"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -45,6 +26,44 @@
         "datum": "2026-11-20",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3418988",
         "displayName": "Tobelstrasse 5.2 8162 Steinmaur"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.451861381530762,
+          47.49260330200195
+        ]
+      },
+      "properties": {
+        "nummer": "3432721",
+        "adresse": "Ringstrasse 28 8162 Steinmaur",
+        "gemeinde": "Steinmaur",
+        "bautyp": "Einbau Klimaanlage",
+        "datum": "2026-11-25",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3432721",
+        "displayName": "Ringstrasse 28 8162 Steinmaur"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.461291313171387,
+          47.49525451660156
+        ]
+      },
+      "properties": {
+        "nummer": "3440458",
+        "adresse": "Salenstrasse 10a.3 8162 Steinmaur",
+        "gemeinde": "Steinmaur",
+        "bautyp": "Gewächshaus",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3440458",
+        "displayName": "Salenstrasse 10a.3 8162 Steinmaur"
       }
     }
   ]

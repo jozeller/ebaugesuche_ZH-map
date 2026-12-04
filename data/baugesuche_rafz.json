@@ -1,71 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:15:57.434Z",
+    "updated": "2026-12-04T14:10:51.386Z",
     "count": 4,
-    "successCount": 4,
-    "unmappedCount": 0,
+    "successCount": 3,
+    "unmappedCount": 1,
     "gemeinde": "rafz",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.542778968811035,
-          47.61348342895508
-        ]
-      },
-      "properties": {
-        "nummer": "3385800",
-        "adresse": "Gajebärg 3 8197 Rafz",
-        "gemeinde": "Rafz",
-        "bautyp": "Neubau Mehrfamilienhaus mit Tiefgarage",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3385800",
-        "displayName": "Gajebärg 3 8197 Rafz"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.541177749633789,
-          47.613677978515625
-        ]
-      },
-      "properties": {
-        "nummer": "3386140",
-        "adresse": "Höhewäg 14 8197 Rafz",
-        "gemeinde": "Rafz",
-        "bautyp": "Neubau Mehrfamilienhaus mit Tiefgarage",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3386140",
-        "displayName": "Höhewäg 14 8197 Rafz"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.529975891113281,
-          47.6140251159668
-        ]
-      },
-      "properties": {
-        "nummer": "3386764",
-        "adresse": "Im Boden 11.2 8197 Rafz",
-        "gemeinde": "Rafz",
-        "bautyp": "Ersatz Gartenhaus",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3386764",
-        "displayName": "Im Boden 11.2 8197 Rafz"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -83,6 +26,57 @@
         "datum": "2026-11-20",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3420050",
         "displayName": "Brüelgass 11a 8197 Rafz"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "nummer": "3456504",
+        "adresse": "Ecke Schalmenackerwäg und Tannewäg 8197 Rafz",
+        "gemeinde": "Rafz",
+        "bautyp": "Neubau Technikzentrale sasag",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3456504",
+        "displayName": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.555397987365723,
+          47.59969711303711
+        ]
+      },
+      "properties": {
+        "nummer": "3495497",
+        "adresse": "Rüdlingerstrasse 51 8197 Rafz",
+        "gemeinde": "Rafz",
+        "bautyp": "Inbetriebnahme Tankanlage Spargelhof",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3495497",
+        "displayName": "Rüdlingerstrasse 51 8197 Rafz"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.558821678161621,
+          47.606292724609375
+        ]
+      },
+      "properties": {
+        "nummer": "3495606",
+        "adresse": "Wisetal 1 8197 Rafz",
+        "gemeinde": "Rafz",
+        "bautyp": "Erstellung Befüll- und Waschplatz ohne Dach für Pflanzenschutzspritzen",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3495606",
+        "displayName": "Wisetal 1 8197 Rafz"
       }
     }
   ]

@@ -1,46 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:15:40.769Z",
+    "updated": "2026-12-04T14:10:19.853Z",
     "count": 4,
-    "successCount": 3,
-    "unmappedCount": 1,
+    "successCount": 4,
+    "unmappedCount": 0,
     "gemeinde": "bülach",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.54410457611084,
-          47.518463134765625
-        ]
-      },
-      "properties": {
-        "nummer": "3365576",
-        "adresse": "Seemattstrasse 22 8180 Bülach",
-        "gemeinde": "Bülach",
-        "bautyp": "Erstellung Sichtschutzwand",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3365576",
-        "displayName": "Seemattstrasse 22 8180 Bülach"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "nummer": "3369659",
-        "adresse": "Feldstrasse 63 8180 Bülach",
-        "gemeinde": "Bülach",
-        "bautyp": "Neubau Betriebsgebäude Habegger AG",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3369659",
-        "displayName": null
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -77,6 +45,44 @@
         "datum": "2026-11-20",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3399694",
         "displayName": "Marktgasse 7 8180 Bülach"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.531365394592285,
+          47.51478576660156
+        ]
+      },
+      "properties": {
+        "nummer": "3438140",
+        "adresse": "Storchenwiese 9 8180 Bülach",
+        "gemeinde": "Bülach",
+        "bautyp": "Anbau an bestehendes Einfamilienhauses",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3438140",
+        "displayName": "Storchenwiese 9 8180 Bülach"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.549389839172363,
+          47.526058197021484
+        ]
+      },
+      "properties": {
+        "nummer": "3479147",
+        "adresse": "Am Fasnachtsbuck 10 8180 Bülach",
+        "gemeinde": "Bülach",
+        "bautyp": "Energetische Sanierung, Wintergarten auf Dachterrasse und Erstellung Parkplatz",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3479147",
+        "displayName": "Am Fasnachtsbuck 10 8180 Bülach"
       }
     }
   ]

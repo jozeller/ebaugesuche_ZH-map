@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:16:00.709Z",
-    "count": 2,
+    "updated": "2026-12-04T14:10:56.884Z",
+    "count": 1,
     "successCount": 1,
-    "unmappedCount": 1,
+    "unmappedCount": 0,
     "gemeinde": "seegräben",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
@@ -14,31 +14,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.77532958984375,
-          47.334266662597656
+          8.772150039672852,
+          47.34431457519531
         ]
       },
       "properties": {
-        "nummer": "3330928",
-        "adresse": "Aretshaldenstrasse 53 8607 Aathal-Seegräben",
+        "nummer": "3482589",
+        "adresse": "Dorfstrasse 8607 Aathal-Seegräben",
         "gemeinde": "Seegräben",
-        "bautyp": "Aretshaldenstrasse 53, 8607 Seegräben, Rohner, PVA",
-        "datum": "2026-11-03",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3330928",
-        "displayName": "Aretshaldenstrasse 53 8607 Aathal-Seegräben"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "nummer": "3357599",
-        "adresse": "Gstalderstrasse 8607 Aathal-Seegräben",
-        "gemeinde": "Seegräben",
-        "bautyp": "Neubau PVA, Gstalderstrasse 59, 8607 Aathal-Seegräben",
-        "datum": "2026-11-05",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3357599",
-        "displayName": null
+        "bautyp": "Anbau Zimmer",
+        "datum": "2026-12-03",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3482589",
+        "displayName": "Dorfstrasse # 8607 Aathal-Seegräben"
       }
     }
   ]

@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:16:37.174Z",
-    "count": 55,
-    "successCount": 55,
-    "unmappedCount": 0,
+    "updated": "2026-12-04T14:12:01.655Z",
+    "count": 69,
+    "successCount": 68,
+    "unmappedCount": 1,
     "gemeinde": "zürich",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
@@ -14,18 +14,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.487940788269043,
-          47.392967224121094
+          8.49619197845459,
+          47.377464294433594
         ]
       },
       "properties": {
-        "nummer": "3316208",
-        "adresse": "Max-Högger-Strasse 80 8048 Zürich",
+        "nummer": "3416036",
+        "adresse": "Albisriederstrasse 199b 8047 Zürich",
         "gemeinde": "Zürich",
-        "bautyp": "UBS VZA2 Aussenraumaufwertung",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3316208",
-        "displayName": "Max-Högger-Strasse 80 8048 Zürich"
+        "bautyp": "Provisorium Heizzentrale Albisriederstrasse 199b, 8047 Zürich",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3416036",
+        "displayName": "Albisriederstrasse 199b 8047 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "nummer": "3416688",
+        "adresse": "Witikonerstrasse anstelle 198 8053 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Ersatzneubau, Autolift, 8 Abstellplätze in Tiefgarage, 1 Abstellplatz im Freien, PV-Anlage",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3416688",
+        "displayName": null
       }
     },
     {
@@ -33,18 +46,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.561915397644043,
-          47.40657043457031
+          8.543351173400879,
+          47.374412536621094
         ]
       },
       "properties": {
-        "nummer": "3316404",
-        "adresse": "Funkwiesenstrasse 94 8050 Zürich",
+        "nummer": "3451751",
+        "adresse": "Mühlegasse 3 8001 Zürich",
         "gemeinde": "Zürich",
-        "bautyp": "Ersatzneubau MFH Funkwiesenstrasse",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3316404",
-        "displayName": "Funkwiesenstrasse 94 8050 Zürich"
+        "bautyp": "Boulevardcafé GOODYS",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3451751",
+        "displayName": "Mühlegasse 3 8001 Zürich"
       }
     },
     {
@@ -52,18 +65,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.536590576171875,
-          47.38909149169922
+          8.554043769836426,
+          47.42535400390625
         ]
       },
       "properties": {
-        "nummer": "3316519",
-        "adresse": "Kornhausstrasse 34 8006 Zürich",
+        "nummer": "3452071",
+        "adresse": "Schaffhauserstrasse 560 8052 Zürich",
         "gemeinde": "Zürich",
-        "bautyp": "Gesamthandgemeinschaft Stadthuus, Dachsanierung MFH, Zürich",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3316519",
-        "displayName": "Kornhausstrasse 34 8006 Zürich"
+        "bautyp": "Studentisches Wohnheim",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3452071",
+        "displayName": "Schaffhauserstrasse 560 8052 Zürich"
       }
     },
     {
@@ -71,18 +84,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.534744262695312,
-          47.36116027832031
+          8.596796989440918,
+          47.35795211791992
         ]
       },
       "properties": {
-        "nummer": "3316121",
-        "adresse": "Mythenquai 20 8002 Zürich",
+        "nummer": "3452085",
+        "adresse": "Trichtenhausenstrasse 21 8053 Zürich",
         "gemeinde": "Zürich",
-        "bautyp": "Erstellung von Dachaufbauten im Geschoss M8 für Mieterausbau der Geschosse M03, M01, M1, M5 & M6",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3316121",
-        "displayName": "Mythenquai 20 8002 Zürich"
+        "bautyp": "7420_Trichtenhausenstrasse 21-23",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3452085",
+        "displayName": "Trichtenhausenstrasse 21 8053 Zürich"
       }
     },
     {
@@ -90,18 +103,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.52489948272705,
-          47.34173583984375
+          8.515318870544434,
+          47.37947082519531
         ]
       },
       "properties": {
-        "nummer": "3316176",
-        "adresse": "Frohalpstrasse 53 8038 Zürich",
+        "nummer": "3475596",
+        "adresse": "Bullingerstrasse 1 8004 Zürich",
         "gemeinde": "Zürich",
-        "bautyp": "Rankgerüst als Sonnenschutz",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3316176",
-        "displayName": "Frohalpstrasse 53 8038 Zürich"
+        "bautyp": "PVA WS Bullingerhof",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3475596",
+        "displayName": "Bullingerstrasse 1 8004 Zürich"
       }
     },
     {
@@ -109,692 +122,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.473587989807129,
-          47.391021728515625
-        ]
-      },
-      "properties": {
-        "nummer": "3316206",
-        "adresse": "Dachslernstrasse 87 8048 Zürich",
-        "gemeinde": "Zürich",
-        "bautyp": "Ersatzneubau Dachslernstrasse 87 8048 Zürich",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3316206",
-        "displayName": "Dachslernstrasse 87 8048 Zürich"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.530138969421387,
-          47.37374496459961
-        ]
-      },
-      "properties": {
-        "nummer": "3316211",
-        "adresse": "Bäckerstrasse 1 8004 Zürich",
-        "gemeinde": "Zürich",
-        "bautyp": "Abänderungseingabe zum Baugesuch 0233 Bäckerstrasse",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3316211",
-        "displayName": "Bäckerstrasse 1 8004 Zürich"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.543861389160156,
-          47.385013580322266
-        ]
-      },
-      "properties": {
-        "nummer": "3316213",
-        "adresse": "Volkmarstrasse 10 8006 Zürich",
-        "gemeinde": "Zürich",
-        "bautyp": "Revisionseingabe Dachgeschosswohnung",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3316213",
-        "displayName": "Volkmarstrasse 10 8006 Zürich"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.551831245422363,
-          47.363182067871094
-        ]
-      },
-      "properties": {
-        "nummer": "3316232",
-        "adresse": "Reinhardstrasse 19 8008 Zürich",
-        "gemeinde": "Zürich",
-        "bautyp": "Mieterumbau",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3316232",
-        "displayName": "Reinhardstrasse 19 8008 Zürich"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.548816680908203,
-          47.369693756103516
-        ]
-      },
-      "properties": {
-        "nummer": "3316259",
-        "adresse": "Rämistrasse 28 8001 Zürich",
-        "gemeinde": "Zürich",
-        "bautyp": "Umgebungsgestaltung Rämistrasse 28+30, Zürich",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3316259",
-        "displayName": "Rämistrasse 28 8001 Zürich"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.512947082519531,
-          47.32697677612305
-        ]
-      },
-      "properties": {
-        "nummer": "3316292",
-        "adresse": "Leimbachstrasse 160 8041 Zürich",
-        "gemeinde": "Zürich",
-        "bautyp": "TWS Sihlweid",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3316292",
-        "displayName": "Leimbachstrasse 160 8041 Zürich"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.553420066833496,
-          47.35792922973633
-        ]
-      },
-      "properties": {
-        "nummer": "3316309",
-        "adresse": "Lindenstrasse 38 8008 Zürich",
-        "gemeinde": "Zürich",
-        "bautyp": "Erstellung zwei Multi-Split-Klimaanlagen für Behandlungsräume Naturheilpraxis 1. OG",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3316309",
-        "displayName": "Lindenstrasse 38 8008 Zürich"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.507643699645996,
-          47.38399124145508
-        ]
-      },
-      "properties": {
-        "nummer": "3316337",
-        "adresse": "Eichbühlstrasse 69 8004 Zürich",
-        "gemeinde": "Zürich",
-        "bautyp": "UMBAU + AUFSTOCKUNG MFH EICHBÜHLSTRASSE 69, ZÜRICH HOFSEITIGE BALKONANBAUTEN, FASSADENSANIERUNG",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3316337",
-        "displayName": "Eichbühlstrasse 69 8004 Zürich"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.535938262939453,
-          47.40864181518555
-        ]
-      },
-      "properties": {
-        "nummer": "3316360",
-        "adresse": "Holunderweg 16 8050 Zürich",
-        "gemeinde": "Zürich",
-        "bautyp": "Parkanlage Birchwald / Holunderwäldchen",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3316360",
-        "displayName": "Holunderweg 16 8050 Zürich"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.510414123535156,
-          47.32455062866211
-        ]
-      },
-      "properties": {
-        "nummer": "3316392",
-        "adresse": "Grossackerstrasse 63 8041 Zürich",
-        "gemeinde": "Zürich",
-        "bautyp": "Heizungsersatz Wohnsiedlung Grossacker",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3316392",
-        "displayName": "Grossackerstrasse 63 8041 Zürich"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.534357070922852,
-          47.37654113769531
-        ]
-      },
-      "properties": {
-        "nummer": "3316402",
-        "adresse": "Lagerstrasse 1 8004 Zürich",
-        "gemeinde": "Zürich",
-        "bautyp": "Umnutzung Ladenlokal zu Gastronomiebetrieb",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3316402",
-        "displayName": "Lagerstrasse 1 8004 Zürich"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.543839454650879,
-          47.42470932006836
-        ]
-      },
-      "properties": {
-        "nummer": "3316412",
-        "adresse": "Hertensteinstrasse 20 8052 Zürich",
-        "gemeinde": "Zürich",
-        "bautyp": "BE 407/26 Rückbau Parkplatz",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3316412",
-        "displayName": "Hertensteinstrasse 20 8052 Zürich"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.548978805541992,
-          47.42018127441406
-        ]
-      },
-      "properties": {
-        "nummer": "3316556",
-        "adresse": "Schaffhauserstrasse 488 8052 Zürich",
-        "gemeinde": "Zürich",
-        "bautyp": "Ersatzneubau Mehrfamilienhaus, Schaffhauserstrasse 488 und 490, 8052 Zürich (neu)",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3316556",
-        "displayName": "Schaffhauserstrasse 488 8052 Zürich"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.537155151367188,
-          47.364837646484375
-        ]
-      },
-      "properties": {
-        "nummer": "2602203",
-        "adresse": "General-Guisan-Quai 20 8002 Zürich",
-        "gemeinde": "Zürich",
-        "bautyp": "2608 Sanierung Whg, Rotes Schloss, 2. OG, General-Guisan-Quai 20, 8001 Zürich",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/2602203",
-        "displayName": "General-Guisan-Quai 20 8002 Zürich"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.582545280456543,
-          47.40416717529297
-        ]
-      },
-      "properties": {
-        "nummer": "3316634",
-        "adresse": "Glattwiesenstrasse 86 8051 Zürich",
-        "gemeinde": "Zürich",
-        "bautyp": "Abänderungseingabe zu Erweiterung Schulanlage Luchswiesen Bauentscheid 406/2: Wellenpark",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3316634",
-        "displayName": "Glattwiesenstrasse 86 8051 Zürich"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.553739547729492,
-          47.38328170776367
-        ]
-      },
-      "properties": {
-        "nummer": "3316709",
-        "adresse": "Spyristrasse 48 8044 Zürich",
-        "gemeinde": "Zürich",
-        "bautyp": "Neubau Wohnhaus Spyristrasse 48",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3316709",
-        "displayName": "Spyristrasse 48 8044 Zürich"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.540724754333496,
-          47.42502212524414
-        ]
-      },
-      "properties": {
-        "nummer": "3316767",
-        "adresse": "Schwellistrasse 2 8052 Zürich",
-        "gemeinde": "Zürich",
-        "bautyp": "2348 Ersatzneubau 7 MFH, Schwellistrasse 2-10, 30-38, 8052 Zürich",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3316767",
-        "displayName": "Schwellistrasse 2 8052 Zürich"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.534252166748047,
-          47.367801666259766
-        ]
-      },
-      "properties": {
-        "nummer": "3317195",
-        "adresse": "Bleicherweg 50 8002 Zürich",
-        "gemeinde": "Zürich",
-        "bautyp": "Nebenwirtschaft zu Coiffeursalon im EG, strassenseitiges Ausgabefenster (im Inventar Denkmalpflege)",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3317195",
-        "displayName": "Bleicherweg 50 8002 Zürich"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.548237800598145,
-          47.365333557128906
-        ]
-      },
-      "properties": {
-        "nummer": "2060173",
-        "adresse": "Falkenstrasse 22, Seefeldstrasse 1 . 8008 Zürich",
-        "gemeinde": "Zürich",
-        "bautyp": "Austauschpläne Umnutzung Laden und Büro zu Praxis, Anpassung der inneren Einteilung UG, EG und 1. OG, Kälteanlage 4. OG",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/2060173",
-        "displayName": "Falkenstrasse 22 8008 Zürich"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.508137702941895,
-          47.40293502807617
-        ]
-      },
-      "properties": {
-        "nummer": "3317269",
-        "adresse": "Am Hönggerberg 84 8049 Zürich",
-        "gemeinde": "Zürich",
-        "bautyp": "Mobilfunk-Antennenanlage (neuer Standort) auf dem Dach des Landwirtschafts-, Gärtnerei- und Oekonomiegebäudes: 700–900 MHz; 1 x 600 W ERP, 1 x 750 W ERP, 1800–2600 MHz; 1 x 1630 W ERP, 1 x 2800 W ERP und 3400 MHz; 1 x 800 W ERP, 1 x 1250 W ERP",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3317269",
-        "displayName": "Am Hönggerberg 84 8049 Zürich"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.514006614685059,
-          47.37646484375
-        ]
-      },
-      "properties": {
-        "nummer": "3318224",
-        "adresse": "Badenerstrasse 285 8003 Zürich",
-        "gemeinde": "Zürich",
-        "bautyp": "Umbau MFH mit Dachgeschosserweiterung",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3318224",
-        "displayName": "Badenerstrasse 285 8003 Zürich"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.544147491455078,
-          47.38372039794922
-        ]
-      },
-      "properties": {
-        "nummer": "3350282",
-        "adresse": "Sonneggsteig 5 8006 Zürich",
-        "gemeinde": "Zürich",
-        "bautyp": "26.06 Velounterstand Sonneggsteig 3 und 5",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3350282",
-        "displayName": "Sonneggsteig 5 8006 Zürich"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.538178443908691,
-          47.3674430847168
-        ]
-      },
-      "properties": {
-        "nummer": "3350305",
-        "adresse": "Dreikönigstrasse 7 8002 Zürich",
-        "gemeinde": "Zürich",
-        "bautyp": "Leistungsanpassung an best. Mobilfunkanlage für Swisscom (Schweiz) AG. / ZHKA",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3350305",
-        "displayName": "Dreikönigstrasse 7 8002 Zürich"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.48143196105957,
-          47.38652420043945
-        ]
-      },
-      "properties": {
-        "nummer": "3350264",
-        "adresse": "Feldblumenstrasse 28 8048 Zürich",
-        "gemeinde": "Zürich",
-        "bautyp": "Nutzung Garage im EG als Brockenstube - keine baulichen Änderungen",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3350264",
-        "displayName": "Feldblumenstrasse 28 8048 Zürich"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.563406944274902,
-          47.360450744628906
-        ]
-      },
-      "properties": {
-        "nummer": "3350275",
-        "adresse": "Forchstrasse 140 8032 Zürich",
-        "gemeinde": "Zürich",
-        "bautyp": "Ersatz Ausseneinheiten Kälteanlagen",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3350275",
-        "displayName": "Forchstrasse 140 8032 Zürich"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.535320281982422,
-          47.37411117553711
-        ]
-      },
-      "properties": {
-        "nummer": "3350288",
-        "adresse": "Löwenstrasse 19 8001 Zürich",
-        "gemeinde": "Zürich",
-        "bautyp": "DWA Löwenstrasse 19 8001 Zürich",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3350288",
-        "displayName": "Löwenstrasse 19 8001 Zürich"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.52719783782959,
-          47.3547248840332
-        ]
-      },
-      "properties": {
-        "nummer": "3350322",
-        "adresse": "Bruneggweg 6 8002 Zürich",
-        "gemeinde": "Zürich",
-        "bautyp": "An- und Umbau EFH",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3350322",
-        "displayName": "Bruneggweg 6 8002 Zürich"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.550244331359863,
-          47.424537658691406
-        ]
-      },
-      "properties": {
-        "nummer": "3350374",
-        "adresse": "Sperletweg 20 8052 Zürich",
-        "gemeinde": "Zürich",
-        "bautyp": "Aufstockung und Erweiterung Mehrfamilienhaus",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3350374",
-        "displayName": "Sperletweg 20 8052 Zürich"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.554269790649414,
-          47.358558654785156
-        ]
-      },
-      "properties": {
-        "nummer": "3350402",
-        "adresse": "Seefeldstrasse 111 8008 Zürich",
-        "gemeinde": "Zürich",
-        "bautyp": "Mieterausbau LiDL Seefeldstrasse",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3350402",
-        "displayName": "Seefeldstrasse 111 8008 Zürich"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.574484825134277,
-          47.355567932128906
-        ]
-      },
-      "properties": {
-        "nummer": "3350464",
-        "adresse": "Forchstrasse 315 8008 Zürich",
-        "gemeinde": "Zürich",
-        "bautyp": "Nutzungsänderung Forchstrasse 315, 1. OG rechts – befristete gewerbliche Vermietung",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3350464",
-        "displayName": "Forchstrasse 315 8008 Zürich"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.531229972839355,
-          47.33879089355469
-        ]
-      },
-      "properties": {
-        "nummer": "3194240",
-        "adresse": "Studackerstrasse 19 8038 Zürich",
-        "gemeinde": "Zürich",
-        "bautyp": "Abänderungspläne \"Balkontürme Studackerstrasse 19 mit 1.5m Auskragung\" mit BE 1115/26 bewilligt",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3194240",
-        "displayName": "Studackerstrasse 19 8038 Zürich"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.526741981506348,
-          47.41120147705078
-        ]
-      },
-      "properties": {
-        "nummer": "3350472",
-        "adresse": "Wehntalerstrasse 276 8046 Zürich",
-        "gemeinde": "Zürich",
-        "bautyp": "3. Abänderungseingabe zu dem mit BE-36-25 bewilligten Ersatzneubau Wehntalerstrasse 276",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3350472",
-        "displayName": "Wehntalerstrasse 276 8046 Zürich"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.5460786819458,
-          47.419761657714844
-        ]
-      },
-      "properties": {
-        "nummer": "3316597",
-        "adresse": "Höhenring 7 8052 Zürich",
-        "gemeinde": "Zürich",
-        "bautyp": "2347 Ersatzneubau MFH, Höhenring 7, 8052 Zürich",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3316597",
-        "displayName": "Höhenring 7 8052 Zürich"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.545105934143066,
-          47.369529724121094
-        ]
-      },
-      "properties": {
-        "nummer": "3350434",
-        "adresse": "Frankengasse 6 8001 Zürich",
-        "gemeinde": "Zürich",
-        "bautyp": "MFH_Frankengasse 6_8001 Zürich",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3350434",
-        "displayName": "Frankengasse 6 8001 Zürich"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.543802261352539,
-          47.36935043334961
-        ]
-      },
-      "properties": {
-        "nummer": "3350469",
-        "adresse": "Limmatquai 20 8001 Zürich",
-        "gemeinde": "Zürich",
-        "bautyp": "Umbau / Umnutzung Ladenlokal",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3350469",
-        "displayName": "Limmatquai 20 8001 Zürich"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.545660018920898,
-          47.41037368774414
-        ]
-      },
-      "properties": {
-        "nummer": "3352298",
-        "adresse": "Ohmstrasse 11, Querstrasse . 8050 Zürich",
-        "gemeinde": "Zürich",
-        "bautyp": "Neue Aussenwirtschaft (30 Sitzplätze) zu bestehendem Gastrobetrieb, nachträgliches Gesuch (im Inventar Denkmalpflege)",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3352298",
-        "displayName": "Ohmstrasse 11 8050 Zürich"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.550317764282227,
-          47.40943145751953
+          8.550259590148926,
+          47.409423828125
         ]
       },
       "properties": {
@@ -1052,6 +381,937 @@
         "datum": "2026-11-20",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3389203",
         "displayName": "Löwenstrasse 51 8001 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.498115539550781,
+          47.40105056762695
+        ]
+      },
+      "properties": {
+        "nummer": "3415982",
+        "adresse": "Bauherrenstrasse 45 8049 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Erweiterung Holzzaun",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3415982",
+        "displayName": "Bauherrenstrasse 45 8049 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.529352188110352,
+          47.3841667175293
+        ]
+      },
+      "properties": {
+        "nummer": "3415994",
+        "adresse": "Gasometerstrasse 28 8005 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Umnutzung EG MFH Gasometerstrasse 28, 8005 Zürich",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3415994",
+        "displayName": "Gasometerstrasse 28 8005 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.477437973022461,
+          47.38943862915039
+        ]
+      },
+      "properties": {
+        "nummer": "3416020",
+        "adresse": "Mirabellenstrasse 3 8048 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Heizungssanierung Mirabellenstrasse 3, Zürich",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3416020",
+        "displayName": "Mirabellenstrasse 3 8048 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.519719123840332,
+          47.38884735107422
+        ]
+      },
+      "properties": {
+        "nummer": "3416072",
+        "adresse": "Schiffbaustrasse 2 8005 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "ZHRD - Zürich Hard - 180524000006",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3416072",
+        "displayName": "Schiffbaustrasse 2 8005 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.526738166809082,
+          47.38294982910156
+        ]
+      },
+      "properties": {
+        "nummer": "3416102",
+        "adresse": "Neugasse 85 8005 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Einbau Trennwand in Wohnung",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3416102",
+        "displayName": "Neugasse 85 8005 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.536437034606934,
+          47.37166213989258
+        ]
+      },
+      "properties": {
+        "nummer": "3416120",
+        "adresse": "Pelikanstrasse 18 8001 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Haus zur Kaufleuten Vergrösserung Notausgänge Klub - Saal Nüschelerstrasse",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3416120",
+        "displayName": "Pelikanstrasse 18 8001 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.55776309967041,
+          47.40621566772461
+        ]
+      },
+      "properties": {
+        "nummer": "3416124",
+        "adresse": "Herbstweg 21 8050 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "ZOBU - Zürich Oerlikon Buechwisen - 260113000019",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3416124",
+        "displayName": "Herbstweg 21 8050 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.538901329040527,
+          47.367897033691406
+        ]
+      },
+      "properties": {
+        "nummer": "3416135",
+        "adresse": "Talstrasse 9 8001 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "\"Aesthetify Praxis\" Zürich - Umnutzung und Mieterausbau: Ladenlokal zu Praxis",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3416135",
+        "displayName": "Talstrasse 9 8001 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.534646034240723,
+          47.3945198059082
+        ]
+      },
+      "properties": {
+        "nummer": "3416139",
+        "adresse": "Seminarstrasse 79 8057 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Umbau Seminarstrasse 79, 8057 Zürich",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3416139",
+        "displayName": "Seminarstrasse 79 8057 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.563834190368652,
+          47.37590789794922
+        ]
+      },
+      "properties": {
+        "nummer": "3416180",
+        "adresse": "Toblerstrasse 111 8044 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Erneuerung Stadtvilla",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3416180",
+        "displayName": "Toblerstrasse 111 8044 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.539173126220703,
+          47.409996032714844
+        ]
+      },
+      "properties": {
+        "nummer": "3416189",
+        "adresse": "Oleanderstrasse 5 8050 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Oleanderstrasse",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3416189",
+        "displayName": "Oleanderstrasse 5 8050 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.535897254943848,
+          47.407527923583984
+        ]
+      },
+      "properties": {
+        "nummer": "3416197",
+        "adresse": "Birchstrasse 87 8050 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Kantonsschule Zürich Nord, Kunst im Aussenraum",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3416197",
+        "displayName": "Birchstrasse 87 8050 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.543336868286133,
+          47.38582229614258
+        ]
+      },
+      "properties": {
+        "nummer": "3416218",
+        "adresse": "Turnerstrasse 27 8006 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Umnutzung MFH Turnerstrasse 27, Umnutzung",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3416218",
+        "displayName": "Turnerstrasse 27 8006 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.503106117248535,
+          47.40596389770508
+        ]
+      },
+      "properties": {
+        "nummer": "3416255",
+        "adresse": "Gsteigstrasse 75a 8049 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "PV-Anlage Heusser Jakob, Zürich ZH",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3416255",
+        "displayName": "Gsteigstrasse 75a 8049 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.526716232299805,
+          47.38332748413086
+        ]
+      },
+      "properties": {
+        "nummer": "3416277",
+        "adresse": "Neugasse 83 8005 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Einbau Trennwand in Wohnung",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3416277",
+        "displayName": "Neugasse 83 8005 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.52608585357666,
+          47.36903381347656
+        ]
+      },
+      "properties": {
+        "nummer": "3416309",
+        "adresse": "Manessestrasse 1 8003 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Sportanlage Sihlhölzli",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3416309",
+        "displayName": "Manessestrasse 1 8003 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.543559074401855,
+          47.38552474975586
+        ]
+      },
+      "properties": {
+        "nummer": "3416336",
+        "adresse": "Turnerstrasse 25 8006 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Bewilligung einer Solaranlage auf dem Dach",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3416336",
+        "displayName": "Turnerstrasse 25 8006 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.492201805114746,
+          47.377906799316406
+        ]
+      },
+      "properties": {
+        "nummer": "3416349",
+        "adresse": "Albisriederstrasse 268 8047 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Ersatzneubau Albisriederstrasse",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3416349",
+        "displayName": "Albisriederstrasse 268 8047 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.552027702331543,
+          47.363338470458984
+        ]
+      },
+      "properties": {
+        "nummer": "3416376",
+        "adresse": "Mühlebachstrasse 54 8008 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Wärmepumpen Flachdach Mühlebachstrasse 54",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3416376",
+        "displayName": "Mühlebachstrasse 54 8008 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.526555061340332,
+          47.41111373901367
+        ]
+      },
+      "properties": {
+        "nummer": "3416453",
+        "adresse": "Wehntalerstrasse 276 8046 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Umbau / Verschiebung Mobilfunkanlage Sunrise ZH171-1",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3416453",
+        "displayName": "Wehntalerstrasse 276 8046 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.552498817443848,
+          47.3589973449707
+        ]
+      },
+      "properties": {
+        "nummer": "3416467",
+        "adresse": "Blumenweg 17 8008 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Bilingual School - Blumenweg 15/17",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3416467",
+        "displayName": "Blumenweg 17 8008 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.566178321838379,
+          47.36541748046875
+        ]
+      },
+      "properties": {
+        "nummer": "3416494",
+        "adresse": "Bergstrasse 157 8032 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Sanierung und Erweiterung Mehrfamilienhaus",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3416494",
+        "displayName": "Bergstrasse 157 8032 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.532038688659668,
+          47.361785888671875
+        ]
+      },
+      "properties": {
+        "nummer": "3416518",
+        "adresse": "Seestrasse 53 8002 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Ausbau / Umbau der bestehenden Mobilfunkanlage SALT ''ZH_1800A''",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3416518",
+        "displayName": "Seestrasse 53 8002 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.523099899291992,
+          47.37010955810547
+        ]
+      },
+      "properties": {
+        "nummer": "3416531",
+        "adresse": "Weststrasse 50 8003 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Sanierung, Umnutzung & Aufstockung des MFH in der Weststrasse 50 / Gerhardstrasse 5",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3416531",
+        "displayName": "Weststrasse 50 8003 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.564480781555176,
+          47.36125564575195
+        ]
+      },
+      "properties": {
+        "nummer": "3416589",
+        "adresse": "Hofackerstrasse 34, 36, 36a, 40, 42 8032 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Sanierung, Umnutzung Büro zu Wohnen, Ersatz DG, Dachflächenfenster, Dachterrasse mit Pergolen, Verlängerung Kamin und Lüftung, Balkonvergrösserung, Fensterersatz, Änderung innere Einteilung, Umgebungsveränderungen, Spielplatz, Änderung Parkplatzsituation",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3416589",
+        "displayName": "Hofackerstrasse 34 8032 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.540323257446289,
+          47.37630081176758
+        ]
+      },
+      "properties": {
+        "nummer": "3416602",
+        "adresse": "Schützengasse 4, Waisenhaussstrasse 5 . 8001 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Provisorium Rückkühler für Ersatzneubau, befristet bis 31. Dezember 2035 (wiederholte Ausschreibung)",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3416602",
+        "displayName": "Schützengasse 4 8001 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.55034351348877,
+          47.38260269165039
+        ]
+      },
+      "properties": {
+        "nummer": "3419934",
+        "adresse": "Landoltstrasse 5 8006 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Sanierung MFH Landoltstrasse 5",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3419934",
+        "displayName": "Landoltstrasse 5 8006 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.529733657836914,
+          47.382747650146484
+        ]
+      },
+      "properties": {
+        "nummer": "3421151",
+        "adresse": "Neugasse 50 8005 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "McDonald's Restaurant Langstrasse: Nachträgliche Bewilligung Kältemaschine",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3421151",
+        "displayName": "Neugasse 50 8005 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.562628746032715,
+          47.348487854003906
+        ]
+      },
+      "properties": {
+        "nummer": "3421156",
+        "adresse": "Bellerivestrasse 263 8008 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Staubsaugerplätze Bellerivestrasse 263, 301",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3421156",
+        "displayName": "Bellerivestrasse 263 8008 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.537518501281738,
+          47.37317657470703
+        ]
+      },
+      "properties": {
+        "nummer": "3451644",
+        "adresse": "Füsslistrasse 6 8001 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Mieterausbau 1. Obergeschoss Füsslistrasse 6, 8001 Zürich zu BE 1424/22",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3451644",
+        "displayName": "Füsslistrasse 6 8001 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.546503067016602,
+          47.372962951660156
+        ]
+      },
+      "properties": {
+        "nummer": "3451650",
+        "adresse": "Neumarkt 21 8001 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Ciwan, Salat Sandwich Café Bar, Neumarkt 21, 8001 Zürich",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3451650",
+        "displayName": "Neumarkt 21 8001 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.519449234008789,
+          47.37330627441406
+        ]
+      },
+      "properties": {
+        "nummer": "3451652",
+        "adresse": "Kalkbreitestrasse 41 8003 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "SIYA Café - Kalkbreitestrasse 41",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3451652",
+        "displayName": "Kalkbreitestrasse 41 8003 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.550385475158691,
+          47.36074447631836
+        ]
+      },
+      "properties": {
+        "nummer": "3451691",
+        "adresse": "Dufourstrasse 73 8008 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Abänderungspläne zu BE 1718/22",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3451691",
+        "displayName": "Dufourstrasse 73 8008 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.548999786376953,
+          47.358097076416016
+        ]
+      },
+      "properties": {
+        "nummer": "3451825",
+        "adresse": "Bellerivestrasse 34 8008 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Mieterausbau Klinik neue Pyramide",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3451825",
+        "displayName": "Bellerivestrasse 34 8008 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.548810958862305,
+          47.41822814941406
+        ]
+      },
+      "properties": {
+        "nummer": "3452022",
+        "adresse": "Grünhaldenstrasse 40 8052 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "G40, Zürich - Ersatzneubau eines Mehrfamilienhauses",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3452022",
+        "displayName": "Grünhaldenstrasse 40 8052 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.503480911254883,
+          47.36712646484375
+        ]
+      },
+      "properties": {
+        "nummer": "3451709",
+        "adresse": "Döltschiweg 130a 8055 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "GZ Heuried, Umbau bestehender Unterstand",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3451709",
+        "displayName": "Döltschiweg 130a 8055 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.54096508026123,
+          47.36888122558594
+        ]
+      },
+      "properties": {
+        "nummer": "3451716",
+        "adresse": "Fraumünsterstrasse 16 8001 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Disney Zürich",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3451716",
+        "displayName": "Fraumünsterstrasse 16 8001 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.54404067993164,
+          47.37718200683594
+        ]
+      },
+      "properties": {
+        "nummer": "3451832",
+        "adresse": "Central 2 8001 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Mieterausbau Goodwin",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3451832",
+        "displayName": "Central 2 8001 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.522429466247559,
+          47.3679084777832
+        ]
+      },
+      "properties": {
+        "nummer": "3451938",
+        "adresse": "Zurlindenstrasse 15 8003 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Sanierung MFH Zurlindenstrasse 15",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3451938",
+        "displayName": "Zurlindenstrasse 15 8003 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.55410385131836,
+          47.357852935791016
+        ]
+      },
+      "properties": {
+        "nummer": "3451991",
+        "adresse": "Seefeldstrasse 128 8008 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Posthof Seefeldstrasse 128",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3451991",
+        "displayName": "Seefeldstrasse 128 8008 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.521995544433594,
+          47.36957550048828
+        ]
+      },
+      "properties": {
+        "nummer": "3451770",
+        "adresse": "Dietzingerstrasse 3 8003 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Umbau Büro B1O 170 und Produktionsraum B1O 160, 1.Obergeschoss, Dietzingerstrasse 3, Zürich",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3451770",
+        "displayName": "Dietzingerstrasse 3 8003 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.508451461791992,
+          47.3555793762207
+        ]
+      },
+      "properties": {
+        "nummer": "3451871",
+        "adresse": "Hegianwandweg 79 8045 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Familienheim-Genossenschaft, Bauetappe 16; Abflussreduktion Regenwasser",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3451871",
+        "displayName": "Hegianwandweg 79 8045 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.533007621765137,
+          47.35988998413086
+        ]
+      },
+      "properties": {
+        "nummer": "3451995",
+        "adresse": "Sternenstrasse 21 8002 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Umbau & Sanierung MFH Sternenstrasse",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3451995",
+        "displayName": "Sternenstrasse 21 8002 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.532909393310547,
+          47.35575866699219
+        ]
+      },
+      "properties": {
+        "nummer": "3452038",
+        "adresse": "Mythenquai 100 8002 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Provisorischer Sicherheitszaun \"Villa Schneeligut\"",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3452038",
+        "displayName": "Mythenquai 100 8002 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.499553680419922,
+          47.42601776123047
+        ]
+      },
+      "properties": {
+        "nummer": "3452064",
+        "adresse": "Mühlackerstrasse 110 8046 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Cluster Heizungsersatz / Dekarbonisierung Los1 / LNr 6565 | Mühlackserstrasse 102-1118 | 8046 Zürich",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3452064",
+        "displayName": "Mühlackerstrasse 110 8046 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.508561134338379,
+          47.384124755859375
+        ]
+      },
+      "properties": {
+        "nummer": "3451776",
+        "adresse": "Knüslistrasse 12 8004 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Ausbau / Umbau der bestehenden Anlage Salt \"ZH_0023C\"",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3451776",
+        "displayName": "Knüslistrasse 12 8004 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.521995544433594,
+          47.36957550048828
+        ]
+      },
+      "properties": {
+        "nummer": "3451780",
+        "adresse": "Dietzingerstrasse 3 8003 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Thermische Sanierung denkmalgeschützter und Ersatz von normalen Fenstern im Lichthof",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3451780",
+        "displayName": "Dietzingerstrasse 3 8003 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.526766777038574,
+          47.416221618652344
+        ]
+      },
+      "properties": {
+        "nummer": "3451869",
+        "adresse": "Hürstholzstrasse 11 8046 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Umbau Wohngebäude und Terrassenanbau",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3451869",
+        "displayName": "Hürstholzstrasse 11 8046 Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.50838565826416,
+          47.384429931640625
+        ]
+      },
+      "properties": {
+        "nummer": "3452028",
+        "adresse": "Knüslistrasse 4 8004 Zürich",
+        "gemeinde": "Zürich",
+        "bautyp": "Gaslager",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3452028",
+        "displayName": "Knüslistrasse 4 8004 Zürich"
       }
     }
   ]

@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:15:37.446Z",
-    "count": 5,
-    "successCount": 5,
+    "updated": "2026-12-04T14:10:14.466Z",
+    "count": 1,
+    "successCount": 1,
     "unmappedCount": 0,
     "gemeinde": "adliswil",
     "source": "https://portal.ebaugesuche.zh.ch/",
@@ -14,94 +14,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.521562576293945,
-          47.31296157836914
+          8.52996826171875,
+          47.31257629394531
         ]
       },
       "properties": {
-        "nummer": "3337709",
-        "adresse": "Rellstenstrasse 9 8134 Adliswil",
+        "nummer": "3424393",
+        "adresse": "Grundstrasse 20a 8134 Adliswil",
         "gemeinde": "Adliswil",
-        "bautyp": "Multisplit Klimaanlage zur Kühlung Einfamilienhaus",
-        "datum": "2026-11-04",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3337709",
-        "displayName": "Rellstenstrasse 9 8134 Adliswil"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.525369644165039,
-          47.30265808105469
-        ]
-      },
-      "properties": {
-        "nummer": "3357393",
-        "adresse": "Sihlaustrasse 13 8134 Adliswil",
-        "gemeinde": "Adliswil",
-        "bautyp": "REFH, Sihlaustrasse 13, 8134 Adliswil, LWWP",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3357393",
-        "displayName": "Sihlaustrasse 13 8134 Adliswil"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.518401145935059,
-          47.31144714355469
-        ]
-      },
-      "properties": {
-        "nummer": "3357443",
-        "adresse": "Hofernweg 20 8134 Adliswil",
-        "gemeinde": "Adliswil",
-        "bautyp": "Umbau Doppelhaushälfte, Hofernweg 20, 8134 Adliswil ZH",
-        "datum": "2026-11-10",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3357443",
-        "displayName": "Hofernweg 20 8134 Adliswil"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.530609130859375,
-          47.31672286987305
-        ]
-      },
-      "properties": {
-        "nummer": "3362364",
-        "adresse": "Lebernstrasse 29 8134 Adliswil",
-        "gemeinde": "Adliswil",
-        "bautyp": "Umgestaltung Garten",
-        "datum": "2026-11-09",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3362364",
-        "displayName": "Lebernstrasse 29 8134 Adliswil"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.523209571838379,
-          47.31842041015625
-        ]
-      },
-      "properties": {
-        "nummer": "3369240",
-        "adresse": "Soodstrasse 53 8134 Adliswil",
-        "gemeinde": "Adliswil",
-        "bautyp": "Gewerbebau Soodstrasse 53+55 Adliswil, Umplatzierung Entsorgung",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3369240",
-        "displayName": "Soodstrasse 53 8134 Adliswil"
+        "bautyp": "Neubau Mehrfamilienhaus Grundstrass 20a Adliswil",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3424393",
+        "displayName": "Grundstrasse 20a 8134 Adliswil"
       }
     }
   ]

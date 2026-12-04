@@ -1,52 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:15:56.483Z",
-    "count": 4,
-    "successCount": 4,
+    "updated": "2026-12-04T14:10:49.471Z",
+    "count": 3,
+    "successCount": 3,
     "unmappedCount": 0,
     "gemeinde": "pfäffikon",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.777950286865234,
-          47.37308883666992
-        ]
-      },
-      "properties": {
-        "nummer": "3327528",
-        "adresse": "Hotzenweidstrasse 49 8330 Pfäffikon ZH",
-        "gemeinde": "Pfäffikon",
-        "bautyp": "unbeheizte Wohnraumerweiterung und Terrassenüberdachung im Attikageschoss beim Gebäude Vers.-Nr. 2165",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3327528",
-        "displayName": "Hotzenweidstrasse 49 8330 Pfäffikon ZH"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.788342475891113,
-          47.362892150878906
-        ]
-      },
-      "properties": {
-        "nummer": "3388030",
-        "adresse": "Tumbelenstrasse 60a 8330 Pfäffikon ZH",
-        "gemeinde": "Pfäffikon",
-        "bautyp": "Teilweise erstellte Mauer und Sichtschutz beim Gebäude Vers.-Nr. 3290, ohne Aussteckung",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3388030",
-        "displayName": "Tumbelenstrasse 60a 8330 Pfäffikon ZH"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -83,6 +45,25 @@
         "datum": "2026-11-20",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3423077",
         "displayName": "Rappengasse 1 8330 Pfäffikon ZH"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.76949405670166,
+          47.366455078125
+        ]
+      },
+      "properties": {
+        "nummer": "3446763",
+        "adresse": "Schanzstrasse 15 8330 Pfäffikon",
+        "gemeinde": "Pfäffikon",
+        "bautyp": "Fahrzeugunterstand Feuerwehr (bereits erstellt) neben Feuerwehrdepot",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3446763",
+        "displayName": "Schanzstrasse 15 8330 Pfäffikon ZH"
       }
     }
   ]

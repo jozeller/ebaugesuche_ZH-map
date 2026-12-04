@@ -1,33 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:15:50.482Z",
-    "count": 2,
-    "successCount": 1,
-    "unmappedCount": 1,
+    "updated": "2026-12-04T14:10:40.106Z",
+    "count": 4,
+    "successCount": 2,
+    "unmappedCount": 2,
     "gemeinde": "meilen",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.660466194152832,
-          47.266929626464844
-        ]
-      },
-      "properties": {
-        "nummer": "3371770",
-        "adresse": "Gruebstrasse 36 8706 Meilen",
-        "gemeinde": "Meilen",
-        "bautyp": "Wohnraumerweiterung EFH mit inneren Umbauten (PV-Anlage und Luft-Wasser-Wärmepumpe) bei Vers. Nr. 1932",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3371770",
-        "displayName": "Gruebstrasse 36 8706 Meilen"
-      }
-    },
     {
       "type": "Feature",
       "geometry": null,
@@ -39,6 +20,57 @@
         "datum": "2026-11-20",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3406497",
         "displayName": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "nummer": "3440276",
+        "adresse": "Abschnitt Dollikerstrasse bis Strasse Im Rotholz - 8706 Meilen",
+        "gemeinde": "Meilen",
+        "bautyp": "Erstellung Ringschluss Wasserversorgungsleitung Dollikerstrasse - Im Rotholz / Weid",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3440276",
+        "displayName": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.648500442504883,
+          47.28983688354492
+        ]
+      },
+      "properties": {
+        "nummer": "3477044",
+        "adresse": "Herrenweg 125.2 8706 Meilen",
+        "gemeinde": "Meilen",
+        "bautyp": "Instandstellung Geräteschopf bei Vers. Nr. 3235",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3477044",
+        "displayName": "Herrenweg 125.2 8706 Meilen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.642645835876465,
+          47.267391204833984
+        ]
+      },
+      "properties": {
+        "nummer": "3477606",
+        "adresse": "Seestrasse 628 8706 Meilen",
+        "gemeinde": "Meilen",
+        "bautyp": "Erstellung zusätzliches Fenster bei Vers. Nr. 2262",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3477606",
+        "displayName": "Seestrasse 628 8706 Meilen"
       }
     }
   ]

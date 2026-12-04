@@ -1,12 +1,70 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:16:00.740Z",
-    "count": 0,
-    "successCount": 0,
+    "updated": "2026-12-04T14:10:58.108Z",
+    "count": 3,
+    "successCount": 3,
     "unmappedCount": 0,
     "gemeinde": "stadel",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.461453437805176,
+          47.530189514160156
+        ]
+      },
+      "properties": {
+        "nummer": "3492620",
+        "adresse": "Brunnacherstrasse  12 8174 Stadel b. Niederglatt",
+        "gemeinde": "Stadel",
+        "bautyp": "Erstellung eines Lamellendaches und einer Stützmauer",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3492620",
+        "displayName": "Brunnacherstrasse 12 8174 Stadel b. Niederglatt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.463736534118652,
+          47.5273551940918
+        ]
+      },
+      "properties": {
+        "nummer": "3493154",
+        "adresse": "Bachserstrasse 15e 8174 Stadel b. Niederglatt",
+        "gemeinde": "Stadel",
+        "bautyp": "Installation einer Klimaanlage",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3493154",
+        "displayName": "Bachserstrasse 15e 8174 Stadel b. Niederglatt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.47319507598877,
+          47.54157638549805
+        ]
+      },
+      "properties": {
+        "nummer": "3493635",
+        "adresse": "Bifigstrasse 10 8175 Windlach",
+        "gemeinde": "Stadel",
+        "bautyp": "Überdachung (Satteldach) von Hauseingang",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3493635",
+        "displayName": "Bifigstrasse 10 8175 Windlach"
+      }
+    }
+  ]
 }

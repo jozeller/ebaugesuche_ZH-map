@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:15:59.724Z",
+    "updated": "2026-12-04T14:10:56.345Z",
     "count": 3,
     "successCount": 3,
     "unmappedCount": 0,
@@ -9,25 +9,6 @@
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.526060104370117,
-          47.448055267333984
-        ]
-      },
-      "properties": {
-        "nummer": "3326798",
-        "adresse": "Katzenrütistrasse 43b 8153 Rümlang",
-        "gemeinde": "Rümlang",
-        "bautyp": "Neubau Pool mit Sichtschutzwänden",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3326798",
-        "displayName": "Katzenrütistrasse 43b 8153 Rümlang"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -64,6 +45,25 @@
         "datum": "2026-11-20",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3391724",
         "displayName": "Ifangstrasse 114 8153 Rümlang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.530640602111816,
+          47.453121185302734
+        ]
+      },
+      "properties": {
+        "nummer": "3437511",
+        "adresse": "Bahnhofstrasse 28 8153 Rümlang",
+        "gemeinde": "Rümlang",
+        "bautyp": "Anpassung und Neuinstallation Reklamen an den Schaufenstern und Türe der Nordwestfassade",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3437511",
+        "displayName": "Bahnhofstrasse 28 8153 Rümlang"
       }
     }
   ]

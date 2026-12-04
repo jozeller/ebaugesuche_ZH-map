@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:15:55.529Z",
+    "updated": "2026-12-04T14:10:48.227Z",
     "count": 1,
     "successCount": 1,
     "unmappedCount": 0,
@@ -14,18 +14,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.644719123840332,
-          47.51057052612305
+          8.643767356872559,
+          47.50875473022461
         ]
       },
       "properties": {
-        "nummer": "3389703",
-        "adresse": "Spöristrasse 1.1 8422 Pfungen",
+        "nummer": "3444396",
+        "adresse": "Reckholdernstrasse 17 8422 Pfungen",
         "gemeinde": "Pfungen",
-        "bautyp": "Neubau 2 Terrassenhäuser und vier Reiheneinfamilienhäuser sowie Tiefgarage",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3389703",
-        "displayName": "Spöristrasse 1.1 8422 Pfungen"
+        "bautyp": "Erstellen einer Tiefgarage mit 3 Einstellplätzen",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3444396",
+        "displayName": "Reckholdernstrasse 17 8422 Pfungen"
       }
     }
   ]

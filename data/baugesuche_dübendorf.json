@@ -1,33 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:15:42.304Z",
-    "count": 5,
-    "successCount": 5,
+    "updated": "2026-12-04T14:10:23.519Z",
+    "count": 6,
+    "successCount": 6,
     "unmappedCount": 0,
     "gemeinde": "dübendorf",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.618728637695312,
-          47.400962829589844
-        ]
-      },
-      "properties": {
-        "nummer": "3341321",
-        "adresse": "Grundstrasse 22 8600 Dübendorf",
-        "gemeinde": "Dübendorf",
-        "bautyp": "Nutzungsänderung zweier Räume im EG zu Büro",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3341321",
-        "displayName": "Grundstrasse 22 8600 Dübendorf"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -102,6 +83,44 @@
         "datum": "2026-11-20",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3387935",
         "displayName": "Im Brand 15 8600 Dübendorf"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.625603675842285,
+          47.39764404296875
+        ]
+      },
+      "properties": {
+        "nummer": "3447500",
+        "adresse": "Bettlistrasse 39 8600 Dübendorf",
+        "gemeinde": "Dübendorf",
+        "bautyp": "Ersatzneubau 3 Mehrfamilienhäuser mit gemeinsamer Tiefgarage",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3447500",
+        "displayName": "Bettlistrasse 39 8600 Dübendorf"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.620259284973145,
+          47.39328384399414
+        ]
+      },
+      "properties": {
+        "nummer": "3482316",
+        "adresse": "Grüzenstrasse 25.1 8600 Dübendorf",
+        "gemeinde": "Dübendorf",
+        "bautyp": "Gesamterneuerung und Erweiterung Wohnüberbauung Grüzenstrasse 23, 27",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3482316",
+        "displayName": "Grüzenstrasse 25.1 8600 Dübendorf"
       }
     }
   ]

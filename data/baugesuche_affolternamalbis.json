@@ -1,33 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:15:38.129Z",
-    "count": 3,
-    "successCount": 3,
+    "updated": "2026-12-04T14:10:16.306Z",
+    "count": 4,
+    "successCount": 4,
     "unmappedCount": 0,
     "gemeinde": "affolternamalbis",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.451706886291504,
-          47.277587890625
-        ]
-      },
-      "properties": {
-        "nummer": "3383131",
-        "adresse": "Betpurstrasse 7 8910 Affoltern am Albis",
-        "gemeinde": "Affoltern am Albis",
-        "bautyp": "Neubau Unterflurcontainer",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3383131",
-        "displayName": "Betpurstrasse 7 8910 Affoltern am Albis"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -64,6 +45,44 @@
         "datum": "2026-11-20",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3417531",
         "displayName": "Mühlebergstrasse 23 8910 Affoltern am Albis"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.45111083984375,
+          47.27029800415039
+        ]
+      },
+      "properties": {
+        "nummer": "3449258",
+        "adresse": "Ringstrasse 4 8910 Affoltern am Albis",
+        "gemeinde": "Affoltern am Albis",
+        "bautyp": "Umbau und Anbau EFH",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3449258",
+        "displayName": "Ringstrasse 4 8910 Affoltern am Albis"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.454767227172852,
+          47.28057861328125
+        ]
+      },
+      "properties": {
+        "nummer": "3480355",
+        "adresse": "Zürichstrasse 128 8910 Affoltern am Albis",
+        "gemeinde": "Affoltern am Albis",
+        "bautyp": "Nutzungsänderung Gewerbeeinheit in Yoga- und Pilates-Studio",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3480355",
+        "displayName": "Zürichstrasse 128 8910 Affoltern am Albis"
       }
     }
   ]

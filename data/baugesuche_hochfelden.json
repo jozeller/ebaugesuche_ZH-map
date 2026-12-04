@@ -1,32 +1,12 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:15:48.321Z",
-    "count": 1,
-    "successCount": 1,
+    "updated": "2026-12-04T14:10:32.639Z",
+    "count": 0,
+    "successCount": 0,
     "unmappedCount": 0,
     "gemeinde": "hochfelden",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
-  "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.518007278442383,
-          47.51869583129883
-        ]
-      },
-      "properties": {
-        "nummer": "3342466",
-        "adresse": "Wybergstrasse 34 8182 Hochfelden",
-        "gemeinde": "Hochfelden",
-        "bautyp": "Sitzplatzüberdachung mit Glasdach",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3342466",
-        "displayName": "Wybergstrasse 34 8182 Hochfelden"
-      }
-    }
-  ]
+  "features": []
 }

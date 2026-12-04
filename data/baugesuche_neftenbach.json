@@ -1,109 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:15:52.428Z",
-    "count": 6,
-    "successCount": 6,
+    "updated": "2026-12-04T14:10:41.514Z",
+    "count": 3,
+    "successCount": 3,
     "unmappedCount": 0,
     "gemeinde": "neftenbach",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.665079116821289,
-          47.5286750793457
-        ]
-      },
-      "properties": {
-        "nummer": "3315418",
-        "adresse": "Wartgutstrasse 7 8413 Neftenbach",
-        "gemeinde": "Neftenbach",
-        "bautyp": "Photovoltaikanlage",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3315418",
-        "displayName": "Wartgutstrasse 7 8413 Neftenbach"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.66915512084961,
-          47.5291862487793
-        ]
-      },
-      "properties": {
-        "nummer": "3315733",
-        "adresse": "Seuzachstrasse 5b 8413 Neftenbach",
-        "gemeinde": "Neftenbach",
-        "bautyp": "Erstellung Pflasterweg",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3315733",
-        "displayName": "Seuzachstrasse 5b 8413 Neftenbach"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.657735824584961,
-          47.51757049560547
-        ]
-      },
-      "properties": {
-        "nummer": "3346326",
-        "adresse": "Tössallmendstrasse 16 8413 Neftenbach",
-        "gemeinde": "Neftenbach",
-        "bautyp": "Gartengestaltung (bereits erstellt)",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3346326",
-        "displayName": "Tössallmendstrasse 16 8413 Neftenbach"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.668896675109863,
-          47.52891159057617
-        ]
-      },
-      "properties": {
-        "nummer": "3347115",
-        "adresse": "Seuzachstrasse 5a und 5b 8413 Neftenbach",
-        "gemeinde": "Neftenbach",
-        "bautyp": "Gartenzaun, Gartensitzplatz und Sichtschutzwände (bereits erstellt)",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3347115",
-        "displayName": "Seuzachstrasse 5a 8413 Neftenbach"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.6481351852417,
-          47.52175521850586
-        ]
-      },
-      "properties": {
-        "nummer": "3349356",
-        "adresse": "Dättlikonstrasse 3.2 8413 Neftenbach",
-        "gemeinde": "Neftenbach",
-        "bautyp": "Neubau Schattenhalle",
-        "datum": "2026-11-13",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3349356",
-        "displayName": "Dättlikonstrasse 3.2 8413 Neftenbach"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -121,6 +26,44 @@
         "datum": "2026-11-20",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3383532",
         "displayName": "Wartgutstrasse 38a 8413 Neftenbach"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.660256385803223,
+          47.53789138793945
+        ]
+      },
+      "properties": {
+        "nummer": "3451532",
+        "adresse": "Oedenhofstrasse 6 8413 Neftenbach",
+        "gemeinde": "Neftenbach",
+        "bautyp": "Abbruch Bauernhaus",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3451532",
+        "displayName": "Oedenhofstrasse 6 8413 Neftenbach"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.66862964630127,
+          47.52329635620117
+        ]
+      },
+      "properties": {
+        "nummer": "3453647",
+        "adresse": "Winterthurstrasse 50 8413 Neftenbach",
+        "gemeinde": "Neftenbach",
+        "bautyp": "Sichtschutzwand",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3453647",
+        "displayName": "Winterthurstrasse 50 8413 Neftenbach"
       }
     }
   ]

@@ -1,71 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:15:48.256Z",
-    "count": 4,
-    "successCount": 4,
+    "updated": "2026-12-04T14:10:32.469Z",
+    "count": 3,
+    "successCount": 3,
     "unmappedCount": 0,
     "gemeinde": "hinwil",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.859464645385742,
-          47.31714630126953
-        ]
-      },
-      "properties": {
-        "nummer": "3349289",
-        "adresse": "Nübruchstrasse 5 8340 Hinwil",
-        "gemeinde": "Hinwil",
-        "bautyp": "Sanierung, Innenum- und ausbauten, Neubau von drei Türen, fünf Dachflächenfenstern und eines Fensters sowie Aufbau einer Photovoltaikanlage am Gebäude Vers.-Nr. 821",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3349289",
-        "displayName": "Nübruchstrasse 5 8340 Hinwil"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.838122367858887,
-          47.29970932006836
-        ]
-      },
-      "properties": {
-        "nummer": "3349370",
-        "adresse": "Fabrikstrasse 3 8340 Hinwil",
-        "gemeinde": "Hinwil",
-        "bautyp": "Abbruch Gebäude Vers.-Nr. 1526 und Neubau Wohn- und Gewerbebaute mit UN-Garage",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3349370",
-        "displayName": "Fabrikstrasse 3 8340 Hinwil"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.867635726928711,
-          47.2981071472168
-        ]
-      },
-      "properties": {
-        "nummer": "3349504",
-        "adresse": "Bachtelstrasse 63.1 8342 Wernetshausen",
-        "gemeinde": "Hinwil",
-        "bautyp": "Einbau von zwei Dachflächenfenstern sowie Umnutzung Gebäude Vers.-Nr. 336 zu Wohnzwecken",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3349504",
-        "displayName": "Bachtelstrasse 63.1 8342 Wernetshausen"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -83,6 +26,44 @@
         "datum": "2026-11-20",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3414972",
         "displayName": "Kiesacker 8 8340 Hinwil"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.814393043518066,
+          47.30781936645508
+        ]
+      },
+      "properties": {
+        "nummer": "3443412",
+        "adresse": "Wässeriweg 8 8340 Hinwil",
+        "gemeinde": "Hinwil",
+        "bautyp": "Rück- und Neubau Aussentreppe, Sanierung und Innenumbauten, Kaminrückbau sowie Umlegung Hauseingang am Gebäude Vers.-Nr. 709",
+        "datum": "2026-11-27",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3443412",
+        "displayName": "Wässeriweg 8 8340 Hinwil"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.843828201293945,
+          47.3021354675293
+        ]
+      },
+      "properties": {
+        "nummer": "3481762",
+        "adresse": "In der Gass 2 und 4 8340 Hinwil",
+        "gemeinde": "Hinwil",
+        "bautyp": "Installation einer Multisplitklimaanlage mit Ausseneinheit am Gebäude Vers.-Nr. 1258 (inventarisiertes Objekt Nr. D031)",
+        "datum": "2026-12-04",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3481762",
+        "displayName": "In der Gass 2 8340 Hinwil"
       }
     }
   ]

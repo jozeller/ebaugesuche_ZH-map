@@ -1,32 +1,12 @@
 {
   "metadata": {
-    "updated": "2026-11-23T20:15:41.041Z",
-    "count": 1,
-    "successCount": 1,
+    "updated": "2026-12-04T14:10:20.023Z",
+    "count": 0,
+    "successCount": 0,
     "unmappedCount": 0,
     "gemeinde": "dielsdorf",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
-  "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.44625473022461,
-          47.47966384887695
-        ]
-      },
-      "properties": {
-        "nummer": "3356579",
-        "adresse": "Bohnackerstrasse 1 + 3 8157 Dielsdorf",
-        "gemeinde": "Dielsdorf",
-        "bautyp": "Ersatzneubau mit zwei Mehrfamilienhäuser und UN-Garage",
-        "datum": "2026-11-06",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3356579",
-        "displayName": "Bohnackerstrasse 1 8157 Dielsdorf"
-      }
-    }
-  ]
+  "features": []
 }
