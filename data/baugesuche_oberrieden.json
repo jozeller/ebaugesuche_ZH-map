@@ -1,33 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-12-07T18:04:24.765Z",
-    "count": 4,
-    "successCount": 3,
+    "updated": "2026-12-08T17:30:58.337Z",
+    "count": 3,
+    "successCount": 2,
     "unmappedCount": 1,
     "gemeinde": "oberrieden",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.58053207397461,
-          47.27570724487305
-        ]
-      },
-      "properties": {
-        "nummer": "3399984",
-        "adresse": "Fachstrasse 47 8942 Oberrieden",
-        "gemeinde": "Oberrieden",
-        "bautyp": "Ersatzneubau eines Mehrfamilienhauses mit Tiefgarage",
-        "datum": "2026-11-17",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3399984",
-        "displayName": "Fachstrasse 47 8942 Oberrieden"
-      }
-    },
     {
       "type": "Feature",
       "geometry": null,

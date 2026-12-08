@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "updated": "2026-12-07T18:04:39.926Z",
-    "count": 1,
-    "successCount": 1,
+    "updated": "2026-12-08T17:31:11.318Z",
+    "count": 2,
+    "successCount": 2,
     "unmappedCount": 0,
     "gemeinde": "turbenthal",
     "source": "https://portal.ebaugesuche.zh.ch/",
@@ -26,6 +26,25 @@
         "datum": "2026-12-04",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3495962",
         "displayName": "Schützenweg 14 8488 Turbenthal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.888532638549805,
+          47.40735626220703
+        ]
+      },
+      "properties": {
+        "nummer": "3509019",
+        "adresse": "Trauben 1573 8492 Wila",
+        "gemeinde": "Turbenthal",
+        "bautyp": "Ausbau Dachgeschoss zu Einliegerwohnung, Hegglin Alois",
+        "datum": "2026-12-08",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3509019",
+        "displayName": "Trauben 1573 8492 Wila"
       }
     }
   ]
