@@ -1,27 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-12-08T17:30:58.337Z",
-    "count": 3,
+    "updated": "2026-12-09T19:49:25.905Z",
+    "count": 2,
     "successCount": 2,
-    "unmappedCount": 1,
+    "unmappedCount": 0,
     "gemeinde": "oberrieden",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "nummer": "3270615",
-        "adresse": "Püntstrasse 10a 8942 Oberrieden",
-        "gemeinde": "Oberrieden",
-        "bautyp": "Erweiterung Schulanlage Pünt, Oberrieden 3.Etappe",
-        "datum": "2026-11-18",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3270615",
-        "displayName": null
-      }
-    },
     {
       "type": "Feature",
       "geometry": {

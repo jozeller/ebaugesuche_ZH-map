@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "updated": "2026-12-08T17:30:33.511Z",
-    "count": 1,
-    "successCount": 1,
+    "updated": "2026-12-09T19:48:58.749Z",
+    "count": 3,
+    "successCount": 3,
     "unmappedCount": 0,
     "gemeinde": "adliswil",
     "source": "https://portal.ebaugesuche.zh.ch/",
@@ -26,6 +26,44 @@
         "datum": "2026-11-27",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3424393",
         "displayName": "Grundstrasse 20a 8134 Adliswil"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.530716896057129,
+          47.317142486572266
+        ]
+      },
+      "properties": {
+        "nummer": "1400941",
+        "adresse": "Lebernstrasse 30 8134 Adliswil",
+        "gemeinde": "Adliswil",
+        "bautyp": "Projektänderung Untergeschoss zur Stammbewilligung",
+        "datum": "2026-12-09",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/1400941",
+        "displayName": "Lebernstrasse 30 8134 Adliswil"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.530417442321777,
+          47.31208419799805
+        ]
+      },
+      "properties": {
+        "nummer": "3509489",
+        "adresse": "Feldweg 8 8134 Adliswil",
+        "gemeinde": "Adliswil",
+        "bautyp": "Neubau Mehrfamilienhaus Feldweg 8, 8134 Adliswil (Kataster Nr. 6311)",
+        "datum": "2026-12-09",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3509489",
+        "displayName": "Feldweg 8 8134 Adliswil"
       }
     }
   ]

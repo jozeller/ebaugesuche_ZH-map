@@ -1,33 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-12-08T17:30:41.873Z",
-    "count": 2,
-    "successCount": 2,
+    "updated": "2026-12-09T19:49:08.793Z",
+    "count": 4,
+    "successCount": 4,
     "unmappedCount": 0,
     "gemeinde": "egg",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.68889045715332,
-          47.31108474731445
-        ]
-      },
-      "properties": {
-        "nummer": "3404829",
-        "adresse": "Ober Halden 11 + 12 8132 Hinteregg",
-        "gemeinde": "Egg",
-        "bautyp": "Verlängerung der kantonalen Bewilligung der Asylunterkunft (BVV-Nr. 25-2163 vom 28.07.2025)",
-        "datum": "2026-11-18",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3404829",
-        "displayName": "Ober Halden 11 8132 Hinteregg"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -45,6 +26,63 @@
         "datum": "2026-11-25",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3439476",
         "displayName": "Usser-Vollikon 9 8132 Egg b. Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.716331481933594,
+          47.28904342651367
+        ]
+      },
+      "properties": {
+        "nummer": "3508081",
+        "adresse": "Mülirain 1.1 und 3.1 8133 Esslingen",
+        "gemeinde": "Egg",
+        "bautyp": "Erstellung drei Vordächer, Aussenlaufhof mit Mistplatte, Waschplatz, Gartengeräteschopf (bereits erstellt)",
+        "datum": "2026-12-09",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3508081",
+        "displayName": "Mülirain 1.1 8133 Esslingen"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.69333267211914,
+          47.296974182128906
+        ]
+      },
+      "properties": {
+        "nummer": "3509305",
+        "adresse": "Forchstrasse 110 8132 Egg b. Zürich",
+        "gemeinde": "Egg",
+        "bautyp": "Nutzungsänderung zu Wohnraum (ohne Aussteckung)",
+        "datum": "2026-12-09",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3509305",
+        "displayName": "Forchstrasse 110 8132 Egg b. Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.699801445007324,
+          47.28196334838867
+        ]
+      },
+      "properties": {
+        "nummer": "3512538",
+        "adresse": "Usser-Vollikon 33.2 8132 Egg b. Zürich",
+        "gemeinde": "Egg",
+        "bautyp": "Anbau an Hühnerstall (bereits erstellt)",
+        "datum": "2026-12-09",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3512538",
+        "displayName": "Usser-Vollikon 33.2 8132 Egg b. Zürich"
       }
     }
   ]
