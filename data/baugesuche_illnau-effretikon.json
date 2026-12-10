@@ -1,12 +1,32 @@
 {
   "metadata": {
-    "updated": "2026-12-09T19:49:16.627Z",
-    "count": 0,
-    "successCount": 0,
+    "updated": "2026-12-10T21:46:00.915Z",
+    "count": 1,
+    "successCount": 1,
     "unmappedCount": 0,
     "gemeinde": "illnau-effretikon",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.697778701782227,
+          47.41365051269531
+        ]
+      },
+      "properties": {
+        "nummer": "3507992",
+        "adresse": "Im Brünneli 10 8307 Effretikon",
+        "gemeinde": "Illnau-Effretikon",
+        "bautyp": "Energetische Sanierung und innere Umbauten Wohnhaus Assek-Nr. 1603, Im Brünneli 10, Bisikon, Grundstück Kat.-Nr. IE1962 (Landwirtschaftszone)",
+        "datum": "2026-12-10",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3507992",
+        "displayName": "Im Brünneli 10 8307 Effretikon"
+      }
+    }
+  ]
 }

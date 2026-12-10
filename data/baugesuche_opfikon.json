@@ -1,12 +1,32 @@
 {
   "metadata": {
-    "updated": "2026-12-09T19:49:27.244Z",
-    "count": 0,
-    "successCount": 0,
+    "updated": "2026-12-10T21:46:14.010Z",
+    "count": 1,
+    "successCount": 1,
     "unmappedCount": 0,
     "gemeinde": "opfikon",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.573286056518555,
+          47.43142318725586
+        ]
+      },
+      "properties": {
+        "nummer": "3522718",
+        "adresse": "Wallisellerstrasse 78/80 8152 Opfikon",
+        "gemeinde": "Opfikon",
+        "bautyp": "Ersatzneubau MFH Wallisellerstrasse 78, 80",
+        "datum": "2026-12-10",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3522718",
+        "displayName": "Wallisellerstrasse 78 8152 Opfikon"
+      }
+    }
+  ]
 }

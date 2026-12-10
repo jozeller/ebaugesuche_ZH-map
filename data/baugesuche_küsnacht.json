@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "updated": "2026-12-09T19:49:17.618Z",
-    "count": 2,
-    "successCount": 2,
+    "updated": "2026-12-10T21:46:02.508Z",
+    "count": 3,
+    "successCount": 3,
     "unmappedCount": 0,
     "gemeinde": "küsnacht",
     "source": "https://portal.ebaugesuche.zh.ch/",
@@ -45,6 +45,25 @@
         "datum": "2026-11-26",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/1072724",
         "displayName": "Schiedhaldenstrasse 39 8700 Küsnacht ZH"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.580255508422852,
+          47.3182373046875
+        ]
+      },
+      "properties": {
+        "nummer": "3490918",
+        "adresse": "Poststrasse 33 8700 Küsnacht",
+        "gemeinde": "Küsnacht (ZH)",
+        "bautyp": "Poststrasse 33 / Dachsanierung und Ausbau Wohnung",
+        "datum": "2026-12-10",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3490918",
+        "displayName": "Poststrasse 33 8700 Küsnacht ZH"
       }
     }
   ]

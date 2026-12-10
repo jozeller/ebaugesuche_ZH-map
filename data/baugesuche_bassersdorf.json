@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updated": "2026-12-09T19:49:00.507Z",
+    "updated": "2026-12-10T21:45:42.119Z",
     "count": 1,
     "successCount": 1,
     "unmappedCount": 0,
@@ -14,18 +14,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.62116527557373,
-          47.44693374633789
+          8.611442565917969,
+          47.444644927978516
         ]
       },
       "properties": {
-        "nummer": "3413914",
-        "adresse": "Grundhaldenstrasse 26 8303 Bassersdorf",
+        "nummer": "3504415",
+        "adresse": "Grindelstrasse 19 8303 Bassersdorf",
         "gemeinde": "Bassersdorf",
-        "bautyp": "Anbau an bestehendes Einfamilienhaus",
-        "datum": "2026-11-19",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3413914",
-        "displayName": "Grundhaldenstrasse 26 8303 Bassersdorf"
+        "bautyp": "Nutzungsänderung einer bestehenden Gewerbefläche",
+        "datum": "2026-12-10",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3504415",
+        "displayName": "Grindelstrasse 19 8303 Bassersdorf"
       }
     }
   ]
