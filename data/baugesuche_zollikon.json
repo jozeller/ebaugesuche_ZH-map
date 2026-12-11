@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updated": "2026-12-10T21:46:57.836Z",
+    "updated": "2026-12-11T22:44:43.371Z",
     "count": 4,
     "successCount": 4,
     "unmappedCount": 0,
@@ -9,25 +9,6 @@
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.599437713623047,
-          47.34487533569336
-        ]
-      },
-      "properties": {
-        "nummer": "3398673",
-        "adresse": "Hohfurenstrasse 1 8125 Zollikerberg",
-        "gemeinde": "Zollikon",
-        "bautyp": "Generationenpark bei reformierter Kirche Zollikerberg (im Inventar Denkmalpflege)",
-        "datum": "2026-11-20",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3398673",
-        "displayName": "Hohfurenstrasse 1 8125 Zollikerberg"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -83,6 +64,25 @@
         "datum": "2026-12-04",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3474773",
         "displayName": "Wieslerstrasse 50 8702 Zollikon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.574036598205566,
+          47.33918380737305
+        ]
+      },
+      "properties": {
+        "nummer": "3512650",
+        "adresse": "Alte Landstrasse 67 8702 Zollikon",
+        "gemeinde": "Zollikon",
+        "bautyp": "Umbau Reiheneinfamilienhaus (im Inventar Denkmalpflege)",
+        "datum": "2026-12-11",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3512650",
+        "displayName": "Alte Landstrasse 67 8702 Zollikon"
       }
     }
   ]

@@ -1,51 +1,12 @@
 {
   "metadata": {
-    "updated": "2026-12-10T21:46:33.518Z",
-    "count": 2,
-    "successCount": 2,
+    "updated": "2026-12-11T22:44:25.994Z",
+    "count": 0,
+    "successCount": 0,
     "unmappedCount": 0,
     "gemeinde": "weisslingen",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
-  "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.778554916381836,
-          47.44016647338867
-        ]
-      },
-      "properties": {
-        "nummer": "3411932",
-        "adresse": "Dettenried 54 8484 Weisslingen",
-        "gemeinde": "Weisslingen",
-        "bautyp": "Schallschutzerweiterung, Dettenried 54, GVZ-Nr. 80, Kat.-Nr. 1700, Kernzone Weiler",
-        "datum": "2026-11-20",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3411932",
-        "displayName": "Dettenried 54 8484 Weisslingen"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.781608581542969,
-          47.425594329833984
-        ]
-      },
-      "properties": {
-        "nummer": "3412728",
-        "adresse": "Lendikon 70 8484 Weisslingen",
-        "gemeinde": "Weisslingen",
-        "bautyp": "Umbau Erdgeschoss / Einbau zusätzl. Scheunentor, Lendikon 70, GVZ-Nr. 221, Kat.-Nr. 1975, Kernzone Weiler",
-        "datum": "2026-11-20",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3412728",
-        "displayName": "Lendikon 70 8484 Weisslingen"
-      }
-    }
-  ]
+  "features": []
 }

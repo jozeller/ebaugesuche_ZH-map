@@ -1,33 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-12-10T21:46:12.095Z",
-    "count": 2,
-    "successCount": 2,
+    "updated": "2026-12-11T22:44:07.178Z",
+    "count": 1,
+    "successCount": 1,
     "unmappedCount": 0,
     "gemeinde": "oberrieden",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.57798957824707,
-          47.27348327636719
-        ]
-      },
-      "properties": {
-        "nummer": "3423003",
-        "adresse": "Püntstrasse 9.1 8942 Oberrieden",
-        "gemeinde": "Oberrieden",
-        "bautyp": "Erstellung PV-Anlage ",
-        "datum": "2026-11-20",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3423003",
-        "displayName": "Püntstrasse 9.1 8942 Oberrieden"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {

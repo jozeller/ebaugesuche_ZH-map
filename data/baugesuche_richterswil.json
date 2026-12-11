@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "updated": "2026-12-10T21:46:20.193Z",
-    "count": 3,
-    "successCount": 3,
+    "updated": "2026-12-11T22:44:12.798Z",
+    "count": 4,
+    "successCount": 4,
     "unmappedCount": 0,
     "gemeinde": "richterswil",
     "source": "https://portal.ebaugesuche.zh.ch/",
@@ -64,6 +64,25 @@
         "datum": "2026-12-04",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3471777",
         "displayName": "Erlenstrasse 54b 8805 Richterswil"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.676412582397461,
+          47.19380187988281
+        ]
+      },
+      "properties": {
+        "nummer": "3518172",
+        "adresse": "Aubrigstrasse 16 8833 Samstagern",
+        "gemeinde": "Richterswil",
+        "bautyp": "Aufstellen F200 Plakatwerbeträger, unbeleuchtet",
+        "datum": "2026-12-11",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3518172",
+        "displayName": "Aubrigstrasse 16 8833 Samstagern"
       }
     }
   ]

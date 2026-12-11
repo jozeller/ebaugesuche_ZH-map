@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "updated": "2026-12-10T21:46:01.277Z",
-    "count": 1,
-    "successCount": 1,
+    "updated": "2026-12-11T22:43:59.447Z",
+    "count": 2,
+    "successCount": 2,
     "unmappedCount": 0,
     "gemeinde": "kilchberg",
     "source": "https://portal.ebaugesuche.zh.ch/",
@@ -26,6 +26,25 @@
         "datum": "2026-12-04",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3477786",
         "displayName": "Alte Landstrasse 40 8802 Kilchberg ZH"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.535425186157227,
+          47.324684143066406
+        ]
+      },
+      "properties": {
+        "nummer": "3515411",
+        "adresse": "Breitloostrasse 42 8802 Kilchberg",
+        "gemeinde": "Kilchberg (ZH)",
+        "bautyp": "Neubau Pool",
+        "datum": "2026-12-11",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3515411",
+        "displayName": "Breitloostrasse 42 8802 Kilchberg ZH"
       }
     }
   ]

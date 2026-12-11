@@ -1,33 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-12-10T21:45:49.599Z",
-    "count": 2,
-    "successCount": 2,
+    "updated": "2026-12-11T22:43:49.779Z",
+    "count": 3,
+    "successCount": 3,
     "unmappedCount": 0,
     "gemeinde": "dürnten",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.862303733825684,
-          47.28043746948242
-        ]
-      },
-      "properties": {
-        "nummer": "3421478",
-        "adresse": "Kafigasse 19 8635 Dürnten",
-        "gemeinde": "Dürnten",
-        "bautyp": "Neue Dachgaube und innere Umbauten (kommunales Inventarobjekt Nr. 122)",
-        "datum": "2026-11-20",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3421478",
-        "displayName": "Kafigasse 19 8635 Dürnten"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -45,6 +26,44 @@
         "datum": "2026-11-27",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3457218",
         "displayName": "Oberbergweg 5a 8635 Dürnten"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.851848602294922,
+          47.26565170288086
+        ]
+      },
+      "properties": {
+        "nummer": "3528388",
+        "adresse": "Hauptstrasse 41 + 43, Gartenrainstrasse 6 8632 Tann",
+        "gemeinde": "Dürnten",
+        "bautyp": "Abbruch Gebäude Vers.-Nr. 1073, Neubau MFH mit Tiefgarage",
+        "datum": "2026-12-11",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3528388",
+        "displayName": "Hauptstrasse 41 8632 Tann"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.863570213317871,
+          47.274593353271484
+        ]
+      },
+      "properties": {
+        "nummer": "3284415",
+        "adresse": "Rütelenweg 2d 8635 Dürnten",
+        "gemeinde": "Dürnten",
+        "bautyp": "Abbruch und Wiederaufbau Gebäude Vers.-Nr. 1330",
+        "datum": "2026-12-11",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3284415",
+        "displayName": "Rütelenweg 2d 8635 Dürnten"
       }
     }
   ]

@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "updated": "2026-12-10T21:46:32.271Z",
-    "count": 3,
-    "successCount": 3,
+    "updated": "2026-12-11T22:44:25.736Z",
+    "count": 5,
+    "successCount": 5,
     "unmappedCount": 0,
     "gemeinde": "wald",
     "source": "https://portal.ebaugesuche.zh.ch/",
@@ -64,6 +64,44 @@
         "datum": "2026-12-04",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3475963",
         "displayName": "Gheist 1.2 8636 Wald ZH"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.895430564880371,
+          47.27638626098633
+        ]
+      },
+      "properties": {
+        "nummer": "3495997",
+        "adresse": "Bachtelstrasse 118 8636 Wald ZH",
+        "gemeinde": "Wald (ZH)",
+        "bautyp": "Biotop, Gerätehaus, Sitzplatz (bereits erstellt)",
+        "datum": "2026-12-11",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3495997",
+        "displayName": "Bachtelstrasse 118 8636 Wald ZH"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.903307914733887,
+          47.27564239501953
+        ]
+      },
+      "properties": {
+        "nummer": "3517367",
+        "adresse": "Im Ferch 36a 8636 Wald ZH",
+        "gemeinde": "Wald (ZH)",
+        "bautyp": "Erstellen Photovoltaikanlagen (Aufdach bzw. freistehend)",
+        "datum": "2026-12-11",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3517367",
+        "displayName": "Im Ferch 36a 8636 Wald ZH"
       }
     }
   ]

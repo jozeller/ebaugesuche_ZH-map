@@ -1,12 +1,32 @@
 {
   "metadata": {
-    "updated": "2026-12-10T21:46:58.014Z",
-    "count": 0,
-    "successCount": 0,
+    "updated": "2026-12-11T22:44:43.639Z",
+    "count": 1,
+    "successCount": 1,
     "unmappedCount": 0,
     "gemeinde": "zumikon",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.620553016662598,
+          47.33224868774414
+        ]
+      },
+      "properties": {
+        "nummer": "3508145",
+        "adresse": "Juch 1 8126 Zumikon",
+        "gemeinde": "Zumikon",
+        "bautyp": "Erstellung einer Freiflächen-Photovoltaikanlage; Politische Gemeinde Zumikon",
+        "datum": "2026-12-11",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3508145",
+        "displayName": "Juch 1 8126 Zumikon"
+      }
+    }
+  ]
 }

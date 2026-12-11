@@ -1,128 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-12-10T21:46:55.069Z",
-    "count": 10,
-    "successCount": 10,
+    "updated": "2026-12-11T22:44:40.931Z",
+    "count": 6,
+    "successCount": 6,
     "unmappedCount": 0,
     "gemeinde": "wädenswil",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.67275619506836,
-          47.22513198852539
-        ]
-      },
-      "properties": {
-        "nummer": "3420232",
-        "adresse": "Schlossbergstrasse 30 8820 Wädenswil",
-        "gemeinde": "Wädenswil",
-        "bautyp": "Solaranlage mit Energiespeicher und E-Ladestation bei Wohnhaus",
-        "datum": "2026-11-20",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3420232",
-        "displayName": "Schlossbergstrasse 30 8820 Wädenswil"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.675223350524902,
-          47.22703552246094
-        ]
-      },
-      "properties": {
-        "nummer": "3420528",
-        "adresse": "Buckstrasse 3 8820 Wädenswil",
-        "gemeinde": "Wädenswil",
-        "bautyp": "Nutzungsänderung Wohnen zu Kurzzeitvermietung (Inventar Denkmalpflege)",
-        "datum": "2026-11-20",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3420528",
-        "displayName": "Buckstrasse 3 8820 Wädenswil"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.676867485046387,
-          47.219482421875
-        ]
-      },
-      "properties": {
-        "nummer": "3420959",
-        "adresse": "Neuguetstrasse 3 8820 Wädenswil",
-        "gemeinde": "Wädenswil",
-        "bautyp": "Luft-Wasser-Wärmepumpe bei Mehrfamilienhaus im Freien",
-        "datum": "2026-11-20",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3420959",
-        "displayName": "Neuguetstrasse 3 8820 Wädenswil"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.668740272521973,
-          47.17593002319336
-        ]
-      },
-      "properties": {
-        "nummer": "3421199",
-        "adresse": "Dorfstrasse 43 8825 Hütten",
-        "gemeinde": "Wädenswil",
-        "bautyp": "Umbau bestehende Garage bei Wohngebäude",
-        "datum": "2026-11-20",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3421199",
-        "displayName": "Dorfstrasse 43 8825 Hütten"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.682694435119629,
-          47.22028350830078
-        ]
-      },
-      "properties": {
-        "nummer": "3421573",
-        "adresse": "Säntisrain 6 8820 Wädenswil",
-        "gemeinde": "Wädenswil",
-        "bautyp": "Energetische Fassadensanierung, Fensterersatz und Terrassenerweiterung bei Einfamilienhaus",
-        "datum": "2026-11-20",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3421573",
-        "displayName": "Säntisrain 6 8820 Wädenswil"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.684858322143555,
-          47.22031784057617
-        ]
-      },
-      "properties": {
-        "nummer": "3425857",
-        "adresse": "Einsiedlerstrasse  30a 8820 Wädenswil",
-        "gemeinde": "Wädenswil",
-        "bautyp": "Reklamenanlage (Signaletik) bei Gewerbeareal (Campus Reidbach) (Im Inventar Denkmalpflege)",
-        "datum": "2026-11-20",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3425857",
-        "displayName": "Einsiedlerstrasse 30a 8820 Wädenswil"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -197,6 +83,44 @@
         "datum": "2026-12-04",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3487456",
         "displayName": "Glärnischstrasse 3 8820 Wädenswil"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.659119606018066,
+          47.23750305175781
+        ]
+      },
+      "properties": {
+        "nummer": "3522566",
+        "adresse": "Weingartenstrasse 10 8820 Wädenswil",
+        "gemeinde": "Wädenswil",
+        "bautyp": "Neubau Vordächer, neue Umgebungsgestaltung und Solaranlage auf Satteldach bei Einfamilienhaus",
+        "datum": "2026-12-11",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3522566",
+        "displayName": "Weingartenstrasse 10 8820 Wädenswil"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.66958999633789,
+          47.23106384277344
+        ]
+      },
+      "properties": {
+        "nummer": "3524782",
+        "adresse": "Florhofstrasse 13 8820 Wädenswil",
+        "gemeinde": "Wädenswil",
+        "bautyp": "2. Projektänderung zu dem mit Bauentscheid 171/26 bewilligten Mieterausbau bei Wohn- und Gewerbeüberbauung, Arztpraxis; Installation Lüftungs-/Kühlungsanlagen (im Inventar Denkmalpflege)",
+        "datum": "2026-12-11",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3524782",
+        "displayName": "Florhofstrasse 13 8820 Wädenswil"
       }
     }
   ]

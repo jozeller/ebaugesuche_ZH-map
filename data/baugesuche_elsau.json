@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "updated": "2026-12-10T21:45:54.900Z",
-    "count": 3,
-    "successCount": 2,
+    "updated": "2026-12-11T22:43:54.992Z",
+    "count": 4,
+    "successCount": 3,
     "unmappedCount": 1,
     "gemeinde": "elsau",
     "source": "https://portal.ebaugesuche.zh.ch/",
@@ -58,6 +58,25 @@
         "datum": "2026-12-04",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3488115",
         "displayName": "St. Gallerstrasse 70 8352 Elsau"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.806946754455566,
+          47.500980377197266
+        ]
+      },
+      "properties": {
+        "nummer": "3529976",
+        "adresse": "Rietwisenweg 2 8352 Elsau",
+        "gemeinde": "Elsau",
+        "bautyp": "52/2026 Gemeinde Elsau, Erweiterung Spielplatz Rietwisen und Neubau Püntenweg",
+        "datum": "2026-12-11",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3529976",
+        "displayName": "Rietwisenweg 2 8352 Elsau"
       }
     }
   ]

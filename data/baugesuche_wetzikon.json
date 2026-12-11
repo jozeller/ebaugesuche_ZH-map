@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updated": "2026-12-10T21:46:38.524Z",
+    "updated": "2026-12-11T22:44:30.531Z",
     "count": 7,
     "successCount": 7,
     "unmappedCount": 0,
@@ -26,25 +26,6 @@
         "datum": "2026-11-27",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3402966",
         "displayName": "Guldenweg 2 8620 Wetzikon ZH"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.804378509521484,
-          47.322818756103516
-        ]
-      },
-      "properties": {
-        "nummer": "3413782",
-        "adresse": "Spitalstrasse 92 Oberwetzikon",
-        "gemeinde": "Wetzikon (ZH)",
-        "bautyp": "Projektänderung 3 (Revisionsunterlagen) zu Abbruch Gebäude Vers. Nrn. 2119 und 3986, Neubau Mehrfamilienhaus Vers. Nr. 5622, Kat. Nr. 4824, Spitalstrasse 92 (bei Natur- und Landschaftsschutzinventar 7.13)",
-        "datum": "2026-11-20",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3413782",
-        "displayName": "Spitalstrasse 92 8620 Wetzikon ZH"
       }
     },
     {
@@ -140,6 +121,25 @@
         "datum": "2026-12-04",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3477999",
         "displayName": "Ringwilerstrasse 51.1 8620 Wetzikon ZH"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.787396430969238,
+          47.33165740966797
+        ]
+      },
+      "properties": {
+        "nummer": "3496058",
+        "adresse": "Dorfstrasse 24a Robenhausen",
+        "gemeinde": "Wetzikon (ZH)",
+        "bautyp": "Erstellung Sichtschutzwand aus Natur-Holzpfählen beim Wohnhaus Vers. Nr. 4141, Kat. Nr. 9556, Dorfstrasse 24a (bereits erstellt)",
+        "datum": "2026-12-11",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3496058",
+        "displayName": "Dorfstrasse 24a 8620 Wetzikon ZH"
       }
     }
   ]

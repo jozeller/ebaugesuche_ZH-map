@@ -1,33 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-12-10T21:46:08.598Z",
-    "count": 3,
-    "successCount": 3,
+    "updated": "2026-12-11T22:44:04.235Z",
+    "count": 2,
+    "successCount": 2,
     "unmappedCount": 0,
     "gemeinde": "neftenbach",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.663653373718262,
-          47.52842712402344
-        ]
-      },
-      "properties": {
-        "nummer": "3383532",
-        "adresse": "Wartgutstrasse 38a 8413 Neftenbach",
-        "gemeinde": "Neftenbach",
-        "bautyp": "Klimaanlage mit Splitgerät",
-        "datum": "2026-11-20",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3383532",
-        "displayName": "Wartgutstrasse 38a 8413 Neftenbach"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {

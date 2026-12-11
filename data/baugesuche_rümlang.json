@@ -1,52 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-12-10T21:46:23.073Z",
-    "count": 3,
-    "successCount": 3,
+    "updated": "2026-12-11T22:44:14.580Z",
+    "count": 1,
+    "successCount": 1,
     "unmappedCount": 0,
     "gemeinde": "rümlang",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.506937980651855,
-          47.43619918823242
-        ]
-      },
-      "properties": {
-        "nummer": "3391586",
-        "adresse": "Katzenrütistrasse 315b 8153 Rümlang",
-        "gemeinde": "Rümlang",
-        "bautyp": "Ersatzneubau des bestehenden Ökonomieteils mit zwei Wohneinheiten sowie Hobby- und Nebenräumen bei unveränderter Kubatur (Inv.-Nr. 50)",
-        "datum": "2026-11-20",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3391586",
-        "displayName": "Katzenrütistrasse 315b 8153 Rümlang"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.539731979370117,
-          47.444087982177734
-        ]
-      },
-      "properties": {
-        "nummer": "3391724",
-        "adresse": "Ifangstrasse 114 8153 Rümlang",
-        "gemeinde": "Rümlang",
-        "bautyp": "Erweiterung Biomassen-Heizwerk",
-        "datum": "2026-11-20",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3391724",
-        "displayName": "Ifangstrasse 114 8153 Rümlang"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {

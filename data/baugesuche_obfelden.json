@@ -1,52 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-12-10T21:46:13.463Z",
-    "count": 3,
-    "successCount": 3,
+    "updated": "2026-12-11T22:44:07.443Z",
+    "count": 1,
+    "successCount": 1,
     "unmappedCount": 0,
     "gemeinde": "obfelden",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.415543556213379,
-          47.2612419128418
-        ]
-      },
-      "properties": {
-        "nummer": "3387241",
-        "adresse": "Im Bächler 6 8912 Obfelden",
-        "gemeinde": "Obfelden",
-        "bautyp": "Erstellung PV-Aufdachanlagen, Vers.-Nr. 1669, Kat.-Nr. 4281, Im Bächler 6, K2/36",
-        "datum": "2026-11-20",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3387241",
-        "displayName": "Im Bächler 6 8912 Obfelden"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.431207656860352,
-          47.265506744384766
-        ]
-      },
-      "properties": {
-        "nummer": "3414204",
-        "adresse": "Alte Landstrasse 25.1 8912 Obfelden",
-        "gemeinde": "Obfelden",
-        "bautyp": "Abstellen von drei Foodtrucks auf dem Postareal als Zwischennutzung, Kat.-Nr. 4898, Dorfstrasse 30.1, K3/36 (priv. GP Postareal)",
-        "datum": "2026-11-20",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3414204",
-        "displayName": "Alte Landstrasse 25.1 8912 Obfelden"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {

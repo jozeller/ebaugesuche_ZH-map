@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updated": "2026-12-10T21:46:16.004Z",
+    "updated": "2026-12-11T22:44:09.677Z",
     "count": 3,
     "successCount": 3,
     "unmappedCount": 0,
@@ -9,44 +9,6 @@
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.780978202819824,
-          47.36408996582031
-        ]
-      },
-      "properties": {
-        "nummer": "3421909",
-        "adresse": "Seequai 1.1 8330 Pfäffikon ZH",
-        "gemeinde": "Pfäffikon",
-        "bautyp": "Gebäude Unterhalt Bootsvermietung",
-        "datum": "2026-11-20",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3421909",
-        "displayName": "Seequai 1.1 8330 Pfäffikon ZH"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.781830787658691,
-          47.36597442626953
-        ]
-      },
-      "properties": {
-        "nummer": "3423077",
-        "adresse": "Rappengasse 1 8330 Pfäffikon ZH",
-        "gemeinde": "Pfäffikon",
-        "bautyp": "Werbetafeln (bereits erstellt) beim Gebäude Vers.-Nr. 0782 (kommunales Inventar H19)",
-        "datum": "2026-11-20",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3423077",
-        "displayName": "Rappengasse 1 8330 Pfäffikon ZH"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -64,6 +26,44 @@
         "datum": "2026-11-27",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3446763",
         "displayName": "Schanzstrasse 15 8330 Pfäffikon ZH"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.787403106689453,
+          47.36908721923828
+        ]
+      },
+      "properties": {
+        "nummer": "3526353",
+        "adresse": "Hörnlistrasse 43 8330 Pfäffikon ZH",
+        "gemeinde": "Pfäffikon",
+        "bautyp": "Photovoltaikanlage auf Gebäude Vers.-Nr. 1359",
+        "datum": "2026-12-11",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3526353",
+        "displayName": "Hörnlistrasse 43 8330 Pfäffikon ZH"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.781279563903809,
+          47.36505889892578
+        ]
+      },
+      "properties": {
+        "nummer": "3526380",
+        "adresse": "Im Kehr 6 8330 Pfäffikon ZH",
+        "gemeinde": "Pfäffikon",
+        "bautyp": "Neue Luft-Wasser Wärmepumpe beim Gebäude Vers.-Nr. 910 (kommunales Inventar F2)",
+        "datum": "2026-12-11",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3526380",
+        "displayName": "Im Kehr 6 8330 Pfäffikon ZH"
       }
     }
   ]

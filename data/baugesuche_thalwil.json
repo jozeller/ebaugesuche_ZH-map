@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "updated": "2026-12-10T21:46:27.961Z",
-    "count": 2,
-    "successCount": 2,
-    "unmappedCount": 0,
+    "updated": "2026-12-11T22:44:20.956Z",
+    "count": 7,
+    "successCount": 6,
+    "unmappedCount": 1,
     "gemeinde": "thalwil",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
@@ -45,6 +45,95 @@
         "datum": "2026-11-27",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3447143",
         "displayName": "Weberstrasse 6 8800 Thalwil"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.568647384643555,
+          47.29023361206055
+        ]
+      },
+      "properties": {
+        "nummer": "3483669",
+        "adresse": "Alte Landstrasse 88 8800 Thalwil",
+        "gemeinde": "Thalwil",
+        "bautyp": "BE 2026.183 Erstellung Photovoltaikanlage ",
+        "datum": "2026-12-11",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3483669",
+        "displayName": "Alte Landstrasse 88 8800 Thalwil"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.559746742248535,
+          47.29829406738281
+        ]
+      },
+      "properties": {
+        "nummer": "3484048",
+        "adresse": "Alte Landstrasse 174 8800 Thalwil",
+        "gemeinde": "Thalwil",
+        "bautyp": "BE 2026.196 Umnutzung Gewerbe zu Wohnen",
+        "datum": "2026-12-11",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3484048",
+        "displayName": "Alte Landstrasse 174 8800 Thalwil"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.570056915283203,
+          47.289894104003906
+        ]
+      },
+      "properties": {
+        "nummer": "3509279",
+        "adresse": "Kirchrain 1 8800 Thalwil",
+        "gemeinde": "Thalwil",
+        "bautyp": "BE 2026.171 Abbruch und Neubau MFH mit UN-Garage",
+        "datum": "2026-12-11",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3509279",
+        "displayName": "Kirchrain 1 8800 Thalwil"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "nummer": "3509688",
+        "adresse": "Seehaldenstrasse (Kat.-Nr. 4499) 8800 Thalwil",
+        "gemeinde": "Thalwil",
+        "bautyp": "BE 2026.172 Neubau MFH",
+        "datum": "2026-12-11",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3509688",
+        "displayName": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.563055992126465,
+          47.300113677978516
+        ]
+      },
+      "properties": {
+        "nummer": "3509974",
+        "adresse": "Ludretikonerstrasse 7 8800 Thalwil",
+        "gemeinde": "Thalwil",
+        "bautyp": "BE 2026.120 Innere Umbauten, Neubau Terrasse, Erstellung Luft-Wasser-Wärmepumpe (im kommunalen Inventar Denkmalpflege)",
+        "datum": "2026-12-11",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3509974",
+        "displayName": "Ludretikonerstrasse 7 8800 Thalwil"
       }
     }
   ]

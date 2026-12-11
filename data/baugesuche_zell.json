@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updated": "2026-12-10T21:46:56.189Z",
+    "updated": "2026-12-11T22:44:41.933Z",
     "count": 2,
     "successCount": 1,
     "unmappedCount": 1,
@@ -9,25 +9,6 @@
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.773690223693848,
-          47.45581817626953
-        ]
-      },
-      "properties": {
-        "nummer": "3411792",
-        "adresse": "Bruggwiesenstrasse 2 8483 Kollbrunn",
-        "gemeinde": "Zell (ZH)",
-        "bautyp": "Abbruch Wohngebäude",
-        "datum": "2026-11-20",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3411792",
-        "displayName": "Bruggwiesenstrasse 2 8483 Kollbrunn"
-      }
-    },
     {
       "type": "Feature",
       "geometry": null,
@@ -39,6 +20,25 @@
         "datum": "2026-12-04",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3478481",
         "displayName": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.816978454589844,
+          47.44404602050781
+        ]
+      },
+      "properties": {
+        "nummer": "3509212",
+        "adresse": "Bachstrasse 16 8487 Zell ZH",
+        "gemeinde": "Zell (ZH)",
+        "bautyp": "Sichtschutz",
+        "datum": "2026-12-11",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3509212",
+        "displayName": "Bachstrasse 16 8487 Zell ZH"
       }
     }
   ]

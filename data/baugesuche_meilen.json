@@ -1,27 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-12-10T21:46:07.157Z",
-    "count": 4,
+    "updated": "2026-12-11T22:44:03.445Z",
+    "count": 3,
     "successCount": 2,
-    "unmappedCount": 2,
+    "unmappedCount": 1,
     "gemeinde": "meilen",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "nummer": "3406497",
-        "adresse": "Underi Bergweid - 8706 Meilen",
-        "gemeinde": "Meilen",
-        "bautyp": "Ökologische Aufwertung Underi Bergweid",
-        "datum": "2026-11-20",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3406497",
-        "displayName": null
-      }
-    },
     {
       "type": "Feature",
       "geometry": null,

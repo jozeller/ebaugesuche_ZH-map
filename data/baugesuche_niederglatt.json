@@ -1,33 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-12-10T21:46:09.821Z",
-    "count": 3,
-    "successCount": 3,
+    "updated": "2026-12-11T22:44:05.725Z",
+    "count": 4,
+    "successCount": 4,
     "unmappedCount": 0,
     "gemeinde": "niederglatt",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.499216079711914,
-          47.48878479003906
-        ]
-      },
-      "properties": {
-        "nummer": "3408905",
-        "adresse": "Kirchrainstrasse 1 8172 Niederglatt",
-        "gemeinde": "Niederglatt",
-        "bautyp": "Erstellung Luft-Wasser Wärmepumpe (auf Flachdach)",
-        "datum": "2026-11-20",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3408905",
-        "displayName": "Kirchrainstrasse 1 8172 Niederglatt ZH"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -64,6 +45,44 @@
         "datum": "2026-12-04",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3487664",
         "displayName": "Eschenbergstrasse 10 8172 Niederglatt ZH"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.50606918334961,
+          47.493675231933594
+        ]
+      },
+      "properties": {
+        "nummer": "3522008",
+        "adresse": "Gässlistrasse 13 8172 Niederglatt ZH",
+        "gemeinde": "Niederglatt",
+        "bautyp": "Umbau und Erweiterung Obergeschoss EFH",
+        "datum": "2026-12-11",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3522008",
+        "displayName": "Gässlistrasse 13 8172 Niederglatt ZH"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.498258590698242,
+          47.4903678894043
+        ]
+      },
+      "properties": {
+        "nummer": "3522098",
+        "adresse": "Rietlistrasse 24 8172 Niederglatt ZH",
+        "gemeinde": "Niederglatt",
+        "bautyp": "Aussenaufgestellte Luft/Wasser-Wärmepumpe (Ordentliches Verfahren)",
+        "datum": "2026-12-11",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3522098",
+        "displayName": "Rietlistrasse 24 8172 Niederglatt ZH"
       }
     }
   ]
