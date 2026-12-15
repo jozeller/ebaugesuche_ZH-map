@@ -1,32 +1,12 @@
 {
   "metadata": {
-    "updated": "2026-12-11T22:44:30.802Z",
-    "count": 1,
-    "successCount": 1,
+    "updated": "2026-12-15T00:08:01.591Z",
+    "count": 0,
+    "successCount": 0,
     "unmappedCount": 0,
     "gemeinde": "wila",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
-  "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.846907615661621,
-          47.41633224487305
-        ]
-      },
-      "properties": {
-        "nummer": "3435201",
-        "adresse": "Huebwiesstrasse 6 8492 Wila",
-        "gemeinde": "Wila",
-        "bautyp": "Neubau Remise für Wertstoffsammelstelle / Politische Gemeinde Wila",
-        "datum": "2026-11-24",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3435201",
-        "displayName": "Huebwiesstrasse 6 8492 Wila"
-      }
-    }
-  ]
+  "features": []
 }

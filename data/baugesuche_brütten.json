@@ -1,32 +1,12 @@
 {
   "metadata": {
-    "updated": "2026-12-11T22:43:43.245Z",
-    "count": 1,
-    "successCount": 1,
+    "updated": "2026-12-15T00:07:07.238Z",
+    "count": 0,
+    "successCount": 0,
     "unmappedCount": 0,
     "gemeinde": "brütten",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
-  "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.667020797729492,
-          47.4748420715332
-        ]
-      },
-      "properties": {
-        "nummer": "3428851",
-        "adresse": "Eichhölzli 2 8311 Brütten",
-        "gemeinde": "Brütten",
-        "bautyp": "An- und Umbau Rindviehmaststall, Neubau Remisen, Umgebungsgestalltung",
-        "datum": "2026-11-23",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3428851",
-        "displayName": "Eichhölzli 2 8311 Brütten"
-      }
-    }
-  ]
+  "features": []
 }
