@@ -1,33 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-12-15T00:07:46.082Z",
-    "count": 2,
-    "successCount": 2,
+    "updated": "2026-12-16T01:48:56.842Z",
+    "count": 1,
+    "successCount": 1,
     "unmappedCount": 0,
     "gemeinde": "steinmaur",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.451861381530762,
-          47.49260330200195
-        ]
-      },
-      "properties": {
-        "nummer": "3432721",
-        "adresse": "Ringstrasse 28 8162 Steinmaur",
-        "gemeinde": "Steinmaur",
-        "bautyp": "Einbau Klimaanlage",
-        "datum": "2026-11-25",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3432721",
-        "displayName": "Ringstrasse 28 8162 Steinmaur"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {

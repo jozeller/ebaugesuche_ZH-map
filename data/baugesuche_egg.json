@@ -1,33 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-12-15T00:07:16.780Z",
-    "count": 4,
-    "successCount": 4,
+    "updated": "2026-12-16T01:48:34.372Z",
+    "count": 3,
+    "successCount": 3,
     "unmappedCount": 0,
     "gemeinde": "egg",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.696228981018066,
-          47.2843132019043
-        ]
-      },
-      "properties": {
-        "nummer": "3439476",
-        "adresse": "Usser-Vollikon 9 8132 Egg b. Zürich",
-        "gemeinde": "Egg",
-        "bautyp": "Wasseranschlussgesuch (ohne Aussteckung)",
-        "datum": "2026-11-25",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3439476",
-        "displayName": "Usser-Vollikon 9 8132 Egg b. Zürich"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
