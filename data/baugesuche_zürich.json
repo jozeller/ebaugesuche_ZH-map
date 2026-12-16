@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "updated": "2026-12-16T01:49:48.411Z",
-    "count": 70,
-    "successCount": 68,
+    "updated": "2026-12-16T16:35:38.122Z",
+    "count": 69,
+    "successCount": 67,
     "unmappedCount": 2,
     "gemeinde": "zürich",
     "source": "https://portal.ebaugesuche.zh.ch/",
@@ -818,25 +818,6 @@
         "datum": "2026-12-04",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3451716",
         "displayName": "Fraumünsterstrasse 16 8001 Zürich"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.54404067993164,
-          47.37718200683594
-        ]
-      },
-      "properties": {
-        "nummer": "3451832",
-        "adresse": "Central 2 8001 Zürich",
-        "gemeinde": "Zürich",
-        "bautyp": "Mieterausbau Goodwin",
-        "datum": "2026-12-04",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3451832",
-        "displayName": "Central 2 8001 Zürich"
       }
     },
     {
