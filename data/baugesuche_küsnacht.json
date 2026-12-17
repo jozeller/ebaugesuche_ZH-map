@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "updated": "2026-12-16T16:34:31.398Z",
-    "count": 3,
-    "successCount": 3,
+    "updated": "2026-12-17T12:12:31.532Z",
+    "count": 4,
+    "successCount": 4,
     "unmappedCount": 0,
     "gemeinde": "küsnacht",
     "source": "https://portal.ebaugesuche.zh.ch/",
@@ -64,6 +64,25 @@
         "datum": "2026-12-10",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3490918",
         "displayName": "Poststrasse 33 8700 Küsnacht ZH"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.587109565734863,
+          47.32155990600586
+        ]
+      },
+      "properties": {
+        "nummer": "3521559",
+        "adresse": "Schiedhaldenstrasse 23 8700 Küsnacht",
+        "gemeinde": "Küsnacht (ZH)",
+        "bautyp": "Schiedhaldenstrasse 23 / Abbruch Mehrfamilienhaus",
+        "datum": "2026-12-17",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3521559",
+        "displayName": "Schiedhaldenstrasse 23 8700 Küsnacht ZH"
       }
     }
   ]

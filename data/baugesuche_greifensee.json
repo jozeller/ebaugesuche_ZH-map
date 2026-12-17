@@ -1,51 +1,12 @@
 {
   "metadata": {
-    "updated": "2026-12-16T16:34:27.166Z",
-    "count": 2,
-    "successCount": 2,
+    "updated": "2026-12-17T12:12:26.975Z",
+    "count": 0,
+    "successCount": 0,
     "unmappedCount": 0,
     "gemeinde": "greifensee",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
-  "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.680590629577637,
-          47.36450958251953
-        ]
-      },
-      "properties": {
-        "nummer": "3420672",
-        "adresse": "Awandelweg 2 8606 Greifensee",
-        "gemeinde": "Greifensee",
-        "bautyp": "Erstellung PV-Anlage",
-        "datum": "2026-11-26",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3420672",
-        "displayName": "Awandelweg 2 8606 Greifensee"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.680634498596191,
-          47.364463806152344
-        ]
-      },
-      "properties": {
-        "nummer": "3420688",
-        "adresse": "Awandelweg 4 8606 Greifensee",
-        "gemeinde": "Greifensee",
-        "bautyp": "Erstellung PV-Anlage",
-        "datum": "2026-11-26",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3420688",
-        "displayName": "Awandelweg 4 8606 Greifensee"
-      }
-    }
-  ]
+  "features": []
 }

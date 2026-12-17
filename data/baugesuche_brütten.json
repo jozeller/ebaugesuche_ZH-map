@@ -1,12 +1,32 @@
 {
   "metadata": {
-    "updated": "2026-12-16T16:34:15.747Z",
-    "count": 0,
-    "successCount": 0,
+    "updated": "2026-12-17T12:12:15.647Z",
+    "count": 1,
+    "successCount": 1,
     "unmappedCount": 0,
     "gemeinde": "brütten",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.67563247680664,
+          47.47194290161133
+        ]
+      },
+      "properties": {
+        "nummer": "3560260",
+        "adresse": "Unterdorfstrasse 36a 8311 Brütten",
+        "gemeinde": "Brütten",
+        "bautyp": "Neubau Minipool, Pergola und Sichtschutzmauer sowie Abbruch von 2 Kleinbauten",
+        "datum": "2026-12-17",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3560260",
+        "displayName": "Unterdorfstrasse 36a 8311 Brütten"
+      }
+    }
+  ]
 }

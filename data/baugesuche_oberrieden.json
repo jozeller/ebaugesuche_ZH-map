@@ -1,32 +1,12 @@
 {
   "metadata": {
-    "updated": "2026-12-16T16:34:37.305Z",
-    "count": 1,
-    "successCount": 1,
+    "updated": "2026-12-17T12:12:37.446Z",
+    "count": 0,
+    "successCount": 0,
     "unmappedCount": 0,
     "gemeinde": "oberrieden",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
-  "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.576035499572754,
-          47.27448654174805
-        ]
-      },
-      "properties": {
-        "nummer": "3446678",
-        "adresse": "Püntstrasse 12.1 8942 Oberrieden",
-        "gemeinde": "Oberrieden",
-        "bautyp": "Umnutzung Wiese zu einer Pausen und Spielanlage, Schulanlage Pünt",
-        "datum": "2026-11-26",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3446678",
-        "displayName": "Püntstrasse 12.1 8942 Oberrieden"
-      }
-    }
-  ]
+  "features": []
 }
