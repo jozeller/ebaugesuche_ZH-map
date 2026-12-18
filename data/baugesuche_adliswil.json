@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updated": "2026-12-17T12:12:14.569Z",
+    "updated": "2026-12-18T11:51:12.090Z",
     "count": 3,
     "successCount": 3,
     "unmappedCount": 0,
@@ -9,25 +9,6 @@
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.52996826171875,
-          47.31257629394531
-        ]
-      },
-      "properties": {
-        "nummer": "3424393",
-        "adresse": "Grundstrasse 20a 8134 Adliswil",
-        "gemeinde": "Adliswil",
-        "bautyp": "Neubau Mehrfamilienhaus Grundstrass 20a Adliswil",
-        "datum": "2026-11-27",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3424393",
-        "displayName": "Grundstrasse 20a 8134 Adliswil"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -64,6 +45,25 @@
         "datum": "2026-12-09",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3509489",
         "displayName": "Feldweg 8 8134 Adliswil"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.530339241027832,
+          47.32618713378906
+        ]
+      },
+      "properties": {
+        "nummer": "3575552",
+        "adresse": "Zürichstrasse 102 8134 Adliswil",
+        "gemeinde": "Adliswil",
+        "bautyp": "Container für Batteriespeicher",
+        "datum": "2026-12-18",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3575552",
+        "displayName": "Zürichstrasse 102 8134 Adliswil"
       }
     }
   ]

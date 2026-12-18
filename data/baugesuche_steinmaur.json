@@ -1,32 +1,12 @@
 {
   "metadata": {
-    "updated": "2026-12-17T12:12:45.727Z",
-    "count": 1,
-    "successCount": 1,
+    "updated": "2026-12-18T11:51:43.635Z",
+    "count": 0,
+    "successCount": 0,
     "unmappedCount": 0,
     "gemeinde": "steinmaur",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
-  "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.461291313171387,
-          47.49525451660156
-        ]
-      },
-      "properties": {
-        "nummer": "3440458",
-        "adresse": "Salenstrasse 10a.3 8162 Steinmaur",
-        "gemeinde": "Steinmaur",
-        "bautyp": "Gewächshaus",
-        "datum": "2026-11-27",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3440458",
-        "displayName": "Salenstrasse 10a.3 8162 Steinmaur"
-      }
-    }
-  ]
+  "features": []
 }

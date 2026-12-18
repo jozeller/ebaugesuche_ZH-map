@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "updated": "2026-12-17T12:12:31.532Z",
-    "count": 4,
-    "successCount": 4,
+    "updated": "2026-12-18T11:51:31.349Z",
+    "count": 3,
+    "successCount": 3,
     "unmappedCount": 0,
     "gemeinde": "küsnacht",
     "source": "https://portal.ebaugesuche.zh.ch/",
@@ -26,25 +26,6 @@
         "datum": "2026-12-03",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3446865",
         "displayName": "Im Schönbühl 6 8700 Küsnacht ZH"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.589709281921387,
-          47.32105255126953
-        ]
-      },
-      "properties": {
-        "nummer": "1072724",
-        "adresse": "Schiedhaldenstrasse 39 8700 Küsnacht",
-        "gemeinde": "Küsnacht (ZH)",
-        "bautyp": "Schiedhaldenstrasse 39 / Umbau Wohnhaus, Anbau Garage sowie Ersatz der Pergola",
-        "datum": "2026-11-26",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/1072724",
-        "displayName": "Schiedhaldenstrasse 39 8700 Küsnacht ZH"
       }
     },
     {

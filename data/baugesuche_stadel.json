@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "updated": "2026-12-17T12:12:45.497Z",
-    "count": 3,
-    "successCount": 3,
+    "updated": "2026-12-18T11:51:43.512Z",
+    "count": 4,
+    "successCount": 4,
     "unmappedCount": 0,
     "gemeinde": "stadel",
     "source": "https://portal.ebaugesuche.zh.ch/",
@@ -64,6 +64,25 @@
         "datum": "2026-12-04",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3493635",
         "displayName": "Bifigstrasse 10 8175 Windlach"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.472813606262207,
+          47.54130935668945
+        ]
+      },
+      "properties": {
+        "nummer": "3572799",
+        "adresse": "Bifigstrasse 15 8175 Windlach",
+        "gemeinde": "Stadel",
+        "bautyp": "Umgebungsanpassungen und Terrassenumbau",
+        "datum": "2026-12-18",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3572799",
+        "displayName": "Bifigstrasse 15 8175 Windlach"
       }
     }
   ]

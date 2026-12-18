@@ -1,12 +1,32 @@
 {
   "metadata": {
-    "updated": "2026-12-17T12:12:26.754Z",
-    "count": 0,
-    "successCount": 0,
+    "updated": "2026-12-18T11:51:26.670Z",
+    "count": 1,
+    "successCount": 1,
     "unmappedCount": 0,
     "gemeinde": "glattfelden",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.500540733337402,
+          47.55739974975586
+        ]
+      },
+      "properties": {
+        "nummer": "3562853",
+        "adresse": "Höfliweg 3 8192 Glattfelden",
+        "gemeinde": "Glattfelden",
+        "bautyp": "Neubau Sichtschutzwand (bereits erstellt), Vers.-Nr. 552, Kat.-Nr. 7401, Höfliweg 3 (Wohnzone B)",
+        "datum": "2026-12-18",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3562853",
+        "displayName": "Höfliweg 3 8192 Glattfelden"
+      }
+    }
+  ]
 }

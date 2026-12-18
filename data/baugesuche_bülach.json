@@ -1,33 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-12-17T12:12:18.190Z",
-    "count": 5,
-    "successCount": 5,
+    "updated": "2026-12-18T11:51:16.937Z",
+    "count": 4,
+    "successCount": 4,
     "unmappedCount": 0,
     "gemeinde": "bülach",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.531365394592285,
-          47.51478576660156
-        ]
-      },
-      "properties": {
-        "nummer": "3438140",
-        "adresse": "Storchenwiese 9 8180 Bülach",
-        "gemeinde": "Bülach",
-        "bautyp": "Anbau an bestehendes Einfamilienhauses",
-        "datum": "2026-11-27",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3438140",
-        "displayName": "Storchenwiese 9 8180 Bülach"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -71,25 +52,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.538976669311523,
-          47.52030944824219
-        ]
-      },
-      "properties": {
-        "nummer": "3492941",
-        "adresse": "Lindenhofstrasse 6 8180 Bülach",
-        "gemeinde": "Bülach",
-        "bautyp": "Umbau EFH mit Umnutzung Gewerbe in Wohnen und Anbau Balkon (Inventarobjekt)",
-        "datum": "2026-12-11",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3492941",
-        "displayName": "Lindenhofstrasse 6 8180 Bülach"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           8.524386405944824,
           47.51262283325195
         ]
@@ -102,6 +64,25 @@
         "datum": "2026-12-11",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3494574",
         "displayName": "Kasernenstrasse 122 8180 Bülach"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.539215087890625,
+          47.52042770385742
+        ]
+      },
+      "properties": {
+        "nummer": "3492941",
+        "adresse": "Hertiweg 1 8180 Bülach",
+        "gemeinde": "Bülach",
+        "bautyp": "Umbau EFH mit Umnutzung Gewerbe in Wohnen und Anbau Balkon (Inventarobjekt)",
+        "datum": "2026-12-17",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3492941",
+        "displayName": "Hertiweg 1 8180 Bülach"
       }
     }
   ]

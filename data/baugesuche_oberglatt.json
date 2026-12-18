@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updated": "2026-12-17T12:12:37.338Z",
+    "updated": "2026-12-18T11:51:36.569Z",
     "count": 3,
     "successCount": 3,
     "unmappedCount": 0,
@@ -9,44 +9,6 @@
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.507436752319336,
-          47.47425079345703
-        ]
-      },
-      "properties": {
-        "nummer": "3457473",
-        "adresse": "Eichweg 4 8154 Oberglatt ZH",
-        "gemeinde": "Oberglatt",
-        "bautyp": "Erstellung neue Parkplätze mit Velounterstand",
-        "datum": "2026-11-27",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3457473",
-        "displayName": "Eichweg 4 8154 Oberglatt ZH"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.501937866210938,
-          47.47991943359375
-        ]
-      },
-      "properties": {
-        "nummer": "3459234",
-        "adresse": "Wehntalerstrasse 7 8154 Oberglatt ZH",
-        "gemeinde": "Oberglatt",
-        "bautyp": "Umnutzung und Innenumbau eines Lagers zu einem Fitnessstudio",
-        "datum": "2026-11-27",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3459234",
-        "displayName": "Wehntalerstrasse 7 8154 Oberglatt ZH"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -64,6 +26,44 @@
         "datum": "2026-12-04",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3491856",
         "displayName": "Höhenstrasse 17 8154 Oberglatt ZH"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.506010055541992,
+          47.47456359863281
+        ]
+      },
+      "properties": {
+        "nummer": "3556328",
+        "adresse": "Zürcherstrasse 47 8154 Oberglatt ZH",
+        "gemeinde": "Oberglatt",
+        "bautyp": "Neubau Carport",
+        "datum": "2026-12-18",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3556328",
+        "displayName": "Zürcherstrasse 47 8154 Oberglatt ZH"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.522838592529297,
+          47.47461700439453
+        ]
+      },
+      "properties": {
+        "nummer": "3556362",
+        "adresse": "Rümlangstrasse 38 8154 Oberglatt",
+        "gemeinde": "Oberglatt",
+        "bautyp": "Neubau Poolhaus",
+        "datum": "2026-12-18",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3556362",
+        "displayName": "Rümlangstrasse 38 8154 Oberglatt ZH"
       }
     }
   ]

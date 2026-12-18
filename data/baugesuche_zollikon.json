@@ -1,52 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-12-17T12:13:10.278Z",
-    "count": 4,
-    "successCount": 4,
+    "updated": "2026-12-18T11:52:04.975Z",
+    "count": 3,
+    "successCount": 3,
     "unmappedCount": 0,
     "gemeinde": "zollikon",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.596358299255371,
-          47.3453483581543
-        ]
-      },
-      "properties": {
-        "nummer": "3444388",
-        "adresse": "Lärchenstrasse 20 8125 Zollikerberg",
-        "gemeinde": "Zollikon",
-        "bautyp": "Energetische Sanierung Mehrfamilienhaus, Vergösserung Balkonanbauten",
-        "datum": "2026-11-27",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3444388",
-        "displayName": "Lärchenstrasse 20 8125 Zollikerberg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.578628540039062,
-          47.33527755737305
-        ]
-      },
-      "properties": {
-        "nummer": "3444652",
-        "adresse": "Breitackerstrasse 4 8702 Zollikon",
-        "gemeinde": "Zollikon",
-        "bautyp": "Klimasplitgerät auf Attikawohnung bei Wohn- und Geschäftshaus",
-        "datum": "2026-11-27",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3444652",
-        "displayName": "Breitackerstrasse 4 8702 Zollikon"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -83,6 +45,25 @@
         "datum": "2026-12-11",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3512650",
         "displayName": "Alte Landstrasse 67 8702 Zollikon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.57071590423584,
+          47.33849334716797
+        ]
+      },
+      "properties": {
+        "nummer": "3546703",
+        "adresse": "Bahnhofstrasse 43 8702 Zollikon",
+        "gemeinde": "Zollikon",
+        "bautyp": "Umbau und energetische Sanierung Mehrfamilienhaus, neuer Garagenunterstand ",
+        "datum": "2026-12-18",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3546703",
+        "displayName": "Bahnhofstrasse 43 8702 Zollikon"
       }
     }
   ]

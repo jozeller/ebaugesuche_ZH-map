@@ -1,32 +1,12 @@
 {
   "metadata": {
-    "updated": "2026-12-17T12:12:38.475Z",
-    "count": 1,
-    "successCount": 1,
+    "updated": "2026-12-18T11:51:37.594Z",
+    "count": 0,
+    "successCount": 0,
     "unmappedCount": 0,
     "gemeinde": "pfungen",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
-  "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.643767356872559,
-          47.50875473022461
-        ]
-      },
-      "properties": {
-        "nummer": "3444396",
-        "adresse": "Reckholdernstrasse 17 8422 Pfungen",
-        "gemeinde": "Pfungen",
-        "bautyp": "Erstellen einer Tiefgarage mit 3 Einstellplätzen",
-        "datum": "2026-11-27",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3444396",
-        "displayName": "Reckholdernstrasse 17 8422 Pfungen"
-      }
-    }
-  ]
+  "features": []
 }

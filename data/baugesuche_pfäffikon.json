@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updated": "2026-12-17T12:12:39.458Z",
+    "updated": "2026-12-18T11:51:38.632Z",
     "count": 3,
     "successCount": 3,
     "unmappedCount": 0,
@@ -9,25 +9,6 @@
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.76949405670166,
-          47.366455078125
-        ]
-      },
-      "properties": {
-        "nummer": "3446763",
-        "adresse": "Schanzstrasse 15 8330 Pfäffikon",
-        "gemeinde": "Pfäffikon",
-        "bautyp": "Fahrzeugunterstand Feuerwehr (bereits erstellt) neben Feuerwehrdepot",
-        "datum": "2026-11-27",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3446763",
-        "displayName": "Schanzstrasse 15 8330 Pfäffikon ZH"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -64,6 +45,25 @@
         "datum": "2026-12-11",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3526380",
         "displayName": "Im Kehr 6 8330 Pfäffikon ZH"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.809221267700195,
+          47.34235382080078
+        ]
+      },
+      "properties": {
+        "nummer": "3567433",
+        "adresse": "Rümbelistrasse 9 8331 Auslikon",
+        "gemeinde": "Pfäffikon",
+        "bautyp": "Vorentscheid: Umbau-, Erweiterungs- und Nutzungsmöglichkeiten Vers.-Nrn. 397/398",
+        "datum": "2026-12-18",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3567433",
+        "displayName": "Rümbelistrasse 9 8331 Auslikon"
       }
     }
   ]

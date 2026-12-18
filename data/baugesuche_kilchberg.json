@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "updated": "2026-12-17T12:12:30.090Z",
-    "count": 2,
-    "successCount": 2,
+    "updated": "2026-12-18T11:51:30.308Z",
+    "count": 3,
+    "successCount": 3,
     "unmappedCount": 0,
     "gemeinde": "kilchberg",
     "source": "https://portal.ebaugesuche.zh.ch/",
@@ -45,6 +45,25 @@
         "datum": "2026-12-11",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3515411",
         "displayName": "Breitloostrasse 42 8802 Kilchberg ZH"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5418062210083,
+          47.31108856201172
+        ]
+      },
+      "properties": {
+        "nummer": "3554522",
+        "adresse": "Gheistrasse 84 8802 Kilchberg",
+        "gemeinde": "Kilchberg (ZH)",
+        "bautyp": "Bauvoranfrage zu Neubau Feuerwehrdepot & Werkhof, Gheistrasse 84, 8802 Kilchberg, Parzelle Nr. 3774A",
+        "datum": "2026-12-18",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3554522",
+        "displayName": "Gheistrasse 84 8802 Kilchberg ZH"
       }
     }
   ]

@@ -1,33 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-12-17T12:12:28.279Z",
-    "count": 2,
-    "successCount": 2,
+    "updated": "2026-12-18T11:51:28.010Z",
+    "count": 1,
+    "successCount": 1,
     "unmappedCount": 0,
     "gemeinde": "hinwil",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.814393043518066,
-          47.30781936645508
-        ]
-      },
-      "properties": {
-        "nummer": "3443412",
-        "adresse": "Wässeriweg 8 8340 Hinwil",
-        "gemeinde": "Hinwil",
-        "bautyp": "Rück- und Neubau Aussentreppe, Sanierung und Innenumbauten, Kaminrückbau sowie Umlegung Hauseingang am Gebäude Vers.-Nr. 709",
-        "datum": "2026-11-27",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3443412",
-        "displayName": "Wässeriweg 8 8340 Hinwil"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {

@@ -1,52 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-12-17T12:12:32.769Z",
-    "count": 3,
-    "successCount": 3,
+    "updated": "2026-12-18T11:51:31.730Z",
+    "count": 1,
+    "successCount": 1,
     "unmappedCount": 0,
     "gemeinde": "maur",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.64243221282959,
-          47.354469299316406
-        ]
-      },
-      "properties": {
-        "nummer": "3414266",
-        "adresse": "Rainholzstrasse 11 8123 Ebmatingen",
-        "gemeinde": "Maur",
-        "bautyp": "Huber, Swimmingpool, WP, Carport",
-        "datum": "2026-11-27",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3414266",
-        "displayName": "Rainholzstrasse 11 8123 Ebmatingen"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.667645454406738,
-          47.340511322021484
-        ]
-      },
-      "properties": {
-        "nummer": "3438438",
-        "adresse": "Zürichstrasse 8 8124 Maur",
-        "gemeinde": "Maur",
-        "bautyp": "Gemeinde Maur, PV-Anlage Gemeindehaus Maur",
-        "datum": "2026-11-27",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3438438",
-        "displayName": "Zürichstrasse 8 8124 Maur"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {

@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updated": "2026-12-17T12:12:16.477Z",
+    "updated": "2026-12-18T11:51:15.415Z",
     "count": 1,
     "successCount": 1,
     "unmappedCount": 0,
@@ -14,18 +14,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.440447807312012,
-          47.46028518676758
+          8.444846153259277,
+          47.45178985595703
         ]
       },
       "properties": {
-        "nummer": "3454829",
-        "adresse": "Weinbergstrasse 34 8107 Buchs ZH",
+        "nummer": "3575107",
+        "adresse": "Riedackerweg 14/14.4 8107 Buchs ZH",
         "gemeinde": "Buchs (ZH)",
-        "bautyp": "Erstellung Freizeitanlage",
-        "datum": "2026-11-27",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3454829",
-        "displayName": "Weinbergstrasse 34 8107 Buchs ZH"
+        "bautyp": "Ersatzneubau Lagerhalle und Neubau Einstellhalle",
+        "datum": "2026-12-18",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3575107",
+        "displayName": "Riedackerweg 14 8107 Buchs ZH"
       }
     }
   ]

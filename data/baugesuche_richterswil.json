@@ -1,33 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-12-17T12:12:42.529Z",
-    "count": 4,
-    "successCount": 4,
+    "updated": "2026-12-18T11:51:40.790Z",
+    "count": 3,
+    "successCount": 3,
     "unmappedCount": 0,
     "gemeinde": "richterswil",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.693102836608887,
-          47.211517333984375
-        ]
-      },
-      "properties": {
-        "nummer": "3441961",
-        "adresse": "Reidholzstrasse 26c 8805 Richterswil",
-        "gemeinde": "Richterswil",
-        "bautyp": "Sanierung und Erweiterung Einfamilienhaus",
-        "datum": "2026-11-27",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3441961",
-        "displayName": "Reidholzstrasse 26c 8805 Richterswil"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {

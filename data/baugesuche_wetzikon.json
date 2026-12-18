@@ -1,109 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-12-17T12:12:58.123Z",
-    "count": 7,
+    "updated": "2026-12-18T11:51:57.660Z",
+    "count": 8,
     "successCount": 7,
-    "unmappedCount": 0,
+    "unmappedCount": 1,
     "gemeinde": "wetzikon",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.79277515411377,
-          47.3242073059082
-        ]
-      },
-      "properties": {
-        "nummer": "3402966",
-        "adresse": "Guldenweg 2 Guldisloo",
-        "gemeinde": "Wetzikon (ZH)",
-        "bautyp": "Erstellung einer Einliegerwohnung im EG des Wohnhauses und Anbau, Vers. Nr. 788, Kat. Nr. 3815, Guldenweg 2",
-        "datum": "2026-11-27",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3402966",
-        "displayName": "Guldenweg 2 8620 Wetzikon ZH"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.796693801879883,
-          47.323219299316406
-        ]
-      },
-      "properties": {
-        "nummer": "3424669",
-        "adresse": "Hans-Georg-Nägeli-Strasse 3 Oberwetzikon",
-        "gemeinde": "Wetzikon (ZH)",
-        "bautyp": "Erstellung von drei Aussenparkplätzen an der Asylstrasse beim Wohnhaus, Vers. Nr. 1812, Kat. Nr. 1184, Hans-Georg-Nägeli-Strasse 3",
-        "datum": "2026-11-27",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3424669",
-        "displayName": "Hans-Georg-Nägeli-Strasse 3 8620 Wetzikon ZH"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.833133697509766,
-          47.32758331298828
-        ]
-      },
-      "properties": {
-        "nummer": "3442491",
-        "adresse": "Im Rigiblick 36 Emmetschloo",
-        "gemeinde": "Wetzikon (ZH)",
-        "bautyp": "Neubau eines Carpots beim Gebäude, Vers. Nr. 3195, Kat. Nr. 5916, Im Rigiblick 36",
-        "datum": "2026-11-27",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3442491",
-        "displayName": "Im Rigiblick 36 8623 Wetzikon ZH"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.787487983703613,
-          47.33258056640625
-        ]
-      },
-      "properties": {
-        "nummer": "3444906",
-        "adresse": "Motorenstrasse 124.1 Kempten",
-        "gemeinde": "Wetzikon (ZH)",
-        "bautyp": "Abbruch Vers. Nr. 1112 und Neubau Gartenhaus, Kat. 6161, Motorenstrasse 124.1",
-        "datum": "2026-11-27",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3444906",
-        "displayName": "Motorenstrasse 124.1 8620 Wetzikon ZH"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.800251007080078,
-          47.32685089111328
-        ]
-      },
-      "properties": {
-        "nummer": "3448419",
-        "adresse": "Bahnhofstrasse 157 Oberwetzikon",
-        "gemeinde": "Wetzikon (ZH)",
-        "bautyp": "Abbruch Gebäude Vers. Nrn. 703, 704, Kat. Nrn. 1498,1499, Bahnhofstrasse 157 und 159",
-        "datum": "2026-11-27",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3448419",
-        "displayName": "Bahnhofstrasse 157 8620 Wetzikon ZH"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -140,6 +45,114 @@
         "datum": "2026-12-11",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3496058",
         "displayName": "Dorfstrasse 24a 8620 Wetzikon ZH"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "nummer": "3519761",
+        "adresse": "Baumgartenstrasse 12 Kempten",
+        "gemeinde": "Wetzikon (ZH)",
+        "bautyp": "Neubau von zwei Mehrfamilienhäusern, Kat. Nr. 10980, Baumgartenstrasse 12 und 14",
+        "datum": "2026-12-18",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3519761",
+        "displayName": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.77777099609375,
+          47.33073043823242
+        ]
+      },
+      "properties": {
+        "nummer": "3526214",
+        "adresse": "Usterstrasse 206 Robenhausen",
+        "gemeinde": "Wetzikon (ZH)",
+        "bautyp": "Reklameeinrichtung (Migros Uster Flos) beim Industriegebäude Vers. Nr. 1160, Kat. Nr. 9536, Usterstrasse 206",
+        "datum": "2026-12-18",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3526214",
+        "displayName": "Usterstrasse 206 8620 Wetzikon ZH"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.800396919250488,
+          47.32666778564453
+        ]
+      },
+      "properties": {
+        "nummer": "3527475",
+        "adresse": "Bahnhofstrasse 182 Oberwetzikon",
+        "gemeinde": "Wetzikon (ZH)",
+        "bautyp": "Nutzungsänderung (Büro zu Wohnen) und Anbau im 1.Obergeschoss des Gebäudes Centro, Vers. Nr. 3037, Kat. Nr. 10957, Bahnhofstrasse 182",
+        "datum": "2026-12-18",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3527475",
+        "displayName": "Bahnhofstrasse 182 8620 Wetzikon ZH"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.798686027526855,
+          47.323062896728516
+        ]
+      },
+      "properties": {
+        "nummer": "3531096",
+        "adresse": "Bahnhofstrasse 106 Walfershausen",
+        "gemeinde": "Wetzikon (ZH)",
+        "bautyp": "Erstellung Terrasse und Sichtschutzwände beim Wohn- und Geschäfthaus Vers. Nr. 728, Kat. Nr. 3349, Bahnhofstrasse 106 (bereits erstellt)",
+        "datum": "2026-12-18",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3531096",
+        "displayName": "Bahnhofstrasse 106 8620 Wetzikon ZH"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.8065824508667,
+          47.33491134643555
+        ]
+      },
+      "properties": {
+        "nummer": "3556135",
+        "adresse": "Mühlebühlstrasse 23, 27, 27.1 und 27.2 8623 Wetzikon ZH",
+        "gemeinde": "Wetzikon (ZH)",
+        "bautyp": "Erstellung Luft-/Wasser-Wärmepumpe (Aussenaufstellung) auf dem Industriegebäude Vers. Nrn. 1677, 3245, 3255 und 3287, Kat. Nr. 9550, Mühlebühlstrasse 23, 27, 27.1 und 27.2",
+        "datum": "2026-12-18",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3556135",
+        "displayName": "Mühlebühlstrasse 23 8623 Wetzikon ZH"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.811261177062988,
+          47.3295783996582
+        ]
+      },
+      "properties": {
+        "nummer": "3564853",
+        "adresse": "Langfurrenstrasse 19 8623 Wetzikon ZH",
+        "gemeinde": "Wetzikon (ZH)",
+        "bautyp": "Teilüberdachung der Terrasse vom Wohnhaus Vers. Nr 4107, Kat. Nr. 6703, Langfurrenstrasse 19",
+        "datum": "2026-12-18",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3564853",
+        "displayName": "Langfurrenstrasse 19 8623 Wetzikon ZH"
       }
     }
   ]

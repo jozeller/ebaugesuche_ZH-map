@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "updated": "2026-12-17T12:12:41.036Z",
+    "updated": "2026-12-18T11:51:39.778Z",
     "count": 1,
-    "successCount": 1,
-    "unmappedCount": 0,
+    "successCount": 0,
+    "unmappedCount": 1,
     "gemeinde": "regensdorf",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
@@ -11,21 +11,15 @@
   "features": [
     {
       "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.464947700500488,
-          47.431365966796875
-        ]
-      },
+      "geometry": null,
       "properties": {
-        "nummer": "3441584",
-        "adresse": "Schulstrasse 9, 11 8105 Regensdorf",
+        "nummer": "3540807",
+        "adresse": "Pächterriedstrasse 83 8105 Regensdorf",
         "gemeinde": "Regensdorf",
-        "bautyp": "Interne Umbauten, Einbau Dachflächenfenster und Rückbau Kamin, Gebäude Vers. Nr. 333",
-        "datum": "2026-11-27",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3441584",
-        "displayName": "Schulstrasse 9 8105 Regensdorf"
+        "bautyp": "Neubau Schulprovisorium Schulanlage Pächterried",
+        "datum": "2026-12-18",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3540807",
+        "displayName": null
       }
     }
   ]

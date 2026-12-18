@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "updated": "2026-12-17T12:12:36.358Z",
-    "count": 4,
-    "successCount": 4,
+    "updated": "2026-12-18T11:51:35.542Z",
+    "count": 5,
+    "successCount": 5,
     "unmappedCount": 0,
     "gemeinde": "niederglatt",
     "source": "https://portal.ebaugesuche.zh.ch/",
@@ -83,6 +83,25 @@
         "datum": "2026-12-11",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3522098",
         "displayName": "Rietlistrasse 24 8172 Niederglatt ZH"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.49393081665039,
+          47.495853424072266
+        ]
+      },
+      "properties": {
+        "nummer": "3558408",
+        "adresse": "Madweg 1 8172 Niederglatt",
+        "gemeinde": "Niederglatt",
+        "bautyp": "26/38e, Installation Split-Klimagerät",
+        "datum": "2026-12-18",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3558408",
+        "displayName": "Madweg 1 8172 Niederglatt ZH"
       }
     }
   ]

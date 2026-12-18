@@ -1,33 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-12-17T12:12:16.242Z",
-    "count": 2,
-    "successCount": 2,
+    "updated": "2026-12-18T11:51:15.042Z",
+    "count": 1,
+    "successCount": 1,
     "unmappedCount": 0,
     "gemeinde": "bubikon",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.808663368225098,
-          47.26823043823242
-        ]
-      },
-      "properties": {
-        "nummer": "3434240",
-        "adresse": "Schürwisstrasse 3a 8608 Bubikon",
-        "gemeinde": "Bubikon",
-        "bautyp": "Bodenaufwertung Schürwis",
-        "datum": "2026-11-27",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3434240",
-        "displayName": "Schürwisstrasse 3a 8608 Bubikon"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {

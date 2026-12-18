@@ -1,12 +1,32 @@
 {
   "metadata": {
-    "updated": "2026-12-17T12:12:26.639Z",
-    "count": 0,
-    "successCount": 0,
+    "updated": "2026-12-18T11:51:26.419Z",
+    "count": 1,
+    "successCount": 1,
     "unmappedCount": 0,
     "gemeinde": "fällanden",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.636709213256836,
+          47.37156677246094
+        ]
+      },
+      "properties": {
+        "nummer": "3551588",
+        "adresse": "Dübendorfstrasse 11a 8117 Fällanden",
+        "gemeinde": "Fällanden",
+        "bautyp": "Gesuch um Vorentscheid für ein Bauvorhaben im Perimeter eines privaten Gestaltungsplans",
+        "datum": "2026-12-18",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3551588",
+        "displayName": "Dübendorfstrasse 11a 8117 Fällanden"
+      }
+    }
+  ]
 }

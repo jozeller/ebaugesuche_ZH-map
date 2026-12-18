@@ -1,71 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-12-17T12:13:07.997Z",
-    "count": 6,
-    "successCount": 6,
+    "updated": "2026-12-18T11:52:02.607Z",
+    "count": 11,
+    "successCount": 11,
     "unmappedCount": 0,
     "gemeinde": "wädenswil",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.67341423034668,
-          47.22407150268555
-        ]
-      },
-      "properties": {
-        "nummer": "3454697",
-        "adresse": "Schlossbergstrasse 40 8820 Wädenswil",
-        "gemeinde": "Wädenswil",
-        "bautyp": "Nutzungsänderung Atelier/Büro zu Wohnen (bereits erstellt)",
-        "datum": "2026-11-27",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3454697",
-        "displayName": "Schlossbergstrasse 40 8820 Wädenswil"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.634206771850586,
-          47.23663330078125
-        ]
-      },
-      "properties": {
-        "nummer": "3456803",
-        "adresse": "Steinacherstrasse  140 8820 Wädenswil",
-        "gemeinde": "Wädenswil",
-        "bautyp": "Neubau Turnhallenprovisorium bei Schule, temporär befristet von 1. Juli 2027 bis 31. Dezember 2028",
-        "datum": "2026-11-27",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3456803",
-        "displayName": "Steinacherstrasse 140 8820 Wädenswil"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.662166595458984,
-          47.23029708862305
-        ]
-      },
-      "properties": {
-        "nummer": "3456883",
-        "adresse": "Bürgerheimstrasse 9 8820 Wädenswil",
-        "gemeinde": "Wädenswil",
-        "bautyp": "3. Projektänderung zu dem mit BE33/24 bewilligte Aussenwärmedämmung und Balkonanbau bei Mehrfamilienhaus, ein Parkplatz im Freien; Balkon",
-        "datum": "2026-11-27",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3456883",
-        "displayName": "Bürgerheimstrasse 9 8820 Wädenswil"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -121,6 +64,158 @@
         "datum": "2026-12-11",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3524782",
         "displayName": "Florhofstrasse 13 8820 Wädenswil"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.67922306060791,
+          47.17942428588867
+        ]
+      },
+      "properties": {
+        "nummer": "3565251",
+        "adresse": "Bergli 6.1 8825 Hütten",
+        "gemeinde": "Wädenswil",
+        "bautyp": "Anbau Güllegrube und Mistplatz bei Ökonomiegebäude (im Inventar Denkmalpflege)",
+        "datum": "2026-12-18",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3565251",
+        "displayName": "Bergli 6.1 8825 Hütten"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.666089057922363,
+          47.23209762573242
+        ]
+      },
+      "properties": {
+        "nummer": "3568357",
+        "adresse": "Glärnischstrasse  36 8820 Wädenswil",
+        "gemeinde": "Wädenswil",
+        "bautyp": "Umbau bei Mehrfamilienhaus, Fensterersatz, Küche und Bad (Im Inventar Denkmalpflege)",
+        "datum": "2026-12-18",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3568357",
+        "displayName": "Glärnischstrasse 36 8820 Wädenswil"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.674750328063965,
+          47.2296257019043
+        ]
+      },
+      "properties": {
+        "nummer": "3568481",
+        "adresse": "Bahnhofstrasse  9 8820 Wädenswil",
+        "gemeinde": "Wädenswil",
+        "bautyp": "Umbau bei Wohn- und Gewerbehaus, Lifteinbau",
+        "datum": "2026-12-18",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3568481",
+        "displayName": "Bahnhofstrasse 9 8820 Wädenswil"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.669990539550781,
+          47.175865173339844
+        ]
+      },
+      "properties": {
+        "nummer": "3568999",
+        "adresse": "Haldenstrasse 8 8825 Hütten",
+        "gemeinde": "Wädenswil",
+        "bautyp": "Luft-Wasser-Wärmepumpe bei Wohngebäude im Freien",
+        "datum": "2026-12-18",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3568999",
+        "displayName": "Haldenstrasse 8 8825 Hütten"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.654359817504883,
+          47.186519622802734
+        ]
+      },
+      "properties": {
+        "nummer": "3569071",
+        "adresse": "Wolfbühl 4 8824 Schönenberg ZH",
+        "gemeinde": "Wädenswil",
+        "bautyp": "Erweiterung und Umbau bei Wohngebäude innerhalb bestehendem Volumen, 6 Parkplätze im Freien",
+        "datum": "2026-12-18",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3569071",
+        "displayName": "Wolfbühl 4 8824 Schönenberg ZH"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.664069175720215,
+          47.18195724487305
+        ]
+      },
+      "properties": {
+        "nummer": "3569120",
+        "adresse": "Böschen 1 8825 Hütten",
+        "gemeinde": "Wädenswil",
+        "bautyp": "Umbau bei Mehrfamilienhaus, Einbau 1-Zimmer-Wohnung im EG (bereits erstellt)",
+        "datum": "2026-12-18",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3569120",
+        "displayName": "Böschen 1 8825 Hütten"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.663379669189453,
+          47.20733642578125
+        ]
+      },
+      "properties": {
+        "nummer": "3569350",
+        "adresse": "Schönenbergstrasse 275 8820 Wädenswil",
+        "gemeinde": "Wädenswil",
+        "bautyp": "Balkonanabau bei Mehrfamilienhaus",
+        "datum": "2026-12-18",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3569350",
+        "displayName": "Schönenbergstrasse 275 8820 Wädenswil"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.673338890075684,
+          47.22804641723633
+        ]
+      },
+      "properties": {
+        "nummer": "3569419",
+        "adresse": "Eidmattstrasse 11 8820 Wädenswil",
+        "gemeinde": "Wädenswil",
+        "bautyp": "Luft-Wasser-Wärmepumpe bei Mehrfamilienhaus im Freien (bereits erstellt)",
+        "datum": "2026-12-18",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3569419",
+        "displayName": "Eidmattstrasse 11 8820 Wädenswil"
       }
     }
   ]

@@ -1,32 +1,12 @@
 {
   "metadata": {
-    "updated": "2026-12-17T12:12:44.097Z",
-    "count": 1,
-    "successCount": 1,
+    "updated": "2026-12-18T11:51:41.544Z",
+    "count": 0,
+    "successCount": 0,
     "unmappedCount": 0,
     "gemeinde": "rümlang",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
-  "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.530640602111816,
-          47.453121185302734
-        ]
-      },
-      "properties": {
-        "nummer": "3437511",
-        "adresse": "Bahnhofstrasse 28 8153 Rümlang",
-        "gemeinde": "Rümlang",
-        "bautyp": "Anpassung und Neuinstallation Reklamen an den Schaufenstern und Türe der Nordwestfassade",
-        "datum": "2026-11-27",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3437511",
-        "displayName": "Bahnhofstrasse 28 8153 Rümlang"
-      }
-    }
-  ]
+  "features": []
 }

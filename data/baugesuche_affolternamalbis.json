@@ -1,33 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-12-17T12:12:15.187Z",
-    "count": 2,
-    "successCount": 2,
+    "updated": "2026-12-18T11:51:14.264Z",
+    "count": 5,
+    "successCount": 5,
     "unmappedCount": 0,
     "gemeinde": "affolternamalbis",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.45111083984375,
-          47.27029800415039
-        ]
-      },
-      "properties": {
-        "nummer": "3449258",
-        "adresse": "Ringstrasse 4 8910 Affoltern am Albis",
-        "gemeinde": "Affoltern am Albis",
-        "bautyp": "Umbau und Anbau EFH",
-        "datum": "2026-11-27",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3449258",
-        "displayName": "Ringstrasse 4 8910 Affoltern am Albis"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -45,6 +26,82 @@
         "datum": "2026-12-04",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3480355",
         "displayName": "Zürichstrasse 128 8910 Affoltern am Albis"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.438429832458496,
+          47.27801513671875
+        ]
+      },
+      "properties": {
+        "nummer": "3558213",
+        "adresse": "In den Schwanden 4 8910 Affoltern am Albis",
+        "gemeinde": "Affoltern am Albis",
+        "bautyp": "Terrainauffüllung Gemüsekulturfläche, ohne Aussteckung",
+        "datum": "2026-12-18",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3558213",
+        "displayName": "In den Schwanden 4 8910 Affoltern am Albis"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.448799133300781,
+          47.27987289428711
+        ]
+      },
+      "properties": {
+        "nummer": "3558656",
+        "adresse": "Seewadelstrasse 7 8910 Affoltern am Albis",
+        "gemeinde": "Affoltern am Albis",
+        "bautyp": "Um- und Anbau MFH",
+        "datum": "2026-12-18",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3558656",
+        "displayName": "Seewadelstrasse 7 8910 Affoltern am Albis"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.448871612548828,
+          47.27997970581055
+        ]
+      },
+      "properties": {
+        "nummer": "3558815",
+        "adresse": "Seewadelstrasse 5 8910 Affoltern am Albis",
+        "gemeinde": "Affoltern am Albis",
+        "bautyp": "Aufstockung MFH",
+        "datum": "2026-12-18",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3558815",
+        "displayName": "Seewadelstrasse 5 8910 Affoltern am Albis"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.446925163269043,
+          47.27870559692383
+        ]
+      },
+      "properties": {
+        "nummer": "3558911",
+        "adresse": "Obere Seewadelstrasse 8 8910 Affoltern am Albis",
+        "gemeinde": "Affoltern am Albis",
+        "bautyp": "Umbau und energetische Sanierung EFH",
+        "datum": "2026-12-18",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3558911",
+        "displayName": "Obere Seewadelstrasse 8 8910 Affoltern am Albis"
       }
     }
   ]

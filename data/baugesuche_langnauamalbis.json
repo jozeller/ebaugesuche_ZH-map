@@ -1,32 +1,12 @@
 {
   "metadata": {
-    "updated": "2026-12-17T12:12:31.788Z",
-    "count": 1,
-    "successCount": 1,
+    "updated": "2026-12-18T11:51:31.472Z",
+    "count": 0,
+    "successCount": 0,
     "unmappedCount": 0,
     "gemeinde": "langnauamalbis",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
-  "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.53549861907959,
-          47.288124084472656
-        ]
-      },
-      "properties": {
-        "nummer": "3440558",
-        "adresse": "Kirchweg 5 8135 Langnau am Albis",
-        "gemeinde": "Langnau am Albis",
-        "bautyp": "Umbau EFH",
-        "datum": "2026-11-27",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3440558",
-        "displayName": "Kirchweg 5 8135 Langnau am Albis"
-      }
-    }
-  ]
+  "features": []
 }

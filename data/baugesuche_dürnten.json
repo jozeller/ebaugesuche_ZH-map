@@ -1,33 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-12-17T12:12:21.773Z",
-    "count": 3,
-    "successCount": 3,
+    "updated": "2026-12-18T11:51:21.661Z",
+    "count": 4,
+    "successCount": 4,
     "unmappedCount": 0,
     "gemeinde": "dürnten",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.835469245910645,
-          47.28070068359375
-        ]
-      },
-      "properties": {
-        "nummer": "3457218",
-        "adresse": "Oberbergweg 5a 8635 Dürnten",
-        "gemeinde": "Dürnten",
-        "bautyp": "Dachsanierung bei Gebäude Vers.-Nr. 1904 und Anpassung Dachneigung (bereits erstellt)",
-        "datum": "2026-11-27",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3457218",
-        "displayName": "Oberbergweg 5a 8635 Dürnten"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -64,6 +45,44 @@
         "datum": "2026-12-11",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3284415",
         "displayName": "Rütelenweg 2d 8635 Dürnten"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.833069801330566,
+          47.27729034423828
+        ]
+      },
+      "properties": {
+        "nummer": "3567370",
+        "adresse": "Dürntnerstrasse 40 8635 Dürnten",
+        "gemeinde": "Dürnten",
+        "bautyp": "Erstellung einer Sitzplatzverglasung (seitlich geschlossen, Front offen)",
+        "datum": "2026-12-18",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3567370",
+        "displayName": "Dürntnerstrasse 40 8635 Dürnten"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.859650611877441,
+          47.27823257446289
+        ]
+      },
+      "properties": {
+        "nummer": "3567535",
+        "adresse": "Sennhüttenstrasse 2 8635 Dürnten",
+        "gemeinde": "Dürnten",
+        "bautyp": "Photovoltaikanlage (Indach) (bereits erstellt)",
+        "datum": "2026-12-18",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3567535",
+        "displayName": "Sennhüttenstrasse 2 8635 Dürnten"
       }
     }
   ]

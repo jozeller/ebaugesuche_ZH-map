@@ -1,33 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-12-17T12:12:20.223Z",
-    "count": 3,
-    "successCount": 2,
+    "updated": "2026-12-18T11:51:19.576Z",
+    "count": 4,
+    "successCount": 3,
     "unmappedCount": 1,
     "gemeinde": "dübendorf",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.625603675842285,
-          47.39764404296875
-        ]
-      },
-      "properties": {
-        "nummer": "3447500",
-        "adresse": "Bettlistrasse 39 8600 Dübendorf",
-        "gemeinde": "Dübendorf",
-        "bautyp": "Ersatzneubau 3 Mehrfamilienhäuser mit gemeinsamer Tiefgarage",
-        "datum": "2026-11-27",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3447500",
-        "displayName": "Bettlistrasse 39 8600 Dübendorf"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -58,6 +39,44 @@
         "datum": "2026-12-11",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3515336",
         "displayName": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.632255554199219,
+          47.39511489868164
+        ]
+      },
+      "properties": {
+        "nummer": "3528721",
+        "adresse": "Hörnlistrasse 1 8600 Dübendorf",
+        "gemeinde": "Dübendorf",
+        "bautyp": "Sanierung Einstellhalle mit Parkdeck",
+        "datum": "2026-12-18",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3528721",
+        "displayName": "Hörnlistrasse 1 8600 Dübendorf"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.625877380371094,
+          47.403228759765625
+        ]
+      },
+      "properties": {
+        "nummer": "3541211",
+        "adresse": "Alpenstrasse 35 8600 Dübendorf",
+        "gemeinde": "Dübendorf",
+        "bautyp": "Neubau Mehrfamilienhaus mit Autostellplätzen",
+        "datum": "2026-12-18",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3541211",
+        "displayName": "Alpenstrasse 35 8600 Dübendorf"
       }
     }
   ]

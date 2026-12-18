@@ -1,52 +1,14 @@
 {
   "metadata": {
-    "updated": "2026-12-17T12:12:43.862Z",
-    "count": 4,
-    "successCount": 4,
+    "updated": "2026-12-18T11:51:41.422Z",
+    "count": 2,
+    "successCount": 2,
     "unmappedCount": 0,
     "gemeinde": "russikon",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.778240203857422,
-          47.39750671386719
-        ]
-      },
-      "properties": {
-        "nummer": "3427911",
-        "adresse": "Wettsteinstrasse 25b 8332 Russikon",
-        "gemeinde": "Russikon",
-        "bautyp": "Gartenumgestaltung beim Pool Gebäude Vers.-Nr. 2124",
-        "datum": "2026-11-27",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3427911",
-        "displayName": "Wettsteinstrasse 25b 8332 Russikon"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          8.771648406982422,
-          47.38789367675781
-        ]
-      },
-      "properties": {
-        "nummer": "3450173",
-        "adresse": "Gugguhof 1 8332 Russikon",
-        "gemeinde": "Russikon",
-        "bautyp": "Anbau Ziegenstall an bestehendes Ökonomiegebäude",
-        "datum": "2026-11-27",
-        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3450173",
-        "displayName": "Gugguhof 1 8332 Russikon"
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
