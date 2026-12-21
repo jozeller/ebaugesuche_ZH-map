@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "updated": "2026-12-20T11:28:21.056Z",
-    "count": 3,
-    "successCount": 3,
+    "updated": "2026-12-21T13:57:42.143Z",
+    "count": 4,
+    "successCount": 4,
     "unmappedCount": 0,
     "gemeinde": "turbenthal",
     "source": "https://portal.ebaugesuche.zh.ch/",
@@ -64,6 +64,25 @@
         "datum": "2026-12-10",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3520459",
         "displayName": "Trauben 1120 8492 Wila"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.843201637268066,
+          47.43974304199219
+        ]
+      },
+      "properties": {
+        "nummer": "3583623",
+        "adresse": "Tösstalstrasse 46a 8488 Turbenthal",
+        "gemeinde": "Turbenthal",
+        "bautyp": "Umnutzung Fabrikbaute zu Wohn- und Praxisräumen, Eskimo Textil AG",
+        "datum": "2026-12-21",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3583623",
+        "displayName": "Tösstalstrasse 46a 8488 Turbenthal"
       }
     }
   ]

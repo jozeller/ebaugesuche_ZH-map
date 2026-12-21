@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "updated": "2026-12-20T11:27:58.181Z",
-    "count": 3,
-    "successCount": 3,
+    "updated": "2026-12-21T13:57:12.595Z",
+    "count": 4,
+    "successCount": 4,
     "unmappedCount": 0,
     "gemeinde": "egg",
     "source": "https://portal.ebaugesuche.zh.ch/",
@@ -64,6 +64,25 @@
         "datum": "2026-12-09",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3512538",
         "displayName": "Usser-Vollikon 33.2 8132 Egg b. Zürich"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.69539737701416,
+          47.295448303222656
+        ]
+      },
+      "properties": {
+        "nummer": "3581132",
+        "adresse": "Glärnischstrasse 10d 8132 Egg b. Zürich",
+        "gemeinde": "Egg",
+        "bautyp": "Erneuerung Sichtschutzwände, Abbruch Holzpool und Erstellung eines Badebrunnens (ohne Aussteckung)",
+        "datum": "2026-12-21",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3581132",
+        "displayName": "Glärnischstrasse 10d 8132 Egg b. Zürich"
       }
     }
   ]
