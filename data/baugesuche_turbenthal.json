@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "updated": "2026-12-22T13:18:39.047Z",
-    "count": 4,
-    "successCount": 4,
+    "updated": "2026-12-23T12:57:45.306Z",
+    "count": 6,
+    "successCount": 6,
     "unmappedCount": 0,
     "gemeinde": "turbenthal",
     "source": "https://portal.ebaugesuche.zh.ch/",
@@ -83,6 +83,44 @@
         "datum": "2026-12-21",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3583623",
         "displayName": "Tösstalstrasse 46a 8488 Turbenthal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.87722396850586,
+          47.43391799926758
+        ]
+      },
+      "properties": {
+        "nummer": "3597843",
+        "adresse": "Oberhofen 664.1 8488 Turbenthal",
+        "gemeinde": "Turbenthal",
+        "bautyp": "Installation Photovoltaikanlage",
+        "datum": "2026-12-23",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3597843",
+        "displayName": "Oberhofen 664.1 8488 Turbenthal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.84058666229248,
+          47.44460678100586
+        ]
+      },
+      "properties": {
+        "nummer": "3598006",
+        "adresse": "Sonnenbergstrasse 47 8488 Turbenthal",
+        "gemeinde": "Turbenthal",
+        "bautyp": "Anbau Doppelgarage und Erstellung Terrasse mit Geländer",
+        "datum": "2026-12-23",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3598006",
+        "displayName": "Sonnenbergstrasse 47 8488 Turbenthal"
       }
     }
   ]

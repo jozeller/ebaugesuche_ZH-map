@@ -1,12 +1,32 @@
 {
   "metadata": {
-    "updated": "2026-12-22T13:18:49.847Z",
-    "count": 0,
-    "successCount": 0,
+    "updated": "2026-12-23T12:57:55.738Z",
+    "count": 1,
+    "successCount": 1,
     "unmappedCount": 0,
     "gemeinde": "wila",
     "source": "https://portal.ebaugesuche.zh.ch/",
     "geocodingSource": "SwissTopo SearchServer (exact address matches only)"
   },
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.850038528442383,
+          47.41860580444336
+        ]
+      },
+      "properties": {
+        "nummer": "3599994",
+        "adresse": "Schochenstrasse 13.2 8492 Wila",
+        "gemeinde": "Wila",
+        "bautyp": "Abbruch Garagen / Ersatzneubau Garagen",
+        "datum": "2026-12-23",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3599994",
+        "displayName": "Schochenstrasse 13.2 8492 Wila"
+      }
+    }
+  ]
 }

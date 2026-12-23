@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "updated": "2026-12-22T13:18:32.508Z",
-    "count": 1,
-    "successCount": 1,
+    "updated": "2026-12-23T12:57:38.495Z",
+    "count": 2,
+    "successCount": 2,
     "unmappedCount": 0,
     "gemeinde": "seegräben",
     "source": "https://portal.ebaugesuche.zh.ch/",
@@ -26,6 +26,25 @@
         "datum": "2026-12-03",
         "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3482589",
         "displayName": "Dorfstrasse # 8607 Aathal-Seegräben"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.75967025756836,
+          47.33945083618164
+        ]
+      },
+      "properties": {
+        "nummer": "3598924",
+        "adresse": "Zürichstrasse 8607 Aathal-Seegräben",
+        "gemeinde": "Seegräben",
+        "bautyp": "Mieterausbau OPTECAG",
+        "datum": "2026-12-22",
+        "detailUrl": "https://portal.ebaugesuche.zh.ch/eauflage/detail/3598924",
+        "displayName": "Zürichstrasse # 8607 Aathal-Seegräben"
       }
     }
   ]
